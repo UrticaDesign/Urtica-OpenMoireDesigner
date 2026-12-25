@@ -1,7 +1,7 @@
 # Urtica OpenMoireDesigner
 
 Et verktøy i nettleseren som lager optiske moiré-mønstre og eksporterer dem som plotteklare SVG-filer
-for penplottere, i ekte millimeter. Hele programmet er én HTML-fil.
+for penplottere, i millimeter. Hele programmet er én HTML-fil.
 
 *Laget av Urtica design.*
 
