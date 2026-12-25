@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Urtica OpenMoireDesigner</title>
+<meta name="claude:search" content="Et verktøy som lager moiré-mønstre av overlappende linjer, sirkler, spiraler, bølger, rutenett og noder (prikker, kryss, små figurer), og eksporterer dem som rene SVG-stier til penplotter. Man justerer avstand, vinkel og forskyvning for hvert lag med slidere eller tallfelt og ser interferensen live. Rammen kan være rektangel, sirkel, ellipse, trekant, rombe, sekskant, mangekant eller stjerne. Svart-hvitt arbeidsflate med kontroller til venstre og arket til høyre, bygget med p5.js.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1a1a19);--ink:light-dark(#111,#eee);--plane:light-dark(#d8d8d4,#2a2a28);--line:light-dark(#bdbdb8,#444);--acc:#ffe600;--paper:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline;justify-content:space-between;padding:14px 18px;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(22px,3vw,32px);line-height:1.05;margin:0;font-weight:500}
+header p{margin:0;font-size:14px;opacity:.75}
+main{display:grid;grid-template-columns:minmax(280px,340px) minmax(0,1fr);min-height:calc(100vh - 60px)}
+aside{background:var(--plane);padding:14px 16px 24px;overflow-y:auto;max-height:calc(100vh - 60px)}
+#stage{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px;gap:10px}
+#holder{width:100%;flex:1;display:flex;align-items:center;justify-content:center;min-height:320px}
+#holder canvas{box-shadow:0 1px 0 var(--line),0 8px 30px rgba(0,0,0,.12);background:var(--paper)}
+#stats{font-size:13px;opacity:.8}
+fieldset{border:0;border-top:1px solid var(--line);margin:0;padding:12px 0 6px}
+legend{font-weight:700;padding:0 6px 0 0}
+.row{display:grid;grid-template-columns:7.2em minmax(0,1fr) 5em;gap:8px;align-items:center;margin:6px 0}
+.row label{font-size:13px}
+.row .num{font-size:16px;min-height:36px;padding:4px 6px;text-align:right;font-variant-numeric:tabular-nums}
+.row2{display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:8px;align-items:center;margin:6px 0}
+input[type=range]{width:100%;accent-color:var(--ink);height:28px}
+select,input[type=number],input[type=color]{font:inherit;font-size:16px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:6px 8px;min-height:40px;width:100%}
+input[type=color]{padding:2px;width:52px}
+button{font:inherit;font-weight:500;border:1px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:4px;padding:10px 14px;min-height:44px;cursor:pointer}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button.go{background:var(--acc);color:#111;border-color:#111}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.layer{border-top:1px solid var(--line);padding:10px 0}
+.layer h3{display:flex;justify-content:space-between;align-items:center;margin:0 0 4px;font-size:15px}
+.layer h3 label{font-weight:400;font-size:13px;display:flex;gap:6px;align-items:center}
+.hide{display:none}
+textarea{width:100%;font:13px/1.4 ui-monospace,monospace;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:8px;margin-top:8px}
+.filebtn{display:inline-flex;align-items:center;font-weight:500;border:1px solid var(--ink);background:var(--bg);border-radius:4px;padding:10px 14px;min-height:44px;cursor:pointer}
+.vh{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.vh:focus-visible+*,#lset:focus-visible{outline:3px solid var(--acc)}
+#msg{height:2.9em;overflow:hidden;font-size:13px;line-height:1.45}
+details{margin-top:12px;font-size:14px}
+summary{cursor:pointer;font-weight:500}
+@media(max-width:760px){main{grid-template-columns:1fr}aside{max-height:none;order:2}#holder{min-height:260px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Urtica OpenMoireDesigner</h1>
+  <p>Lag over lag med linjer. Interferensen oppstår der de møtes. Eksporteres som rene stier for penplotter.</p>
+</header>
+<main>
+<aside>
+  <div class="btns">
+    <button class="go" id="dl">Last ned SVG</button>
+    <button id="copy">Kopier SVG</button>
+    <button id="rnd">Tilfeldig</button>
+  </div>
+  <div class="btns">
+    <button id="sset">Lagre innstillinger (.txt)</button>
+    <button id="pset">Innstillinger som PDF</button>
+    <label class="filebtn" for="lset">Last inn innstillinger</label><input type="file" id="lset" accept=".txt,.json,text/plain" class="vh">
+  </div>
+  <details id="pastebox">
+    <summary>Lim inn eller kopier innstillinger som tekst</summary>
+    <textarea id="settxt" rows="6" spellcheck="false" aria-label="Innstillinger som tekst"></textarea>
+    <div class="btns"><button id="applyset">Bruk innstillingene</button><button id="copyset">Kopier nåværende</button></div>
+  </details>
+  <div id="msg" role="status"></div>
+
+  <fieldset>
+    <legend>Ark</legend>
+    <div class="row2"><label for="paper">Format</label>
+      <select id="paper">
+        <option value="210x297">A4 stående</option>
+        <option value="297x210">A4 liggende</option>
+        <option value="297x420">A3 stående</option>
+        <option value="420x297">A3 liggende</option>
+        <option value="148x210">A5 stående</option>
+        <option value="140x140">Kvadrat 140 mm</option>
+        <option value="200x200">Kvadrat 200 mm</option>
+        <option value="300x300">Kvadrat 300 mm</option>
+      </select></div>
+    <div class="row"><label for="pen">Pennbredde</label><input type="range" id="pen" min="0.1" max="1.5" step="0.05" value="0.3"><input type="number" class="num" data-for="pen" min="0.05" step="any" aria-label="Pennbredde i mm"></div>
+    <div class="row2"><label for="preset">Forhåndsvalg</label>
+      <select id="preset"><option value="">Velg …</option></select></div>
+  </fieldset>
+
+  <fieldset id="ff">
+    <legend>Ramme</legend>
+    <div class="row2"><label for="clip">Form</label>
+      <select id="clip">
+        <option value="rect">Rektangel</option>
+        <option value="circle">Sirkel</option>
+        <option value="ellipse">Ellipse</option>
+        <option value="tri">Trekant</option>
+        <option value="diamond">Rombe</option>
+        <option value="hex">Sekskant</option>
+        <option value="poly">Mangekant</option>
+        <option value="star">Stjerne</option>
+      </select></div>
+    <div class="row" data-f="fw"><label for="fw">Bredde (mm)</label><input type="range" id="fw" min="10" max="300" step="1"><input type="number" class="num" data-for="fw" min="1" step="any" aria-label="Rammens bredde i mm"></div>
+    <div class="row" data-f="fh"><label for="fh">Høyde (mm)</label><input type="range" id="fh" min="10" max="420" step="1"><input type="number" class="num" data-for="fh" min="1" step="any" aria-label="Rammens høyde i mm"></div>
+    <div class="row" data-f="fn"><label for="fn">Hjørner</label><input type="range" id="fn" min="3" max="24" step="1"><input type="number" class="num" data-for="fn" min="3" step="1" aria-label="Antall hjørner"></div>
+    <div class="row" data-f="fin"><label for="fin">Indre radius %</label><input type="range" id="fin" min="10" max="95" step="1"><input type="number" class="num" data-for="fin" min="1" step="any" aria-label="Stjernens indre radius i prosent"></div>
+    <div class="row" data-f="frot"><label for="frot">Rotasjon (°)</label><input type="range" id="frot" min="-180" max="180" step="0.5"><input type="number" class="num" data-for="frot" step="any" aria-label="Rammens rotasjon"></div>
+    <div class="row" data-f="fx"><label for="fx">Flytt X</label><input type="range" id="fx" min="-100" max="100" step="0.5"><input type="number" class="num" data-for="fx" step="any" aria-label="Flytt rammen sidelengs"></div>
+    <div class="row" data-f="fy"><label for="fy">Flytt Y</label><input type="range" id="fy" min="-150" max="150" step="0.5"><input type="number" class="num" data-for="fy" step="any" aria-label="Flytt rammen opp og ned"></div>
+    <div class="row2"><label for="frame">Tegn ramme</label><span style="display:flex;gap:10px;align-items:center"><input type="checkbox" id="frame" style="width:22px;height:22px"><input type="color" id="fcolor" aria-label="Rammens farge"><small>samme strek som mønsteret</small></span></div>
+  </fieldset>
+
+  <div id="layers"></div>
+
+  <fieldset>
+    <legend>Forhåndsvisning</legend>
+    <div class="row2"><label for="anim">Animer lag 2</label><input type="checkbox" id="anim" style="width:22px;height:22px"></div>
+    <div class="row2"><label for="opt">Optimaliser</label><span><input type="checkbox" id="opt" checked style="width:22px;height:22px;vertical-align:middle"> <small>kortere pennvei</small></span></div>
+  </fieldset>
+
+  <details>
+    <summary>Om eksporten</summary>
+    <p>SVG-en er i millimeter (viewBox = arkets mål), har bare <code>path</code>-elementer uten fyll, og hver pennfarge får sitt eget lag i Inkscape/AxiDraw. Mønsterlag og ramme med samme farge havner i samme lag, så ett lag er én penn.</p>
+  </details>
+  <details>
+    <summary>Om og lisens</summary>
+    <p>Urtica OpenMoireDesigner er laget av Urtica design. Kildekoden er åpen under GNU General Public License v3.0 (GPLv3). Tegningene du lager, er helt frie til privat og kommersiell bruk.</p>
+    <p>Bruker p5.js (LGPL-2.1), jsPDF (MIT) og skrifttypen Hanken Grotesk (SIL OFL 1.1).</p>
+  </details>
+</aside>
+<section id="stage">
+  <div id="holder"></div>
+  <div id="stats"></div>
+</section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.1/p5.min.js"></script>
+<script>
+{
+const TYPES = {lines:'Linjer', grid:'Rutenett', waves:'Bølger', circles:'Sirkler', spiral:'Spiral', radial:'Stråler', nodes:'Noder'};
+const NODES = {circle:'Sirkel', dot:'Fylt prikk', cross:'Kryss', plus:'Pluss', square:'Kvadrat', tri:'Trekant', hex:'Sekskant', star:'Stjerne', dash:'Strek'};
+const defLayer = (o={}) => Object.assign({on:true,type:'lines',spacing:3,angle:0,dx:0,dy:0,amp:4,wave:30,rays:180,rin:0,rring:false,ntype:'circle',nlay:'grid',nsize:1.5,gapy:3,color:'#111111'},o);
+
+const PRESETS = {
+  'Klassisk linjer': {layers:[defLayer({spacing:2.5}),defLayer({spacing:2.5,angle:4}),defLayer({on:false})]},
+  'Sirkler i forskyvning': {layers:[defLayer({type:'circles',spacing:2.2}),defLayer({type:'circles',spacing:2.2,dx:9}),defLayer({on:false,type:'circles'})]},
+  'Spiral over linjer': {layers:[defLayer({type:'spiral',spacing:2.4}),defLayer({spacing:2.4,angle:30}),defLayer({on:false})]},
+  'Bølger': {layers:[defLayer({type:'waves',spacing:2.6,amp:5,wave:40}),defLayer({type:'waves',spacing:2.6,angle:3,amp:5,wave:44}),defLayer({on:false})]},
+  'Noder i rutenett': {layers:[defLayer({type:'nodes',spacing:3,gapy:3,nsize:2}),defLayer({type:'nodes',spacing:3,gapy:3,nsize:2,angle:5}),defLayer({on:false,type:'nodes'})]},
+  'Kryss og prikker': {layers:[defLayer({type:'nodes',ntype:'cross',spacing:2.6,gapy:2.6,nsize:1.6}),defLayer({type:'nodes',ntype:'dot',nlay:'hex',spacing:2.8,gapy:2.42,nsize:0.9,angle:2}),defLayer({on:false,type:'nodes'})]},
+  'Stråler og sirkler': {layers:[defLayer({type:'radial',rays:240}),defLayer({type:'circles',spacing:2.5,dx:6,dy:-4}),defLayer({on:false})]},
+  'Tre rutenett': {layers:[defLayer({type:'grid',spacing:4}),defLayer({type:'grid',spacing:4,angle:5,color:'#c1121f'}),defLayer({type:'grid',spacing:4,angle:-5,color:'#0b4f8a'})]},
+};
+
+const S = {paper:'210x297', clip:'rect', fw:170, fh:257, fn:7, fin:50, frot:0, fx:0, fy:0, pen:0.3, frame:false, fcolor:'#111111', layers:structuredClone(PRESETS['Klassisk linjer'].layers)};
+
+const $ = id => document.getElementById(id);
+const msg = t => { $('msg').textContent = t; };
+
+// ---------- UI ----------
+function layerHTML(i){
+  const opts = Object.entries(TYPES).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
+  const NMIN = {spacing:0.3, wave:1, rays:1, amp:0, gapy:0.3, nsize:0.1, rin:0};
+  const r = (k,lab,min,max,step) => `<div class="row" data-k="${k}"><label for="${k}${i}">${lab}</label><input type="range" id="${k}${i}" min="${min}" max="${max}" step="${step}"><input type="number" class="num" data-for="${k}${i}" step="any"${k in NMIN?` min="${NMIN[k]}"`:''} aria-label="${lab}"></div>`;
+  return `<div class="layer" data-i="${i}">
+    <h3>Lag ${i+1}<label><input type="checkbox" id="on${i}"> på</label></h3>
+    <div class="row2"><label for="type${i}">Mønster</label><select id="type${i}">${opts}</select></div>
+    ${r('spacing','Avstand (mm)',0.8,12,0.1)}
+    ${r('angle','Vinkel (°)',-90,90,0.5)}
+    ${r('dx','Forskyv X',-60,60,0.5)}
+    ${r('dy','Forskyv Y',-60,60,0.5)}
+    ${r('amp','Amplitude',0,20,0.5)}
+    ${r('wave','Bølgelengde',4,120,1)}
+    ${r('rays','Antall stråler',12,720,4)}
+    ${r('rin','Indre radius (mm)',0,100,0.5)}
+    <div class="row2" data-k="rring"><label for="rring${i}">Sirkel på indre ring</label><input type="checkbox" id="rring${i}" style="width:22px;height:22px"></div>
+    <div class="row2" data-k="ntype"><label for="ntype${i}">Nodetype</label><select id="ntype${i}">${Object.entries(NODES).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select></div>
+    <div class="row2" data-k="nlay"><label for="nlay${i}">Plassering</label><select id="nlay${i}"><option value="grid">Rutenett</option><option value="hex">Forskjøvet (bikube)</option></select></div>
+    ${r('nsize','Nodestørrelse',0.2,10,0.1)}
+    ${r('gapy','Avstand Y (mm)',0.8,12,0.1)}
+    <div class="row2"><label for="color${i}">Pennfarge</label><input type="color" id="color${i}"></div>
+  </div>`;
+}
+$('layers').innerHTML = [0,1,2].map(layerHTML).join('');
+$('preset').innerHTML += Object.keys(PRESETS).map(k=>`<option>${k}</option>`).join('');
+
+function syncUI(){
+  for (const k of ['paper','clip','pen','fcolor',...FNUM]) $(k).value = S[k];
+  $('frame').checked = S.frame;
+  S.layers.forEach((L,i)=>{
+    $('on'+i).checked = L.on; $('rring'+i).checked = !!L.rring; $('type'+i).value = L.type; $('color'+i).value = L.color;
+    for (const k of ['spacing','angle','dx','dy','amp','wave','rays','rin','nsize','gapy','ntype','nlay']) $(k+i).value = L[k];
+  });
+  refreshLabels();
+}
+function refreshLabels(){
+  document.querySelectorAll('.num').forEach(n=>{ if (n!==document.activeElement) n.value = getVal(n.dataset.for); });
+  S.layers.forEach((L,i)=>{
+    const box = document.querySelector(`.layer[data-i="${i}"]`);
+    const nd=L.type==='nodes', show = {spacing: L.type!=='radial', angle:true, dx:true, dy:true, amp:L.type==='waves', wave:L.type==='waves', rays:L.type==='radial', rin:L.type==='radial', rring:L.type==='radial', ntype:nd, nlay:nd, nsize:nd, gapy:nd};
+    box.querySelector(`[for=spacing${i}]`).textContent = nd ? 'Avstand X (mm)' : 'Avstand (mm)';
+    box.querySelectorAll('[data-k]').forEach(r=>r.classList.toggle('hide', !show[r.dataset.k]));
+    box.style.opacity = L.on ? 1 : .55;
+  });
+  const c=S.clip, fshow={fw:true, fh:c!=='circle', fn:c==='poly'||c==='star', fin:c==='star', frot:c!=='circle', fx:true, fy:true};
+  document.querySelectorAll('#ff .row').forEach(r=>r.classList.toggle('hide', !fshow[r.dataset.f]));
+  $('ff').querySelector('[for=fw]').textContent = c==='circle' ? 'Diameter (mm)' : 'Bredde (mm)';
+}
+const FNUM=['fw','fh','fn','fin','frot','fx','fy'];
+function getVal(id){ const m=id.match(/^([a-z]+)(\d)$/); return m ? S.layers[+m[2]][m[1]] : S[id]; }
+document.querySelector('aside').addEventListener('input', e=>{
+  if (e.target.id==='settxt'||e.target.id==='lset') return;
+  let t=e.target, id=t.id, val=t.value;
+  if (t.classList.contains('num')){ // manuelt tall: kan gå utenfor sliderens område
+    if (t.value.trim()==='' || !isFinite(+t.value)) return;
+    let v=+t.value; if (t.min!=='' && v<+t.min) v=+t.min;
+    id=t.dataset.for; val=v; $(id).value=v;
+  }
+  const m = id.match(/^([a-z]+)(\d)$/);
+  if (m){ const L=S.layers[+m[2]], k=m[1];
+    L[k] = (k==='on'||k==='rring') ? t.checked : ['type','color','ntype','nlay'].includes(k) ? val : +val;
+  } else if (['paper','clip','fcolor'].includes(id)) S[id]=val;
+  else if (id==='frame') S.frame=t.checked;
+  else if (['pen',...FNUM].includes(id)) S[id]= id==='fn' ? Math.max(3,Math.round(+val)) : +val;
+  if (id==='paper'){ const [W,H]=dims(); S.fw=Math.min(S.fw,W-20); S.fh=Math.min(S.fh,H-20); $('fw').value=S.fw; $('fh').value=S.fh; }
+  else if (id==='preset' && PRESETS[e.target.value]){ S.layers=structuredClone(PRESETS[e.target.value].layers); syncUI(); }
+  else if (id==='anim'){ animating=e.target.checked; animating ? P.loop() : P.noLoop(); }
+  refreshLabels(); rebuild();
+});
+
+// ---------- Geometri (alt i mm) ----------
+const dims = () => S.paper.split('x').map(Number);
+
+// Rammens form: ellipse (analytisk) eller polygon (kan være konkav, f.eks. stjerne)
+function shape(W,H){
+  const c=S.clip, cx=W/2+S.fx, cy=H/2+S.fy, rx=Math.max(0.5,S.fw/2), ry=c==='circle'?rx:Math.max(0.5,S.fh/2);
+  const rot=(c==='circle'?0:S.frot)*Math.PI/180, cr=Math.cos(rot), sr=Math.sin(rot);
+  const place=(x,y)=>[cx+x*cr-y*sr, cy+x*sr+y*cr];
+  if (c==='circle'||c==='ellipse') return {ell:true,cx,cy,rx,ry,cr,sr,place};
+  let loc;
+  if (c==='rect') loc=[[-1,-1],[1,-1],[1,1],[-1,1]];
+  else if (c==='star'){
+    const n=Math.max(3,S.fn), k=S.fin/100; loc=[];
+    for (let j=0;j<2*n;j++){ const a=-Math.PI/2+j*Math.PI/n, r=j%2?k:1; loc.push([r*Math.cos(a), r*Math.sin(a)]); }
+  } else {
+    const n={tri:3,diamond:4,hex:6}[c]||Math.max(3,S.fn); loc=[];
+    for (let j=0;j<n;j++){ const a=-Math.PI/2+j*2*Math.PI/n; loc.push([Math.cos(a), Math.sin(a)]); }
+  }
+  return {pts:loc.map(([x,y])=>place(x*rx,y*ry))};
+}
+// Klipper: gir liste av [t0,t1]-intervaller for segment a->b som ligger innenfor, eller null
+function clipper(W,H){
+  const sh=shape(W,H);
+  if (sh.ell){
+    const loc=p=>{ const x=p[0]-sh.cx, y=p[1]-sh.cy; return [( x*sh.cr+y*sh.sr)/sh.rx, (-x*sh.sr+y*sh.cr)/sh.ry]; };
+    return (a,b)=>{
+      const A0=loc(a), B0=loc(b), dx=B0[0]-A0[0], dy=B0[1]-A0[1];
+      const A=dx*dx+dy*dy, B=2*(A0[0]*dx+A0[1]*dy), C=A0[0]**2+A0[1]**2-1;
+      if (A===0) return C<=0?[[0,1]]:null;
+      const D=B*B-4*A*C; if (D<0) return null;
+      const q=Math.sqrt(D), t0=Math.max(0,(-B-q)/(2*A)), t1=Math.min(1,(-B+q)/(2*A));
+      return t0<t1?[[t0,t1]]:null;
+    };
+  }
+  const P=sh.pts, n=P.length;
+  let x0=Infinity,y0=Infinity,x1=-Infinity,y1=-Infinity;
+  for (const [x,y] of P){ x0=Math.min(x0,x); y0=Math.min(y0,y); x1=Math.max(x1,x); y1=Math.max(y1,y); }
+  const inPoly=(x,y)=>{ let c=false; for (let i=0,j=n-1;i<n;j=i++){ const [xi,yi]=P[i],[xj,yj]=P[j];
+    if ((yi>y)!==(yj>y) && x<(xj-xi)*(y-yi)/(yj-yi)+xi) c=!c; } return c; };
+  return (a,b)=>{
+    if (Math.max(a[0],b[0])<x0||Math.min(a[0],b[0])>x1||Math.max(a[1],b[1])<y0||Math.min(a[1],b[1])>y1) return null;
+    const dx=b[0]-a[0], dy=b[1]-a[1], ts=[0,1];
+    for (let i=0,j=n-1;i<n;j=i++){
+      const ex=P[i][0]-P[j][0], ey=P[i][1]-P[j][1], den=dx*ey-dy*ex; if (den===0) continue;
+      const wx=P[j][0]-a[0], wy=P[j][1]-a[1], t=(wx*ey-wy*ex)/den, u=(wx*dy-wy*dx)/den;
+      if (t>0&&t<1&&u>=0&&u<=1) ts.push(t);
+    }
+    ts.sort((p,q)=>p-q);
+    const out=[];
+    for (let k=0;k<ts.length-1;k++){
+      const t0=ts[k], t1=ts[k+1]; if (t1-t0<1e-9) continue;
+      const tm=(t0+t1)/2;
+      if (inPoly(a[0]+dx*tm, a[1]+dy*tm)){ const L=out[out.length-1]; if (L&&Math.abs(L[1]-t0)<1e-9) L[1]=t1; else out.push([t0,t1]); }
+    }
+    return out.length?out:null;
+  };
+}
+function clipPolyline(pts, inside, out){
+  let cur=null;
+  const lerp=(a,b,t)=>[a[0]+(b[0]-a[0])*t, a[1]+(b[1]-a[1])*t];
+  const flush=()=>{ if(cur&&cur.length>1) out.push(cur); cur=null; };
+  for (let i=0;i<pts.length-1;i++){
+    const a=pts[i], b=pts[i+1], iv=inside(a,b);
+    if (!iv){ flush(); continue; }
+    for (const r of iv){
+      if (r[0]>1e-9 || !cur){ flush(); cur=[lerp(a,b,r[0])]; }
+      cur.push(lerp(a,b,r[1]));
+      if (r[1]<1-1e-9) flush();
+    }
+  }
+  flush();
+}
+
+function layerPaths(L, W, H){
+  const cx=W/2+L.dx, cy=H/2+L.dy;
+  const R=Math.hypot(W,H)/2+Math.hypot(L.dx,L.dy)+2;
+  const th=L.angle*Math.PI/180, c=Math.cos(th), s=Math.sin(th);
+  const tf=(u,v)=>[cx+u*c-v*s, cy+u*s+v*c];
+  const sp=Math.max(0.3,L.spacing), raw=[];
+  const lines=(rot)=>{
+    const cr=Math.cos(rot), sr=Math.sin(rot);
+    for (let v=-Math.floor(R/sp)*sp; v<=R; v+=sp){
+      const p=(u)=>tf(u*cr-v*sr, u*sr+v*cr);
+      raw.push([p(-R),p(R)]);
+    }
+  };
+  if (L.type==='lines') lines(0);
+  else if (L.type==='grid'){ lines(0); lines(Math.PI/2); }
+  else if (L.type==='waves'){
+    const k=2*Math.PI/Math.max(1,L.wave);
+    for (let v=-Math.floor(R/sp)*sp; v<=R; v+=sp){
+      const pl=[]; for (let u=-R; u<=R; u+=0.8) pl.push(tf(u, v+L.amp*Math.sin(u*k)));
+      raw.push(pl);
+    }
+  } else if (L.type==='circles'){
+    for (let r=sp; r<=R; r+=sp){
+      const n=Math.max(24,Math.ceil(2*Math.PI*r/0.8)), pl=[];
+      for (let j=0;j<=n;j++){ const a=j/n*2*Math.PI; pl.push(tf(r*Math.cos(a), r*Math.sin(a))); }
+      raw.push(pl);
+    }
+  } else if (L.type==='spiral'){
+    const b=sp/(2*Math.PI), pl=[]; let a=0;
+    while (b*a<=R){ const r=b*a; pl.push(tf(r*Math.cos(a), r*Math.sin(a))); a+=Math.min(0.3, 0.8/Math.max(r,0.5)); }
+    raw.push(pl);
+  } else if (L.type==='radial'){
+    const n=Math.max(1,Math.round(L.rays)), ri=Math.max(0,L.rin||0);
+    if (ri<R)
+    for (let j=0;j<n;j++){ const a=j/n*2*Math.PI; raw.push([tf(ri*Math.cos(a), ri*Math.sin(a)), tf(R*Math.cos(a), R*Math.sin(a))]); }
+    if (L.rring && ri>0){ const m=Math.max(48,Math.ceil(2*Math.PI*ri/0.5)), pl=[]; for (let j=0;j<=m;j++){ const a=j/m*2*Math.PI; pl.push(tf(ri*Math.cos(a), ri*Math.sin(a))); } raw.push(pl); }
+  } else if (L.type==='nodes'){
+    const gx=Math.max(0.3,L.spacing), gy=Math.max(0.3,L.gapy), sz=Math.max(0.05,L.nsize), h=sz/2, shapes=nodeShape(L.ntype,h);
+    const rows=Math.ceil(R/gy), cols=Math.ceil(R/gx)+1;
+    for (let rI=-rows; rI<=rows; rI++){
+      const v=rI*gy, sh=(L.nlay==='hex' && rI%2) ? gx/2 : 0, row=[];
+      for (let cI=-cols; cI<=cols; cI++){
+        const u=cI*gx+sh, c0=tf(u,v);
+        if (c0[0]<-h||c0[0]>W+h||c0[1]<-h||c0[1]>H+h) continue;
+        for (const pl of shapes) row.push(pl.map(([x,y])=>tf(u+x,v+y)));
+      }
+      if (rI%2) row.reverse(); // slangegang gir kortere pennvei
+      raw.push(...row);
+    }
+  }
+  return raw;
+}
+
+// Nodeformer i lokale koordinater (h = halv størrelse), som en liste av stier
+function nodeShape(t,h){
+  const ring=(r,n,a0=-Math.PI/2)=>{ const p=[]; for (let j=0;j<=n;j++){ const a=a0+j/n*2*Math.PI; p.push([r*Math.cos(a), r*Math.sin(a)]); } return p; };
+  const circN=r=>Math.max(12,Math.ceil(2*Math.PI*r/0.4));
+  if (t==='circle') return [ring(h,circN(h))];
+  if (t==='dot'){ const st=Math.max(0.1,S.pen*0.8), out=[]; for (let r=h; r>st/2; r-=st) out.push(ring(r,circN(r))); return out.length?out:[ring(h,12)]; }
+  if (t==='cross') return [[[-h,-h],[h,h]],[[-h,h],[h,-h]]];
+  if (t==='plus') return [[[-h,0],[h,0]],[[0,-h],[0,h]]];
+  if (t==='dash') return [[[-h,0],[h,0]]];
+  if (t==='square') return [[[-h,-h],[h,-h],[h,h],[-h,h],[-h,-h]]];
+  if (t==='tri') return [ring(h,3)];
+  if (t==='hex') return [ring(h,6)];
+  if (t==='star'){ const p=[]; for (let j=0;j<=10;j++){ const a=-Math.PI/2+j*Math.PI/5, r=j%2?h*0.45:h; p.push([r*Math.cos(a), r*Math.sin(a)]); } return [p]; }
+  return [ring(h,16)];
+}
+
+// Grådig sortering for kortere pennvei (snur stier ved behov)
+function optimize(paths){
+  if (paths.length<3) return paths;
+  const left=paths.slice(), out=[]; let pos=[0,0];
+  while (left.length){
+    let bi=0, bd=Infinity, rev=false;
+    for (let i=0;i<left.length;i++){
+      const p=left[i], a=p[0], z=p[p.length-1];
+      const da=(a[0]-pos[0])**2+(a[1]-pos[1])**2, dz=(z[0]-pos[0])**2+(z[1]-pos[1])**2;
+      if (da<bd){bd=da;bi=i;rev=false} if (dz<bd){bd=dz;bi=i;rev=true}
+    }
+    let p=left.splice(bi,1)[0]; if (rev) p=p.slice().reverse();
+    out.push(p); pos=p[p.length-1];
+  }
+  return out;
+}
+
+let model=[], animating=false, P;
+function build(){
+  const [W,H]=dims(), inside=clipper(W,H);
+  return S.layers.map((L,i)=>{
+    if (!L.on) return null;
+    const out=[]; for (const pl of layerPaths(L,W,H)) clipPolyline(pl, inside, out);
+    return {id:'lag'+(i+1), color:L.color, label:`${i+1} Lag ${i+1} ${TYPES[L.type]}`, paths: (!animating && $('opt').checked && out.length<4000) ? optimize(out) : out};
+  }).filter(Boolean).concat(S.frame ? [{id:'ramme', color:S.fcolor, label:'Ramme', paths:[framePath(W,H)]}] : []);
+}
+// Rammen følger klippeformen nøyaktig, som én lukket sti
+function framePath(W,H){
+  const sh=shape(W,H);
+  if (sh.ell){
+    const n=Math.max(96,Math.ceil(Math.PI*(sh.rx+sh.ry)/0.5)), pl=[];
+    for (let j=0;j<=n;j++){ const a=j/n*2*Math.PI; pl.push(sh.place(sh.rx*Math.cos(a), sh.ry*Math.sin(a))); }
+    return pl;
+  }
+  return sh.pts.concat([sh.pts[0]]);
+}
+// Husk innstillingene i nettleseren, så designet ikke nullstilles om siden lastes på nytt (f.eks. ved nedlasting)
+const KEY='moire-generator-v1'; let saveT;
+function saveState(){ clearTimeout(saveT); saveT=setTimeout(()=>{ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }, 150); }
+function loadState(){ try{ const d=JSON.parse(localStorage.getItem(KEY)||'null'); if (d) applyState(d); }catch(e){} }
+function applyState(d){
+  {
+    for (const k of Object.keys(S)) if (k!=='layers' && k in d && typeof d[k]===typeof S[k]) S[k]=d[k];
+    if (Array.isArray(d.layers) && d.layers.length===3) S.layers=d.layers.map(L=>defLayer(L));
+  }
+}
+function rebuild(){
+  saveState();
+  model=build();
+  let n=0, len=0;
+  for (const g of model){ n+=g.paths.length; for (const p of g.paths) for (let j=1;j<p.length;j++) len+=Math.hypot(p[j][0]-p[j-1][0], p[j][1]-p[j-1][1]); }
+  const [W,H]=dims();
+  $('stats').textContent = `${W} × ${H} mm · ${new Set(model.map(g=>g.color.toLowerCase())).size} penn(er) · ${n.toLocaleString('nb-NO')} stier · ${(len/1000).toFixed(1).replace('.',',')} m linje`;
+  if (P) P.redraw();
+}
+
+// ---------- SVG ----------
+function toSVG(){
+  if (animating) model=build();
+  const [W,H]=dims(), f=v=>Math.round(v*1000)/1000;
+  // Ett Inkscape-lag per pennfarge: mønsterlag og ramme med samme farge slås sammen
+  const byColor=new Map();
+  for (const g of model){
+    const c=g.color.toLowerCase();
+    if (!byColor.has(c)) byColor.set(c,{names:[],paths:[],frame:[]});
+    const e=byColor.get(c); e.names.push(g.label.replace(/^\d+ /,''));
+    (g.id==='ramme' ? e.frame : e.paths).push(...g.paths);
+  }
+  const groups=[...byColor].map(([c,e],k)=>{
+    const paths=($('opt').checked && e.paths.length<4000 ? optimize(e.paths) : e.paths).concat(e.frame);
+    const ps = paths.map(p=>`    <path d="M${p.map(q=>f(q[0])+' '+f(q[1])).join(' L')}"/>`).join('\n');
+    return `  <g id="penn${k+1}" inkscape:groupmode="layer" inkscape:label="${k+1} Penn ${c} (${e.names.join(', ')})" fill="none" stroke="${c}" stroke-width="${S.pen}" stroke-linecap="round" stroke-linejoin="round">\n${ps}\n  </g>`;
+  }).join('\n');
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="${W}mm" height="${H}mm" viewBox="0 0 ${W} ${H}">
+${groups}
+</svg>
+`;
+}
+const fname = () => `moire-${S.paper}-${new Date().toISOString().slice(0,19).replace(/[-:T]/g,'')}.svg`;
+
+let dlApi; // Claude-artifact har egen nedlasting; ellers vanlig blob-lenke
+if (window.claude && window.claude.use) window.claude.use('downloads').then(d=>{dlApi=d}).catch(()=>{});
+$('dl').addEventListener('click', async ()=>{
+  const svg=toSVG(), name=fname();
+  if (dlApi){
+    try { await dlApi.save({filename:name, data:svg}); msg('Lagret '+name); }
+    catch(e){ msg(e && e.code==='declined' ? 'Nedlasting avbrutt.' : 'Nedlasting gikk ikke her. Bruk «Kopier SVG».'); }
+    return;
+  }
+  try {
+    const url=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}));
+    const a=document.createElement('a'); a.href=url; a.download=name; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url), 4000);
+    msg('Laster ned '+name+'. Skjer ingenting? Bruk «Kopier SVG».');
+  } catch(e){ msg('Nedlasting blokkert. Bruk «Kopier SVG».'); }
+});
+// ---------- Innstillinger som tekstfil ----------
+const settingsText = () => `Urtica OpenMoireDesigner innstillinger\nLagret ${new Date().toLocaleString('nb-NO')}\nLast inn denne filen igjen for å gjenskape designet.\n\n${JSON.stringify(S,null,2)}\n`;
+async function saveFile(name, data, mime){
+  if (dlApi){
+    try { await dlApi.save({filename:name, data}); msg('Lagret '+name); }
+    catch(e){ msg(e && e.code==='declined' ? 'Nedlasting avbrutt.' : 'Nedlasting gikk ikke her. Bruk kopier-knappen.'); }
+    return;
+  }
+  try {
+    const url=URL.createObjectURL(new Blob([data],{type:mime}));
+    const a=document.createElement('a'); a.href=url; a.download=name; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(()=>URL.revokeObjectURL(url), 4000);
+    msg('Laster ned '+name+'.');
+  } catch(e){ msg('Nedlasting blokkert. Bruk kopier-knappen.'); }
+}
+function importText(txt){
+  try{
+    const a=txt.indexOf('{'), b=txt.lastIndexOf('}'); if (a<0||b<a) throw 0;
+    const d=JSON.parse(txt.slice(a,b+1).replace(/\s+/g,'')); if (!d || !Array.isArray(d.layers)) throw 0;
+    applyState(d); $('preset').value=''; syncUI(); rebuild(); if (P) P.windowResized(); msg('Innstillingene er lastet inn.');
+  }catch(e){ msg('Fant ingen gyldige innstillinger i teksten.'); }
+}
+// ---------- Innstillinger som PDF (lesbar oversikt + forhåndsvisning) ----------
+const CLIPS={rect:'Rektangel',circle:'Sirkel',ellipse:'Ellipse',tri:'Trekant',diamond:'Rombe',hex:'Sekskant',poly:'Mangekant',star:'Stjerne'};
+const nf=v=>String(Math.round(v*1000)/1000).replace('.',',');
+function describe(){
+  const [W,H]=dims(), c=S.clip, paperName=$('paper').selectedOptions[0]?.textContent||S.paper;
+  const fr=[['Form',CLIPS[c]||c],[c==='circle'?'Diameter':'Bredde',nf(S.fw)+' mm']];
+  if (c!=='circle') fr.push(['Høyde',nf(S.fh)+' mm'],['Rotasjon',nf(S.frot)+'°']);
+  if (c==='poly'||c==='star') fr.push(['Hjørner',nf(S.fn)]);
+  if (c==='star') fr.push(['Indre radius',nf(S.fin)+' %']);
+  fr.push(['Flytt X / Y',nf(S.fx)+' / '+nf(S.fy)+' mm'],['Tegnet ramme',S.frame?'Ja, farge '+S.fcolor:'Nei']);
+  const out=[['Ark',[['Format',`${paperName} (${W} × ${H} mm)`],['Pennbredde',nf(S.pen)+' mm']]],['Ramme',fr]];
+  S.layers.forEach((L,i)=>{
+    if (!L.on){ out.push([`Lag ${i+1}`,[['Status','Av']]]); return; }
+    const t=L.type, rows=[['Mønster',TYPES[t]]];
+    if (t==='nodes') rows.push(['Nodetype',NODES[L.ntype]],['Plassering',L.nlay==='hex'?'Forskjøvet (bikube)':'Rutenett'],['Nodestørrelse',nf(L.nsize)+' mm'],['Avstand X / Y',nf(L.spacing)+' / '+nf(L.gapy)+' mm']);
+    else if (t!=='radial') rows.push(['Avstand',nf(L.spacing)+' mm']);
+    if (t==='waves') rows.push(['Amplitude',nf(L.amp)+' mm'],['Bølgelengde',nf(L.wave)+' mm']);
+    if (t==='radial') rows.push(['Antall stråler',nf(L.rays)],['Indre radius',nf(L.rin)+' mm'],['Sirkel på indre ring',L.rring?'Ja':'Nei']);
+    rows.push(['Vinkel',nf(L.angle)+'°'],['Forskyv X / Y',nf(L.dx)+' / '+nf(L.dy)+' mm'],['Pennfarge',L.color]);
+    out.push([`Lag ${i+1}`,rows]);
+  });
+  return out;
+}
+let jsPDFp;
+const loadJsPDF=()=> jsPDFp ||= new Promise((res,rej)=>{
+  if (window.jspdf) return res(window.jspdf);
+  const sc=document.createElement('script'); sc.src='https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';
+  sc.onload=()=>res(window.jspdf); sc.onerror=()=>{ jsPDFp=null; rej(); }; document.head.appendChild(sc);
+});
+$('pset').addEventListener('click', async ()=>{
+  msg('Lager PDF …');
+  let lib; try { lib=await loadJsPDF(); } catch(e){ msg('PDF-biblioteket kunne ikke lastes. Bruk .txt i stedet.'); return; }
+  const doc=new lib.jsPDF({unit:'mm',format:'a4',compress:true,floatPrecision:3}), M=16;
+  doc.setFont('helvetica','bold'); doc.setFontSize(18); doc.text('Urtica OpenMoireDesigner: innstillinger', M, 22);
+  doc.setFont('helvetica','normal'); doc.setFontSize(9); doc.setTextColor(90);
+  doc.text(`Lagret ${new Date().toLocaleString('nb-NO')}. Gjenskap designet ved å laste inn .txt-filen, eller lim inn teksten bakerst.`, M, 28);
+  doc.setTextColor(0);
+  // Forhåndsvisning
+  const [W,H]=dims(), box=78, sc=Math.min(box/W, box/H), iw=W*sc, ih=H*sc;
+  // Designet tegnes som vektorlinjer (samme stier som i SVG-en), skalert ned og klippet til arket
+  if (animating) model=build();
+  const ox=M, oy=36;
+  doc.saveGraphicsState();
+  doc.rect(ox, oy, iw, ih, null); doc.clip(); doc.discardPath();
+  doc.setLineCap('round'); doc.setLineJoin('round'); doc.setLineWidth(Math.max(0.03, S.pen*sc));
+  for (const g of model){
+    doc.setDrawColor(g.color);
+    for (const p of g.paths){
+      if (p.length<2) continue;
+      const d=[]; for (let j=1;j<p.length;j++) d.push([(p[j][0]-p[j-1][0])*sc, (p[j][1]-p[j-1][1])*sc]);
+      doc.lines(d, ox+p[0][0]*sc, oy+p[0][1]*sc, [1,1], 'S', false);
+    }
+  }
+  doc.restoreGraphicsState();
+  doc.setLineWidth(0.2); doc.setDrawColor(180); doc.rect(ox, oy, iw, ih);
+  // Ark og ramme til høyre for bildet, lagene i tre kolonner under
+  const secs=describe();
+  const put=(title,rows,x,y,lw)=>{
+    doc.setFont('helvetica','bold'); doc.setFontSize(11); doc.setTextColor(0); doc.text(title, x, y); y+=5.5;
+    doc.setFontSize(8);
+    for (const [k,v] of rows){ doc.setFont('helvetica','normal'); doc.setTextColor(90); doc.text(k, x, y); doc.setTextColor(0); doc.text(String(v), x+lw, y); y+=4.6; }
+    return y+4;
+  };
+  let y=put(secs[0][0],secs[0][1],M+box+8,40,32);
+  y=put(secs[1][0],secs[1][1],M+box+8,y,32);
+  let top=Math.max(y, 36+box+8), y2=top; const cw=(210-2*M)/3;
+  secs.slice(2).forEach(([t,r],i)=>{ y2=Math.max(y2, put(t,r,M+i*cw,top,30)); });
+  y=y2+2;
+  // Rå innstillinger som tekst
+  const raw=JSON.stringify(S);
+  const lines=doc.setFont('courier','normal').setFontSize(7).splitTextToSize(raw, 210-2*M);
+  if (y+10+lines.length*3>287){ doc.addPage(); y=20; }
+  doc.setFont('helvetica','bold'); doc.setFontSize(11); doc.text('Innstillinger som tekst', M, y); y+=5;
+  doc.setFont('courier','normal'); doc.setFontSize(7);
+  for (const ln of lines){ if (y>287){ doc.addPage(); y=20; } doc.text(ln, M, y); y+=3; }
+  const name=fname().replace('moire-','moire-innstillinger-').replace('.svg','.pdf');
+  await saveFile(name, doc.output('arraybuffer'), 'application/pdf');
+});
+$('sset').addEventListener('click', ()=>saveFile(fname().replace('moire-','moire-innstillinger-').replace('.svg','.txt'), settingsText(), 'text/plain'));
+$('lset').addEventListener('change', async e=>{ const f=e.target.files[0]; if (f) importText(await f.text()); e.target.value=''; });
+$('applyset').addEventListener('click', ()=>importText($('settxt').value));
+$('copyset').addEventListener('click', async ()=>{
+  const t=settingsText(); $('settxt').value=t;
+  try { await navigator.clipboard.writeText(t); msg('Innstillingene er kopiert.'); } catch(e){ msg('Innstillingene står i tekstfeltet, kopier dem derfra.'); }
+});
+$('copy').addEventListener('click', async ()=>{
+  const svg=toSVG();
+  try { await navigator.clipboard.writeText(svg); msg('SVG kopiert. Lim inn i en tom fil og lagre som .svg.'); }
+  catch(e){ msg('Kopiering ble blokkert av nettleseren.'); }
+});
+$('rnd').addEventListener('click', ()=>{
+  const types=Object.keys(TYPES), R=(a,b)=>a+Math.random()*(b-a), sp=+R(1.6,4).toFixed(1);
+  S.layers=[0,1,2].map(i=>defLayer({on:i<2||Math.random()<.3, type:types[Math.floor(Math.random()*types.length)], spacing:+(sp*R(.95,1.05)).toFixed(1),
+    angle:i? +R(-12,12).toFixed(1):0, dx:i? +R(-12,12).toFixed(1):0, dy:i? +R(-12,12).toFixed(1):0, amp:+R(1,8).toFixed(1), wave:Math.round(R(15,70)), rays:4*Math.round(R(30,90)), ntype:Object.keys(NODES)[Math.floor(Math.random()*9)], nlay:Math.random()<.5?'grid':'hex', nsize:+R(0.6,sp*0.9).toFixed(1), gapy:+(sp*R(.9,1.1)).toFixed(1), color:'#111111'}));
+  syncUI(); rebuild();
+});
+
+// ---------- p5 forhåndsvisning ----------
+P = new p5(p=>{
+  let scale=1;
+  const fit=()=>{
+    const [W,H]=dims(), box=$('holder');
+    const bw=Math.max(200,box.clientWidth-8), bh=Math.max(260, Math.min(window.innerHeight-130, 1400));
+    scale=Math.min(bw/W, bh/H);
+    p.resizeCanvas(Math.floor(W*scale), Math.floor(H*scale));
+  };
+  p.setup=()=>{ const [W,H]=dims(); p.createCanvas(W,H).parent('holder'); p.pixelDensity(Math.min(2,window.devicePixelRatio||1)); p.noLoop(); fit(); rebuild(); };
+  p.windowResized=()=>{ fit(); p.redraw(); };
+  p.draw=()=>{
+    if (animating){
+      const L=S.layers[1]; L.angle=Math.round((L.angle+0.05)*100)/100; if (L.angle>90) L.angle=-90;
+      $('angle1').value=L.angle; const nb=document.querySelector('.num[data-for="angle1"]'); if (nb!==document.activeElement) nb.value=L.angle;
+      model=build();
+    }
+    const [W,H]=dims();
+    if (Math.abs(p.width-Math.floor(W*scale))>1 || Math.abs(p.height-Math.floor(H*scale))>1) fit();
+    p.background(255); p.push(); p.scale(scale); p.noFill(); p.strokeWeight(S.pen); p.strokeJoin(p.ROUND); p.strokeCap(p.ROUND);
+    for (const g of model){ p.stroke(g.color); for (const pl of g.paths){ p.beginShape(); for (const q of pl) p.vertex(q[0],q[1]); p.endShape(); } }
+    p.pop();
+  };
+});
+new ResizeObserver(()=>{ if(P&&P.windowResized) P.windowResized(); }).observe($('holder'));
+$('paper').addEventListener('change',()=>{ if(P) P.windowResized(); });
+document.querySelector('aside').addEventListener('focusout', e=>{ if (e.target.classList.contains('num')) setTimeout(refreshLabels); });
+
+loadState();
+syncUI();
+}
+</script>
+</body>
+</html>

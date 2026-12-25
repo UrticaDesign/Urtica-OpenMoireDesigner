@@ -1,0 +1,73 @@
+# Urtica OpenMoireDesigner
+
+Et verktøy i nettleseren som lager optiske moiré-mønstre og eksporterer dem som plotteklare SVG-filer
+for penplottere, i ekte millimeter. Hele programmet er én HTML-fil.
+
+*Laget av Urtica design.*
+
+[English summary below](#english-summary)
+
+![Skjermbilde av Urtica OpenMoireDesigner med stråler og sirkler i en rund ramme](eksempler/skjermbilde.png)
+
+## Kom i gang
+
+1. Last ned [`index.html`](index.html).
+2. Åpne filen i en nettleser.
+3. Velg et forhåndsvalg eller trykk «Tilfeldig», juster lagene, og trykk «Last ned SVG».
+
+Programmet trenger nett når det åpnes, fordi p5.js hentes fra cdnjs. PDF-eksporten henter i tillegg jsPDF derfra.
+
+## Funksjoner
+
+- **Tre lag** som legges over hverandre, hvert med eget mønster, avstand, vinkel, forskyvning og pennfarge.
+- **Sju mønstre:** linjer, rutenett, bølger, sirkler, spiral, stråler og noder. Nodene har ni former og kan
+  stå i rutenett eller forskjøvet.
+- **Ramme i åtte former:** rektangel, sirkel, ellipse, trekant, rombe, sekskant, mangekant og stjerne, med valgfri
+  størrelse, rotasjon og plassering. Mønsteret klippes til rammen, og rammen kan tegnes med samme strek.
+- **Ark:** A5, A4, A3 og kvadrat på 140, 200 eller 300 mm.
+- **Tallfelt ved alle slidere**, så verdier kan skrives inn nøyaktig, også utenfor sliderens område.
+- **Innstillinger** kan lagres som tekstfil og lastes inn igjen for å gjenskape et design, eller lagres som PDF
+  med designet i vektor.
+
+## SVG-filen
+
+- Målene er i millimeter: 1 SVG-enhet = 1 mm.
+- Filen har bare stier uten fyll.
+- Hver pennfarge får sitt eget Inkscape-lag, så ett lag er én penn.
+- «Optimaliser» sorterer stiene for å gi kortere pennvei.
+
+Se [eksempel på SVG](eksempler/straler-og-sirkler.svg), [innstillingsfilen](eksempler/straler-og-sirkler.txt)
+som gjenskaper det, og [innstillinger som PDF](eksempler/innstillinger.pdf).
+
+## Bygge inn på Google Sites
+
+Velg **Sett inn › Bygg inn › Bygg inn kode**, og lim inn hele innholdet i `index.html`. Hvis nedlasting blokkeres
+der, kan du bruke «Kopier SVG» og kopiere innstillingene som tekst.
+
+## Personvern
+
+Designet og innstillingene blir i nettleseren din og sendes ikke noe sted. Siden henter p5.js og jsPDF fra
+cdnjs og skrifttypen fra Google Fonts, så disse tjenestene mottar vanlige nettforespørsler.
+
+## Lisens
+
+- **Kildekode:** © 2026 Urtica design, GNU General Public License v3.0, se [LICENSE](LICENSE). Den som deler en endret
+  versjon, må også dele kildekoden under samme lisens.
+- **Tegningene du lager:** helt frie til privat og kommersiell bruk.
+
+Kode og skrift fra andre har egne lisenser og hentes over nett:
+
+| Hva | Lisens |
+|---|---|
+| [p5.js](https://p5js.org/) 1.11.1 | LGPL-2.1 |
+| [jsPDF](https://github.com/parallax/jsPDF) 2.5.1 | MIT |
+| [Hanken Grotesk](https://fonts.google.com/specimen/Hanken+Grotesk) | SIL Open Font License 1.1 |
+
+## English summary
+
+**Urtica OpenMoireDesigner** is a browser tool that layers lines, grids, waves, circles, spirals, rays and nodes into
+optical moiré patterns, and exports them as plot-ready SVG for pen plotters in real millimetres, with one Inkscape
+layer per pen colour. Download [`index.html`](index.html) and open it in a browser (it needs internet access to load p5.js).
+Settings can be saved as text and loaded again to recreate a design. The interface is in Norwegian.
+
+License: [GNU GPL v3.0](LICENSE) © 2026 Urtica design. The drawings you make are yours.

@@ -1,0 +1,74 @@
+Urtica OpenMoireDesigner innstillinger
+Lagret 25.12.2026, 07:06:53
+Last inn denne filen igjen for å gjenskape designet.
+
+{
+  "paper": "140x140",
+  "clip": "circle",
+  "fw": 120,
+  "fh": 120,
+  "fn": 7,
+  "fin": 50,
+  "frot": 0,
+  "fx": 0,
+  "fy": 0,
+  "pen": 0.3,
+  "frame": true,
+  "fcolor": "#111111",
+  "layers": [
+    {
+      "on": true,
+      "type": "radial",
+      "spacing": 3,
+      "angle": 0,
+      "dx": 0,
+      "dy": 0,
+      "amp": 4,
+      "wave": 30,
+      "rays": 240,
+      "rin": 0,
+      "rring": false,
+      "ntype": "circle",
+      "nlay": "grid",
+      "nsize": 1.5,
+      "gapy": 3,
+      "color": "#111111"
+    },
+    {
+      "on": true,
+      "type": "circles",
+      "spacing": 2.5,
+      "angle": 0,
+      "dx": 6,
+      "dy": -4,
+      "amp": 4,
+      "wave": 30,
+      "rays": 180,
+      "rin": 0,
+      "rring": false,
+      "ntype": "circle",
+      "nlay": "grid",
+      "nsize": 1.5,
+      "gapy": 3,
+      "color": "#111111"
+    },
+    {
+      "on": false,
+      "type": "lines",
+      "spacing": 3,
+      "angle": 0,
+      "dx": 0,
+      "dy": 0,
+      "amp": 4,
+      "wave": 30,
+      "rays": 180,
+      "rin": 0,
+      "rring": false,
+      "ntype": "circle",
+      "nlay": "grid",
+      "nsize": 1.5,
+      "gapy": 3,
+      "color": "#111111"
+    }
+  ]
+}
