@@ -1,0 +1,20 @@
+name: Uten nett
+# Lager en ny utgivelse med frakoblet-filen, så den kan lastes ned direkte fra releases/latest/download/.
+on:
+  push:
+    branches: [main]
+    paths: ['uten-nett/**', '.github/workflows/uten-nett.yml']
+permissions:
+  contents: write
+concurrency: uten-nett
+jobs:
+  utgivelse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "uten-nett-$GITHUB_RUN_NUMBER" uten-nett/*.html --latest --target "$GITHUB_SHA" \
+            --title "Versjon uten nett $(date -u +%d.%m.%Y)" \
+            --notes 'Last ned HTML-filen og åpne den i nettleseren på en datamaskin. / Download the HTML file and open it in a browser on a computer.'

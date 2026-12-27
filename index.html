@@ -34,6 +34,9 @@ select,input[type=number],input[type=color]{font:inherit;font-size:16px;backgrou
 input[type=color]{padding:2px;width:52px}
 button{font:inherit;font-weight:500;border:1px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:4px;padding:10px 14px;min-height:44px;cursor:pointer}
 button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+button:disabled{opacity:.45;cursor:default}
+#link{width:100%;font:13px/1.4 ui-monospace,monospace;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:8px;min-height:40px;margin:6px 0 12px}
+[data-uten-nett] #offline{display:none}
 button.go{background:var(--acc);color:#111;border-color:#111}
 .btns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
 .layer{border-top:1px solid var(--line);padding:10px 0}
@@ -68,6 +71,8 @@ summary{cursor:pointer;font-weight:500}
     <button class="go" id="dl">Last ned SVG</button>
     <button id="copy">Kopier SVG</button>
     <button id="rnd">Tilfeldig</button>
+    <button id="undo" disabled>Angre</button>
+    <button id="redo" disabled>Gjør om</button>
   </div>
   <div class="btns">
     <button id="sset">Lagre innstillinger (.txt)</button>
@@ -79,7 +84,9 @@ summary{cursor:pointer;font-weight:500}
     <textarea id="settxt" rows="6" spellcheck="false" aria-label="Innstillinger som tekst"></textarea>
     <div class="btns"><button id="applyset">Bruk innstillingene</button><button id="copyset">Kopier nåværende</button></div>
   </details>
+  <div class="btns"><button id="share">Del design</button></div>
   <div id="msg" role="status"></div>
+  <input type="text" id="link" readonly hidden aria-label="Lenke til designet">
 
   <fieldset>
     <legend>Ark</legend>
@@ -130,6 +137,13 @@ summary{cursor:pointer;font-weight:500}
     <div class="row2"><label for="opt">Optimaliser</label><span><input type="checkbox" id="opt" checked style="width:22px;height:22px;vertical-align:middle"> <small>kortere pennvei</small></span></div>
   </fieldset>
 
+  <details id="offline">
+    <summary>Bruk uten nett</summary>
+    <p><a href="https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/releases/latest/download/Urtica-OpenMoireDesigner-uten-nett.html" target="_blank" rel="noopener">Last ned versjon uten nett</a></p>
+    <p>Åpne HTML-filen i nettleseren på en datamaskin. Alt er bygget inn, så den virker uten nett.</p>
+    <p>På iPhone og iPad: åpne nettsiden i Safari, trykk Del-knappen og velg «Legg til på Hjem-skjerm». Åpne den én gang derfra med nett. Etterpå virker den uten nett.</p>
+    <p><a href="https://urticadesign.github.io/Urtica-OpenMoireDesigner/" target="_blank" rel="noopener">Åpne nettsiden</a></p>
+  </details>
   <details>
     <summary>Om eksporten</summary>
     <p>SVG-en er i millimeter (viewBox = arkets mål), har bare <code>path</code>-elementer uten fyll, og hver pennfarge får sitt eget lag i Inkscape/AxiDraw. Mønsterlag og ramme med samme farge havner i samme lag, så ett lag er én penn.</p>
@@ -296,6 +310,19 @@ const I18N = {
   "Innstillingene står i tekstfeltet, kopier dem derfra.": ["Indstillingerne står i tekstfeltet, kopiér dem derfra.", "Inställningarna står i textfältet, kopiera dem därifrån.", "The settings are in the text field, copy them from there.", "Die Einstellungen stehen im Textfeld, kopiere sie von dort."],
   "SVG kopiert. Lim inn i en tom fil og lagre som .svg.": ["SVG kopieret. Indsæt i en tom fil, og gem som .svg.", "SVG kopierad. Klistra in i en tom fil och spara som .svg.", "SVG copied. Paste into an empty file and save as .svg.", "SVG kopiert. In eine leere Datei einfügen und als .svg speichern."],
   "Kopiering ble blokkert av nettleseren.": ["Kopiering blev blokeret af browseren.", "Kopieringen blockerades av webbläsaren.", "Copying was blocked by the browser.", "Das Kopieren wurde vom Browser blockiert."],
+  "Angre": ["Fortryd", "Ångra", "Undo", "Rückgängig"],
+  "Gjør om": ["Gentag", "Gör om", "Redo", "Wiederholen"],
+  "Del design": ["Del design", "Dela design", "Share design", "Design teilen"],
+  "Lenke til designet": ["Link til designet", "Länk till designen", "Link to the design", "Link zum Design"],
+  "Lenken er kopiert. Den som åpner den, får akkurat dette designet.": ["Linket er kopieret. Den, der åbner det, får præcis dette design.", "Länken är kopierad. Den som öppnar den får exakt den här designen.", "Link copied. Whoever opens it gets exactly this design.", "Der Link ist kopiert. Wer ihn öffnet, bekommt genau dieses Design."],
+  "Marker lenken under og kopier den.": ["Markér linket herunder, og kopiér det.", "Markera länken nedan och kopiera den.", "Select the link below and copy it.", "Markiere den Link unten und kopiere ihn."],
+  "Det delte designet er åpnet. Trykk «Angre» for å få tilbake ditt eget.": ["Det delte design er åbnet. Tryk på «Fortryd» for at få dit eget tilbage.", "Den delade designen är öppnad. Tryck på ”Ångra” för att få tillbaka din egen.", "The shared design is open. Press \"Undo\" to get your own back.", "Das geteilte Design ist geöffnet. Mit „Rückgängig“ holst du dein eigenes zurück."],
+  "Lenken er ufullstendig eller ødelagt. Be om å få den tilsendt på nytt.": ["Linket er ufuldstændigt eller ødelagt. Bed om at få det tilsendt igen.", "Länken är ofullständig eller trasig. Be om att få den skickad igen.", "The link is incomplete or broken. Ask for it to be sent again.", "Der Link ist unvollständig oder beschädigt. Bitte darum, ihn noch einmal zu schicken."],
+  "Bruk uten nett": ["Brug uden net", "Använd utan nät", "Use offline", "Offline nutzen"],
+  "Last ned versjon uten nett": ["Download version uden net", "Ladda ned version utan nät", "Download offline version", "Offline-Version herunterladen"],
+  "Åpne HTML-filen i nettleseren på en datamaskin. Alt er bygget inn, så den virker uten nett.": ["Åbn HTML-filen i browseren på en computer. Alt er bygget ind, så den virker uden net.", "Öppna HTML-filen i webbläsaren på en dator. Allt är inbyggt, så den fungerar utan nät.", "Open the HTML file in the browser on a computer. Everything is built in, so it works without internet.", "Öffne die HTML-Datei im Browser auf einem Computer. Alles ist eingebaut, sie funktioniert also ohne Internet."],
+  "Åpne nettsiden": ["Åbn hjemmesiden", "Öppna webbplatsen", "Open the website", "Website öffnen"],
+  "På iPhone og iPad: åpne nettsiden i Safari, trykk Del-knappen og velg «Legg til på Hjem-skjerm». Åpne den én gang derfra med nett. Etterpå virker den uten nett.": ["På iPhone og iPad: åbn hjemmesiden i Safari, tryk på Del-knappen, og vælg «Føj til hjemmeskærm». Åbn den én gang derfra med net. Derefter virker den uden net.", "På iPhone och iPad: öppna webbplatsen i Safari, tryck på Dela-knappen och välj ”Lägg till på hemskärmen”. Öppna den en gång därifrån med nät. Sedan fungerar den utan nät.", "On iPhone and iPad: open the website in Safari, tap the Share button and choose \"Add to Home Screen\". Open it once from there while online. After that it works offline.", "Auf iPhone und iPad: Öffne die Website in Safari, tippe auf die Teilen-Taste und wähle „Zum Home-Bildschirm“. Öffne sie von dort einmal mit Internet. Danach funktioniert sie offline."],
 };
 const LANGKEY='moire-generator-lang';
 let lang='nb';
@@ -573,16 +600,30 @@ function framePath(W,H){
 }
 // Husk innstillingene i nettleseren, så designet ikke nullstilles om siden lastes på nytt (f.eks. ved nedlasting)
 const KEY='moire-generator-v1'; let saveT;
-function saveState(){ clearTimeout(saveT); saveT=setTimeout(()=>{ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }, 150); }
-function loadState(){ try{ const d=JSON.parse(localStorage.getItem(KEY)||'null'); if (d) applyState(d); }catch(e){} }
-function applyState(d){
-  {
-    for (const k of Object.keys(S)) if (k!=='layers' && k in d && typeof d[k]===typeof S[k]) S[k]=d[k];
-    if (Array.isArray(d.layers) && d.layers.length===3) S.layers=d.layers.map(L=>defLayer(L));
+function saveState(){
+  if (borrowed){ // et delt design lagres først når det er endret
+    if (snap()===borrowed) return;
+    borrowed=null; try { history.replaceState(null,'',location.pathname+location.search); } catch(e){}
   }
+  clearTimeout(saveT); saveT=setTimeout(()=>{ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }, 150); }
+function loadState(){ try{ const d=JSON.parse(localStorage.getItem(KEY)||'null'); if (d) applyState(d); }catch(e){} }
+// Verdier fra fil, innlimt tekst eller lenke: ukjente valg og ugyldige tall byttes med standard
+const LIM={pen:[0.05,50],fw:[1,5000],fh:[1,5000],fn:[3,500],fin:[1,1000],spacing:[0.3,1000],gapy:[0.3,1000],amp:[0,1000],wave:[1,10000],rays:[1,20000],rin:[0,5000],nsize:[0.1,1000]};
+function clean(v,def,k){
+  if (typeof def==='boolean') return typeof v==='boolean' ? v : def;
+  if (typeof def==='number'){ const [a,b]=LIM[k]||[-1000,1000]; return typeof v==='number' && isFinite(v) ? Math.min(b,Math.max(a,v)) : def; }
+  if (k==='color'||k==='fcolor') return /^#[0-9a-f]{6}$/i.test(v) ? v : def;
+  const ok = k==='type' ? TYPES : k==='ntype' ? NODES : k==='nlay' ? {grid:1,hex:1} : null;
+  return (ok ? typeof v==='string' && Object.hasOwn(ok,v) : [...$(k).options].some(o=>o.value===v)) ? v : def;
+}
+function applyState(d){
+  for (const k of Object.keys(S)) if (k!=='layers' && k in d) S[k]=clean(d[k],S[k],k);
+  if (Array.isArray(d.layers) && d.layers.length===3) S.layers=d.layers.map(L=>{
+    const o=defLayer(); for (const k of Object.keys(o)) if (L && k in L) o[k]=clean(L[k],o[k],k); return o;
+  });
 }
 function rebuild(){
-  saveState();
+  saveState(); histNote(); $('link').hidden=true;
   model=build();
   let n=0, len=0;
   for (const g of model){ n+=g.paths.length; for (const p of g.paths) for (let j=1;j<p.length;j++) len+=Math.hypot(p[j][0]-p[j-1][0], p[j][1]-p[j-1][1]); }
@@ -649,6 +690,7 @@ async function saveFile(name, data, mime){
 }
 function importText(txt){
   try{
+    const l=parseLink(txt); if (l) txt=JSON.stringify(l);
     const a=txt.indexOf('{'), b=txt.lastIndexOf('}'); if (a<0||b<a) throw 0;
     const d=JSON.parse(txt.slice(a,b+1).replace(/\s+/g,'')); if (!d || !Array.isArray(d.layers)) throw 0;
     applyState(d); $('preset').value=''; syncUI(); rebuild(); if (P) P.windowResized(); msg(T('Innstillingene er lastet inn.'));
@@ -751,6 +793,83 @@ $('rnd').addEventListener('click', ()=>{
   syncUI(); rebuild();
 });
 
+// ---------- Angre og gjør om ----------
+const hist=[]; let hi=-1, histT;
+const snap=()=>JSON.stringify(S);
+function histCommit(){
+  clearTimeout(histT); const s=snap();
+  if (hi>=0 && hist[hi]===s) return;
+  hist.splice(hi+1); hist.push(s); if (hist.length>200) hist.shift();
+  hi=hist.length-1; histBtns();
+}
+// Et dra i en slider blir ett steg: steget lagres når slideren slippes eller etter en liten pause
+function histNote(){ clearTimeout(histT); if (!animating) histT=setTimeout(histCommit,600); $('undo').disabled = hi<1 && snap()===hist[hi]; }
+function histBtns(){ $('undo').disabled=hi<1; $('redo').disabled=hi>=hist.length-1; }
+function histGo(d){
+  if (animating){ animating=false; $('anim').checked=false; if (P) P.noLoop(); }
+  histCommit();
+  if (!hist[hi+d]) return;
+  hi+=d; applyState(JSON.parse(hist[hi])); $('preset').value='';
+  syncUI(); rebuild(); clearTimeout(histT); histBtns(); if (P) P.windowResized();
+}
+$('undo').addEventListener('click', ()=>histGo(-1));
+$('redo').addEventListener('click', ()=>histGo(1));
+for (const ev of ['click','change']) document.addEventListener(ev, ()=>{ if (!animating) histCommit(); }, true);
+document.addEventListener('keydown', e=>{
+  if (!(e.ctrlKey||e.metaKey) || e.altKey) return;
+  const k=e.key.toLowerCase(), t=e.target;
+  if (k!=='z' && k!=='y') return;
+  if (t.matches('textarea,input[type=number],input[type=text]')) return; // tekstfelt har sin egen angre
+  e.preventDefault(); histGo(k==='y'||e.shiftKey ? 1 : -1);
+});
+
+// ---------- Delingslenke ----------
+// Hele designet ligger etter # i lenken, så nettleseren sender det aldri til serveren. Verdiene står i fast
+// rekkefølge: nye innstillinger legges til på slutten, og ingen flyttes, ellers slutter gamle lenker å virke.
+const SHARE_URL='https://urticadesign.github.io/Urtica-OpenMoireDesigner/';
+const LINK_S=['paper','clip','fw','fh','fn','fin','frot','fx','fy','pen','frame','fcolor'];
+const LINK_L=['on','type','spacing','angle','dx','dy','amp','wave','rays','rin','rring','ntype','nlay','nsize','gapy','color'];
+const framed=(()=>{ try { return window.top!==window; } catch(e){ return true; } })();
+const onSite=!framed && location.protocol==='https:' && location.hostname.endsWith('.github.io');
+function designLink(){
+  const a=[LINK_S.map(k=>S[k]), ...S.layers.map(L=>LINK_L.map(k=>L[k]))];
+  return (onSite ? location.origin+location.pathname : SHARE_URL)+'#d1='+btoa(JSON.stringify(a)).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+}
+function parseLink(text){ // null: ingen eller ødelagt lenke
+  const m=String(text).match(/#d1=([\w-]+)/); if (!m) return null;
+  try {
+    const a=JSON.parse(atob(m[1].replace(/-/g,'+').replace(/_/g,'/')));
+    if (!Array.isArray(a) || a.length!==4 || !a.every(Array.isArray)) return null;
+    const obj=(keys,v)=>Object.fromEntries(keys.slice(0,v.length).map((k,i)=>[k,v[i]]));
+    return {...obj(LINK_S,a[0]), layers:a.slice(1).map(v=>obj(LINK_L,v))};
+  } catch(e){ return null; }
+}
+// Et åpnet design lagres ikke over mottakerens eget før mottakeren endrer noe
+let borrowed=null;
+function openHash(){
+  if (!location.hash.startsWith('#d1=')) return false;
+  const d=parseLink(location.hash);
+  if (!d){ msg(T('Lenken er ufullstendig eller ødelagt. Be om å få den tilsendt på nytt.')); return false; }
+  histCommit(); const own=snap(); applyState(d);
+  if (snap()!==own){ borrowed=snap(); histCommit(); msg(T('Det delte designet er åpnet. Trykk «Angre» for å få tilbake ditt eget.')); }
+  $('preset').value=''; return true;
+}
+addEventListener('hashchange', ()=>{ if (openHash()){ syncUI(); rebuild(); if (P) P.windowResized(); } });
+$('share').addEventListener('click', async ()=>{
+  const link=designLink(); $('link').hidden=false; $('link').value=link;
+  try { await navigator.clipboard.writeText(link); msg(T('Lenken er kopiert. Den som åpner den, får akkurat dette designet.')); }
+  catch(e){ $('link').focus(); $('link').select(); msg(T('Marker lenken under og kopier den.')); }
+});
+$('link').addEventListener('focus', ()=>$('link').select());
+
+// ---------- Nettsiden som app ----------
+// Bare på GitHub Pages: siden kan legges på Hjem-skjermen og åpnes uten nett.
+if (onSite && !document.documentElement.hasAttribute('data-uten-nett')){
+  const add=(rel,href)=>{ const l=document.createElement('link'); l.rel=rel; l.href=href; document.head.appendChild(l); };
+  add('manifest','manifest.webmanifest'); add('apple-touch-icon','ikoner/ikon-180.png'); add('icon','ikoner/ikon-192.png');
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
+}
+
 // ---------- p5 forhåndsvisning ----------
 P = new p5(p=>{
   let scale=1;
@@ -800,8 +919,10 @@ let startLang=(navigator.language||'').slice(0,2);
 try{ startLang=localStorage.getItem(LANGKEY)||startLang; }catch(e){}
 
 loadState();
-syncUI();
+histCommit();
 setLang(startLang);
+openHash();
+syncUI();
 }
 </script>
 </body>

@@ -11,11 +11,15 @@ for penplottere, i millimeter. Hele programmet er én HTML-fil.
 
 ## Kom i gang
 
-1. Last ned [`index.html`](index.html).
-2. Åpne filen i en nettleser.
-3. Velg et forhåndsvalg eller trykk «Tilfeldig», juster lagene, og trykk «Last ned SVG».
+1. [Åpne generatoren](https://urticadesign.github.io/Urtica-OpenMoireDesigner/) i nettleseren.
+2. Velg et forhåndsvalg eller trykk «Tilfeldig», juster lagene, og trykk «Last ned SVG».
 
-Programmet trenger nett når det åpnes, fordi p5.js hentes fra cdnjs. PDF-eksporten henter i tillegg jsPDF derfra.
+### Uten nett
+
+[Last ned HTML-filen](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/releases/latest/download/Urtica-OpenMoireDesigner-uten-nett.html)
+og åpne den i nettleseren på en datamaskin. p5.js, jsPDF og skrifttypen er bygget inn, så alt virker uten nett.
+På iPhone og iPad: åpne [nettsiden](https://urticadesign.github.io/Urtica-OpenMoireDesigner/) i Safari, legg den til på
+Hjem-skjermen og åpne den én gang derfra med nett.
 
 ## Funksjoner
 
@@ -28,6 +32,9 @@ Programmet trenger nett når det åpnes, fordi p5.js hentes fra cdnjs. PDF-ekspo
 - **Tallfelt ved alle slidere**, så verdier kan skrives inn nøyaktig, også utenfor sliderens område.
 - **Innstillinger** kan lagres som tekstfil og lastes inn igjen for å gjenskape et design, eller lagres som PDF
   med designet i vektor.
+- **Angre og gjør om** for alle endringer i designet, også med Ctrl/Cmd+Z og Ctrl/Cmd+Shift+Z.
+- **Del design:** en lenke som åpner samme design hos mottakeren. Hele designet ligger i selve lenken, og ingenting
+  lagres på nett.
 - **Fem språk:** norsk, dansk, svensk, engelsk og tysk, med språkvelger øverst. Innstillingsfiler kan lastes inn uansett språk.
 
 ## SVG-filen
@@ -49,6 +56,12 @@ der, kan du bruke «Kopier SVG» og kopiere innstillingene som tekst.
 
 Designet og innstillingene blir i nettleseren din og sendes ikke noe sted. Siden henter p5.js og jsPDF fra
 cdnjs og skrifttypen fra Google Fonts, så disse tjenestene mottar vanlige nettforespørsler.
+HTML-filen for bruk uten nett henter ingenting.
+
+## For utviklere
+
+`index.html` er hele programmet. Kjør `python3 verktoy/bygg-uten-nett.py` etter hver endring i den, så `uten-nett/` følger med.
+Når den nye filen er på `main`, lages en ny utgivelse automatisk. `sw.js` viser samme fil når nettsiden åpnes uten nett.
 
 ## Lisens
 
@@ -56,7 +69,7 @@ cdnjs og skrifttypen fra Google Fonts, så disse tjenestene mottar vanlige nettf
   versjon, må også dele kildekoden under samme lisens.
 - **Tegningene du lager:** helt frie til privat og kommersiell bruk.
 
-Kode og skrift fra andre har egne lisenser og hentes over nett:
+Kode og skrift fra andre har egne lisenser. `index.html` henter dem over nett, og de er bygget inn i filen for bruk uten nett:
 
 | Hva | Lisens |
 |---|---|
@@ -68,8 +81,9 @@ Kode og skrift fra andre har egne lisenser og hentes over nett:
 
 **Urtica OpenMoireDesigner** is a browser tool that layers lines, grids, waves, circles, spirals, rays and nodes into
 optical moiré patterns, and exports them as plot-ready SVG for pen plotters in real millimetres, with one Inkscape
-layer per pen colour. Download [`index.html`](index.html) and open it in a browser (it needs internet access to load p5.js).
-Settings can be saved as text and loaded again to recreate a design. The interface is available in Norwegian,
+layer per pen colour. [Open the generator](https://urticadesign.github.io/Urtica-OpenMoireDesigner/) online, or
+[download the offline HTML file](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/releases/latest/download/Urtica-OpenMoireDesigner-uten-nett.html) and open it in a browser on a computer.
+Designs can be shared as a link, and settings can be saved as text and loaded again to recreate a design. The interface is available in Norwegian,
 Danish, Swedish, English and German; pick a language at the top of the page.
 
 License: [GNU GPL v3.0](LICENSE) © 2026 Urtica design. The drawings you make are yours.
