@@ -69,6 +69,7 @@ summary{cursor:pointer;font-weight:500}
 <aside>
   <div class="btns">
     <button class="go" id="dl">Last ned SVG</button>
+    <button id="png">Last ned PNG</button>
     <button id="copy">Kopier SVG</button>
     <button id="rnd">Tilfeldig</button>
     <button id="undo" disabled>Angre</button>
@@ -323,6 +324,8 @@ const I18N = {
   "Åpne HTML-filen i nettleseren på en datamaskin. Alt er bygget inn, så den virker uten nett.": ["Åbn HTML-filen i browseren på en computer. Alt er bygget ind, så den virker uden net.", "Öppna HTML-filen i webbläsaren på en dator. Allt är inbyggt, så den fungerar utan nät.", "Open the HTML file in the browser on a computer. Everything is built in, so it works without internet.", "Öffne die HTML-Datei im Browser auf einem Computer. Alles ist eingebaut, sie funktioniert also ohne Internet."],
   "Åpne nettsiden": ["Åbn hjemmesiden", "Öppna webbplatsen", "Open the website", "Website öffnen"],
   "På iPhone og iPad: åpne nettsiden i Safari, trykk Del-knappen og velg «Legg til på Hjem-skjerm». Åpne den én gang derfra med nett. Etterpå virker den uten nett.": ["På iPhone og iPad: åbn hjemmesiden i Safari, tryk på Del-knappen, og vælg «Føj til hjemmeskærm». Åbn den én gang derfra med net. Derefter virker den uden net.", "På iPhone och iPad: öppna webbplatsen i Safari, tryck på Dela-knappen och välj ”Lägg till på hemskärmen”. Öppna den en gång därifrån med nät. Sedan fungerar den utan nät.", "On iPhone and iPad: open the website in Safari, tap the Share button and choose \"Add to Home Screen\". Open it once from there while online. After that it works offline.", "Auf iPhone und iPad: Öffne die Website in Safari, tippe auf die Teilen-Taste und wähle „Zum Home-Bildschirm“. Öffne sie von dort einmal mit Internet. Danach funktioniert sie offline."],
+  "Last ned PNG": ["Download PNG", "Ladda ned PNG", "Download PNG", "PNG herunterladen"],
+  "Lager PNG …": ["Laver PNG …", "Skapar PNG …", "Creating PNG …", "PNG wird erstellt …"],
 };
 const LANGKEY='moire-generator-lang';
 let lang='nb';
@@ -675,10 +678,10 @@ $('dl').addEventListener('click', async ()=>{
 });
 // ---------- Innstillinger som tekstfil ----------
 const settingsText = () => `${T('Urtica OpenMoireDesigner innstillinger')}\n${T('Lagret {0}', new Date().toLocaleString(LOCALES[lang]))}\n${T('Last inn denne filen igjen for å gjenskape designet.')}\n\n${JSON.stringify(S,null,2)}\n`;
-async function saveFile(name, data, mime){
+async function saveFile(name, data, mime, help='Bruk kopier-knappen.'){
   if (dlApi){
     try { await dlApi.save({filename:name, data}); msg(T('Lagret {0}',name)); }
-    catch(e){ msg(e && e.code==='declined' ? T('Nedlasting avbrutt.') : T('Nedlasting gikk ikke her. Bruk kopier-knappen.')); }
+    catch(e){ msg(e && e.code==='declined' ? T('Nedlasting avbrutt.') : T('Nedlasting gikk ikke her. '+help)); }
     return;
   }
   try {
@@ -686,7 +689,7 @@ async function saveFile(name, data, mime){
     const a=document.createElement('a'); a.href=url; a.download=name; document.body.appendChild(a); a.click(); a.remove();
     setTimeout(()=>URL.revokeObjectURL(url), 4000);
     msg(T('Laster ned {0}.',name));
-  } catch(e){ msg(T('Nedlasting blokkert. Bruk kopier-knappen.')); }
+  } catch(e){ msg(T('Nedlasting blokkert. '+help)); }
 }
 function importText(txt){
   try{
@@ -696,6 +699,34 @@ function importText(txt){
     applyState(d); $('preset').value=''; syncUI(); rebuild(); if (P) P.windowResized(); msg(T('Innstillingene er lastet inn.'));
   }catch(e){ msg(T('Fant ingen gyldige innstillinger i teksten.')); }
 }
+// ---------- PNG ----------
+// Hele arket på hvit bakgrunn i 300 dpi. Store ark får litt lavere oppløsning, fordi Safari ikke tåler større lerret.
+const PNG_MAX=16.7e6;
+function pngCanvas(){
+  if (animating) model=build();
+  const [W,H]=dims(), dpi=Math.min(300, Math.floor(Math.sqrt(PNG_MAX/(W*H))*25.4)), k=dpi/25.4;
+  const cv=document.createElement('canvas'); cv.width=Math.round(W*k); cv.height=Math.round(H*k);
+  const g=cv.getContext('2d'); g.fillStyle='#fff'; g.fillRect(0,0,cv.width,cv.height);
+  g.scale(k,k); g.lineWidth=S.pen; g.lineCap=g.lineJoin='round';
+  for (const m of model){ g.strokeStyle=m.color; for (const p of m.paths){ g.beginPath(); p.forEach((q,j)=>j ? g.lineTo(q[0],q[1]) : g.moveTo(q[0],q[1])); g.stroke(); } }
+  return {cv,dpi};
+}
+// Skriver oppløsningen inn i filen (pHYs rett etter IHDR), så den får riktig størrelse i mm ved utskrift
+function pngDpi(buf,dpi){
+  const src=new Uint8Array(buf), c=new Uint8Array(21), v=new DataView(c.buffer), ppm=Math.round(dpi/0.0254);
+  v.setUint32(0,9); c.set([112,72,89,115],4); v.setUint32(8,ppm); v.setUint32(12,ppm); c[16]=1;
+  let crc=-1; for (let i=4;i<17;i++){ crc^=c[i]; for (let n=0;n<8;n++) crc=(crc>>>1)^(crc&1 ? 0xEDB88320 : 0); }
+  v.setUint32(17,~crc>>>0);
+  const out=new Uint8Array(src.length+21); out.set(src.subarray(0,33)); out.set(c,33); out.set(src.subarray(33),54);
+  return out.buffer;
+}
+$('png').addEventListener('click', async ()=>{
+  const help='Bruk «Kopier SVG».', name=fname().replace('.svg','.png'); msg(T('Lager PNG …'));
+  try {
+    const {cv,dpi}=pngCanvas(), blob=await new Promise(r=>cv.toBlob(r,'image/png')); if (!blob) throw 0;
+    await saveFile(name, pngDpi(await blob.arrayBuffer(),dpi), 'image/png', help);
+  } catch(e){ msg(T('Nedlasting gikk ikke her. '+help)); }
+});
 // ---------- Innstillinger som PDF (lesbar oversikt + forhåndsvisning) ----------
 const CLIPS={rect:'Rektangel',circle:'Sirkel',ellipse:'Ellipse',tri:'Trekant',diamond:'Rombe',hex:'Sekskant',poly:'Mangekant',star:'Stjerne'};
 const nf=v=>dec(String(Math.round(v*1000)/1000));

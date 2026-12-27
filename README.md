@@ -32,6 +32,7 @@ Hjem-skjermen og åpne den én gang derfra med nett.
 - **Tallfelt ved alle slidere**, så verdier kan skrives inn nøyaktig, også utenfor sliderens område.
 - **Innstillinger** kan lagres som tekstfil og lastes inn igjen for å gjenskape et design, eller lagres som PDF
   med designet i vektor.
+- **PNG** av hele arket på hvit bakgrunn i 300 dpi, litt lavere for A3.
 - **Angre og gjør om** for alle endringer i designet, også med Ctrl/Cmd+Z og Ctrl/Cmd+Shift+Z.
 - **Del design:** en lenke som åpner samme design hos mottakeren. Hele designet ligger i selve lenken, og ingenting
   lagres på nett.
