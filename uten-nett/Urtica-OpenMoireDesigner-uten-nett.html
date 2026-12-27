@@ -33,6 +33,11 @@ select,input[type=number],input[type=color]{font:inherit;font-size:16px;backgrou
 input[type=color]{padding:2px;width:52px}
 button{font:inherit;font-weight:500;border:1px solid var(--ink);background:var(--bg);color:var(--ink);border-radius:4px;padding:10px 14px;min-height:44px;cursor:pointer}
 button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+#home{background:var(--plane);border-bottom:1px solid var(--line);padding:14px 18px}
+#home h2{margin:0 0 6px;font-size:18px;font-weight:700}
+#home ol{margin:0 0 12px;padding-left:1.4em;max-width:46em}
+#home li{margin:6px 0}
+#home svg{vertical-align:-4px}
 button:disabled{opacity:.45;cursor:default}
 #link{width:100%;font:13px/1.4 ui-monospace,monospace;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:8px;min-height:40px;margin:6px 0 12px}
 [data-uten-nett] #offline{display:none}
@@ -64,6 +69,17 @@ summary{cursor:pointer;font-weight:500}
     <option value="de">Deutsch</option>
   </select></label>
 </header>
+<noscript><p style="margin:0;padding:14px 18px;background:#ffe600;color:#111">Generatoren virker ikke i denne visningen. På iPhone og iPad: åpne nettsiden i Safari. / The generator does not work in this view. On iPhone and iPad: open the website in Safari.<br><a href="https://urticadesign.github.io/Urtica-OpenMoireDesigner/" style="color:#111">urticadesign.github.io/Urtica-OpenMoireDesigner</a></p></noscript>
+<section id="home" hidden aria-labelledby="homeh">
+  <h2 id="homeh">Legg generatoren på Hjem-skjermen</h2>
+  <ol>
+    <li id="homesite"><span>Åpne nettsiden i Safari. Det går ikke fra den nedlastede filen.</span> <a href="https://urticadesign.github.io/Urtica-OpenMoireDesigner/" target="_blank" rel="noopener">Åpne nettsiden</a></li>
+    <li><span>Trykk Del-knappen i Safari, firkanten med pil opp. Ser du den ikke, trykk på de tre prikkene først.</span> <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9H5v12h14V9h-3M12 15V2M8 6l4-4 4 4"/></svg></li>
+    <li>Rull ned og velg «Legg til på Hjem-skjerm». Trykk deretter «Legg til».</li>
+    <li>Åpne generatoren fra det nye ikonet én gang mens du har nett. Etterpå virker den også uten nett.</li>
+  </ol>
+  <button id="homehide">Skjul</button>
+</section>
 <main>
 <aside>
   <div class="btns">
@@ -1309,6 +1325,12 @@ const I18N = {
   "På iPhone og iPad: åpne nettsiden i Safari, trykk Del-knappen og velg «Legg til på Hjem-skjerm». Åpne den én gang derfra med nett. Etterpå virker den uten nett.": ["På iPhone og iPad: åbn hjemmesiden i Safari, tryk på Del-knappen, og vælg «Føj til hjemmeskærm». Åbn den én gang derfra med net. Derefter virker den uden net.", "På iPhone och iPad: öppna webbplatsen i Safari, tryck på Dela-knappen och välj ”Lägg till på hemskärmen”. Öppna den en gång därifrån med nät. Sedan fungerar den utan nät.", "On iPhone and iPad: open the website in Safari, tap the Share button and choose \"Add to Home Screen\". Open it once from there while online. After that it works offline.", "Auf iPhone und iPad: Öffne die Website in Safari, tippe auf die Teilen-Taste und wähle „Zum Home-Bildschirm“. Öffne sie von dort einmal mit Internet. Danach funktioniert sie offline."],
   "Last ned PNG": ["Download PNG", "Ladda ned PNG", "Download PNG", "PNG herunterladen"],
   "Lager PNG …": ["Laver PNG …", "Skapar PNG …", "Creating PNG …", "PNG wird erstellt …"],
+  "Legg generatoren på Hjem-skjermen": ["Føj generatoren til hjemmeskærmen", "Lägg generatorn på hemskärmen", "Put the generator on your Home Screen", "Generator auf den Home-Bildschirm legen"],
+  "Åpne nettsiden i Safari. Det går ikke fra den nedlastede filen.": ["Åbn hjemmesiden i Safari. Det kan ikke gøres fra den downloadede fil.", "Öppna webbplatsen i Safari. Det går inte från den nedladdade filen.", "Open the website in Safari. It cannot be done from the downloaded file.", "Öffne die Website in Safari. Aus der heruntergeladenen Datei geht es nicht."],
+  "Trykk Del-knappen i Safari, firkanten med pil opp. Ser du den ikke, trykk på de tre prikkene først.": ["Tryk på Del-knappen i Safari, firkanten med pil op. Kan du ikke se den, så tryk først på de tre prikker.", "Tryck på Dela-knappen i Safari, fyrkanten med pil upp. Ser du den inte, tryck först på de tre prickarna.", "Tap the Share button in Safari, the square with an arrow pointing up. If you do not see it, tap the three dots first.", "Tippe in Safari auf die Teilen-Taste, das Quadrat mit dem Pfeil nach oben. Siehst du sie nicht, tippe zuerst auf die drei Punkte."],
+  "Rull ned og velg «Legg til på Hjem-skjerm». Trykk deretter «Legg til».": ["Rul ned, og vælg «Føj til hjemmeskærm». Tryk derefter på «Tilføj».", "Bläddra ned och välj ”Lägg till på hemskärmen”. Tryck sedan på ”Lägg till”.", "Scroll down and choose \"Add to Home Screen\". Then tap \"Add\".", "Scrolle nach unten und wähle „Zum Home-Bildschirm“. Tippe dann auf „Hinzufügen“."],
+  "Åpne generatoren fra det nye ikonet én gang mens du har nett. Etterpå virker den også uten nett.": ["Åbn generatoren fra det nye ikon én gang, mens du har net. Derefter virker den også uden net.", "Öppna generatorn från den nya ikonen en gång medan du har nät. Sedan fungerar den även utan nät.", "Open the generator from the new icon once while you are online. After that it also works offline.", "Öffne den Generator einmal über das neue Symbol, solange du Internet hast. Danach funktioniert er auch offline."],
+  "Skjul": ["Skjul", "Dölj", "Hide", "Ausblenden"],
 };
 const LANGKEY='moire-generator-lang';
 let lang='nb';
@@ -1655,7 +1677,7 @@ $('dl').addEventListener('click', async ()=>{
   try {
     const url=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}));
     const a=document.createElement('a'); a.href=url; a.download=name; document.body.appendChild(a); a.click(); a.remove();
-    setTimeout(()=>URL.revokeObjectURL(url), 4000);
+    setTimeout(()=>URL.revokeObjectURL(url), 60000);
     msg(T('Laster ned {0}. Skjer ingenting? Bruk «Kopier SVG».',name));
   } catch(e){ msg(T('Nedlasting blokkert. Bruk «Kopier SVG».')); }
 });
@@ -1670,7 +1692,7 @@ async function saveFile(name, data, mime, help='Bruk kopier-knappen.'){
   try {
     const url=URL.createObjectURL(new Blob([data],{type:mime}));
     const a=document.createElement('a'); a.href=url; a.download=name; document.body.appendChild(a); a.click(); a.remove();
-    setTimeout(()=>URL.revokeObjectURL(url), 4000);
+    setTimeout(()=>URL.revokeObjectURL(url), 60000);
     msg(T('Laster ned {0}.',name));
   } catch(e){ msg(T('Nedlasting blokkert. '+help)); }
 }
@@ -1884,6 +1906,17 @@ if (onSite && !document.documentElement.hasAttribute('data-uten-nett')){
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
 
+// Steg for Hjem-skjermen på iPhone og iPad, til de skjules eller appen er åpnet derfra.
+// iPad oppgir seg som Mac, men har berøringsskjerm.
+{
+  const ua=navigator.userAgent, ios=/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints>1);
+  const HOMEKEY='moire-generator-hjem'; let hidden=false; try{ hidden=localStorage.getItem(HOMEKEY)==='skjult'; }catch(e){}
+  const app=navigator.standalone || matchMedia('(display-mode: standalone)').matches;
+  $('homesite').hidden = onSite && !/CriOS|FxiOS|EdgiOS/.test(ua);
+  $('home').hidden = !ios || app || hidden;
+  $('homehide').addEventListener('click', ()=>{ $('home').hidden=true; try{ localStorage.setItem(HOMEKEY,'skjult'); }catch(e){} });
+}
+
 // ---------- p5 forhåndsvisning ----------
 P = new p5(p=>{
   let scale=1;
@@ -1915,7 +1948,7 @@ document.querySelector('aside').addEventListener('focusout', e=>{ if (e.target.c
 // ---------- Språkvelger ----------
 // Den norske teksten i siden samles én gang; ved språkbytte skrives oversettelsen inn på samme plass
 const uiText=[];
-for (const root of [document.querySelector('header p'), document.querySelector('aside')]){
+for (const root of [document.querySelector('header p'), $('home'), document.querySelector('aside')]){
   const w=document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
   while (w.nextNode()){ const n=w.currentNode, [,pre,t,post]=n.data.match(/^(\s*)([^]*?)(\s*)$/); if (t in I18N) uiText.push(()=>{ n.data=pre+T(t)+post; }); }
 }
