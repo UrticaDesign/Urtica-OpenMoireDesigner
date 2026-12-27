@@ -1,0 +1,45 @@
+🌐 [Norsk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Last-ned-og-lagre) · **Dansk** · [Svenska](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Ladda-ner-och-spara) · [English](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-and-save) · [Deutsch](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Herunterladen-und-speichern)
+
+**[▶ Åbn værktøjet](https://urticadesign.github.io/Urtica-OpenMoireDesigner/)**
+
+**På denne side**
+
+- [SVG-filen](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-og-gem#svg-filen)
+- [Indstillinger som tekst](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-og-gem#indstillinger-som-tekst)
+- [Browseren husker designet](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-og-gem#browseren-husker-designet)
+- [Læg værktøjet ind på Google Sites](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-og-gem#l%C3%A6g-v%C3%A6rkt%C3%B8jet-ind-p%C3%A5-google-sites)
+
+| Knap | Hvad du får |
+|---|---|
+| **Download SVG** | Tegningen til plotteren. |
+| **Kopiér SVG** | Det samme som tekst på udklipsholderen. Indsæt i en tom fil, og gem den som `.svg`. |
+| **Gem indstillinger (.txt)** | En tekstfil, der genskaber designet. |
+| **Indstillinger som PDF** | En oversigt med billede af designet og alle værdierne, god at printe og gemme. |
+| **Indlæs indstillinger** | Åbner en `.txt`-fil, du har gemt. |
+
+### SVG-filen
+
+- Målene er i millimeter, og én enhed er én millimeter.
+- Filen har kun streger, ingen fyld.
+- Hver penfarve har sit eget Inkscape-lag. Lagnavnet begynder med et nummer.
+- **Optimér** sorterer stregerne, så pennen flytter sig kortere. Det bruges kun, når en farve har færre end 4000 stier.
+
+### Indstillinger som tekst
+
+Åbn **Indsæt eller kopiér indstillinger som tekst** for at dele et design uden fil. **Kopiér nuværende** lægger indstillingerne på udklipsholderen. Modtageren indsætter teksten i feltet og trykker på **Brug indstillingerne**.
+
+Har du kun PDF'en, kan du kopiere teksten bagest i den og indsætte den på samme måde.
+
+### Browseren husker designet
+
+Det seneste design er der, når du åbner værktøjet igen i samme browser. Det forsvinder, hvis du sletter browserdata, så gem det, du vil beholde.
+
+### Læg værktøjet ind på Google Sites
+
+1. Åbn [index.html på GitHub](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/blob/main/index.html), og kopiér hele indholdet.
+2. Vælg at indlejre kode fra menuen til at indsætte i Google Sites, og indsæt indholdet.
+3. Blokeres download der, bruger du **Kopiér SVG** og kopierer indstillingerne som tekst.
+
+---
+
+[← Penne og farver](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Penne-og-farver) · [Plot med iDraw og Inkscape →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plot-med-iDraw-og-Inkscape)

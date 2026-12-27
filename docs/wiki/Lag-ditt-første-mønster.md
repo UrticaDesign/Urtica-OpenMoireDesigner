@@ -1,0 +1,43 @@
+🌐 **Norsk** · [Dansk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Lav-dit-f%C3%B8rste-m%C3%B8nster) · [Svenska](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/G%C3%B6r-ditt-f%C3%B6rsta-m%C3%B6nster) · [English](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Make-your-first-pattern) · [Deutsch](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Mach-dein-erstes-Muster)
+
+**[▶ Åpne verktøyet](https://urticadesign.github.io/Urtica-OpenMoireDesigner/)**
+
+**På denne siden**
+
+- [Slik er skjermen delt opp](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Lag-ditt-f%C3%B8rste-m%C3%B8nster#slik-er-skjermen-delt-opp)
+- [Skriv inn nøyaktige tall](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Lag-ditt-f%C3%B8rste-m%C3%B8nster#skriv-inn-n%C3%B8yaktige-tall)
+- [Når du bruker Tilfeldig](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Lag-ditt-f%C3%B8rste-m%C3%B8nster#n%C3%A5r-du-bruker-tilfeldig)
+
+1. Åpne [verktøyet](https://urticadesign.github.io/Urtica-OpenMoireDesigner/).
+2. Velg språk i menyen 🌐 øverst til høyre.
+3. Velg arket du skal plotte på, under **Format**.
+4. Velg et utgangspunkt under **Forhåndsvalg**, for eksempel **Sirkler i forskyvning**.
+5. Finn **Lag 2** og dra sakte i **Vinkel (°)** eller **Forskyv X**. Se hvordan mønsteret flytter seg mye, selv om du bare drar litt.
+6. Sett **Pennbredde** til samme bredde som pennen din. Da viser arket omtrent hvor tett det blir.
+7. Trykk **Last ned SVG**. Filen legger seg blant nedlastingene dine.
+8. Plott filen. Fremgangsmåten står i [Plott med iDraw og Inkscape](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plott-med-iDraw-og-Inkscape).
+
+> Trykk **Lagre innstillinger (.txt)** når du har laget noe du liker. SVG-filen kan ikke lastes inn igjen, men innstillingsfilen kan.
+
+### Slik er skjermen delt opp
+
+| Del | Hva du gjør der |
+|---|---|
+| Knappene øverst | Last ned, kopier, lagre og last inn. **Tilfeldig** lager et nytt design. |
+| **Ark** | Papirformat, pennbredde og forhåndsvalg. |
+| **Ramme** | Formen mønsteret klippes til. |
+| **Lag 1**, **Lag 2** og **Lag 3** | Hvert lag har sitt eget mønster og sin egen pennfarge. Slå laget av og på med avkrysningsboksen. |
+| **Forhåndsvisning** | Animasjon og kortere pennvei. |
+| Under arket | Størrelse, antall penner, antall stier og hvor mange meter strek det blir. |
+
+### Skriv inn nøyaktige tall
+
+Alle glidebrytere har et tallfelt ved siden av. Der kan du skrive nøyaktige verdier, også verdier utenfor glidebryterens område. Minste avstand mellom linjer er 0,3 mm.
+
+### Når du bruker Tilfeldig
+
+**Tilfeldig** bytter ut alle tre lagene og gjør dem svarte. Arket og rammen blir som før. Knappen kan ikke angres, så lagre innstillingene først hvis du vil beholde det du har.
+
+---
+
+[← Startside](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Home) · [Slik virker moiré →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Slik-virker-moir%C3%A9)
