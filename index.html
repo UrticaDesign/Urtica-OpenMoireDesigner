@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="no">
+<html lang="nb">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Urtica OpenMoireDesigner</title>
-<meta name="claude:search" content="Et verktøy som lager moiré-mønstre av overlappende linjer, sirkler, spiraler, bølger, rutenett og noder (prikker, kryss, små figurer), og eksporterer dem som rene SVG-stier til penplotter. Man justerer avstand, vinkel og forskyvning for hvert lag med slidere eller tallfelt og ser interferensen live. Rammen kan være rektangel, sirkel, ellipse, trekant, rombe, sekskant, mangekant eller stjerne. Svart-hvitt arbeidsflate med kontroller til venstre og arket til høyre, bygget med p5.js.">
+<meta name="claude:search" content="Et verktøy som lager moiré-mønstre av overlappende linjer, sirkler, spiraler, bølger, rutenett og noder (prikker, kryss, små figurer), og eksporterer dem som rene SVG-stier til penplotter. Man justerer avstand, vinkel og forskyvning for hvert lag med slidere eller tallfelt og ser interferensen live. Rammen kan være rektangel, sirkel, ellipse, trekant, rombe, sekskant, mangekant eller stjerne. Svart-hvitt arbeidsflate med kontroller til venstre og arket til høyre, bygget med p5.js. Språkvelger øverst: norsk, dansk, svensk, engelsk og tysk.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -14,7 +14,9 @@
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
 header{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:baseline;justify-content:space-between;padding:14px 18px;border-bottom:1px solid var(--line)}
 h1{font-size:clamp(22px,3vw,32px);line-height:1.05;margin:0;font-weight:500}
-header p{margin:0;font-size:14px;opacity:.75}
+header p{margin:0;font-size:14px;opacity:.75;flex:1 1 20em}
+.lang{display:inline-flex;align-items:center;gap:6px;align-self:center}
+.lang select{width:auto}
 main{display:grid;grid-template-columns:minmax(280px,340px) minmax(0,1fr);min-height:calc(100vh - 60px)}
 aside{background:var(--plane);padding:14px 16px 24px;overflow-y:auto;max-height:calc(100vh - 60px)}
 #stage{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px;gap:10px}
@@ -52,6 +54,13 @@ summary{cursor:pointer;font-weight:500}
 <header>
   <h1>Urtica OpenMoireDesigner</h1>
   <p>Lag over lag med linjer. Interferensen oppstår der de møtes. Eksporteres som rene stier for penplotter.</p>
+  <label class="lang" title="Språk / Sprog / Language / Sprache">🌐 <select id="lang" aria-label="Språk / Sprog / Language / Sprache">
+    <option value="nb">Norsk</option>
+    <option value="da">Dansk</option>
+    <option value="sv">Svenska</option>
+    <option value="en">English</option>
+    <option value="de">Deutsch</option>
+  </select></label>
 </header>
 <main>
 <aside>
@@ -140,6 +149,158 @@ summary{cursor:pointer;font-weight:500}
 <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.1/p5.min.js"></script>
 <script>
 {
+// ---------- Språk ----------
+// Norsk er kildespråket: teksten i koden er nøkkelen, og oversettelsene står i rekkefølgen dansk, svensk, engelsk, tysk.
+// Ny tekst må inn her på alle språk. {0}, {1} … byttes med verdier. Språket er ikke en del av innstillingene som lagres.
+const LANGS = ['da','sv','en','de'], LOCALES = {nb:'nb-NO', da:'da-DK', sv:'sv-SE', en:'en-GB', de:'de-DE'};
+const I18N = {
+  "Lag over lag med linjer. Interferensen oppstår der de møtes. Eksporteres som rene stier for penplotter.": ["Lag på lag af linjer. Interferensen opstår, hvor de mødes. Eksporteres som rene stier til penplotter.", "Lager på lager av linjer. Interferensen uppstår där de möts. Exporteras som rena banor för pennplotter.", "Layer upon layer of lines. The interference appears where they meet. Exported as clean paths for pen plotters.", "Ebene über Ebene aus Linien. Die Interferenz entsteht, wo sie sich treffen. Export als reine Pfade für Stiftplotter."],
+  "Last ned SVG": ["Download SVG", "Ladda ned SVG", "Download SVG", "SVG herunterladen"],
+  "Kopier SVG": ["Kopiér SVG", "Kopiera SVG", "Copy SVG", "SVG kopieren"],
+  "Tilfeldig": ["Tilfældig", "Slumpmässigt", "Random", "Zufällig"],
+  "Lagre innstillinger (.txt)": ["Gem indstillinger (.txt)", "Spara inställningar (.txt)", "Save settings (.txt)", "Einstellungen speichern (.txt)"],
+  "Innstillinger som PDF": ["Indstillinger som PDF", "Inställningar som PDF", "Settings as PDF", "Einstellungen als PDF"],
+  "Last inn innstillinger": ["Indlæs indstillinger", "Läs in inställningar", "Load settings", "Einstellungen laden"],
+  "Lim inn eller kopier innstillinger som tekst": ["Indsæt eller kopiér indstillinger som tekst", "Klistra in eller kopiera inställningar som text", "Paste or copy settings as text", "Einstellungen als Text einfügen oder kopieren"],
+  "Innstillinger som tekst": ["Indstillinger som tekst", "Inställningar som text", "Settings as text", "Einstellungen als Text"],
+  "Bruk innstillingene": ["Brug indstillingerne", "Använd inställningarna", "Apply settings", "Einstellungen anwenden"],
+  "Kopier nåværende": ["Kopiér nuværende", "Kopiera nuvarande", "Copy current", "Aktuelle kopieren"],
+  "Ark": ["Ark", "Ark", "Sheet", "Blatt"],
+  "Format": ["Format", "Format", "Format", "Format"],
+  "A4 stående": ["A4 stående", "A4 stående", "A4 portrait", "A4 Hochformat"],
+  "A4 liggende": ["A4 liggende", "A4 liggande", "A4 landscape", "A4 Querformat"],
+  "A3 stående": ["A3 stående", "A3 stående", "A3 portrait", "A3 Hochformat"],
+  "A3 liggende": ["A3 liggende", "A3 liggande", "A3 landscape", "A3 Querformat"],
+  "A5 stående": ["A5 stående", "A5 stående", "A5 portrait", "A5 Hochformat"],
+  "Kvadrat 140 mm": ["Kvadrat 140 mm", "Kvadrat 140 mm", "Square 140 mm", "Quadrat 140 mm"],
+  "Kvadrat 200 mm": ["Kvadrat 200 mm", "Kvadrat 200 mm", "Square 200 mm", "Quadrat 200 mm"],
+  "Kvadrat 300 mm": ["Kvadrat 300 mm", "Kvadrat 300 mm", "Square 300 mm", "Quadrat 300 mm"],
+  "Pennbredde": ["Penbredde", "Pennbredd", "Pen width", "Stiftbreite"],
+  "Pennbredde i mm": ["Penbredde i mm", "Pennbredd i mm", "Pen width in mm", "Stiftbreite in mm"],
+  "Forhåndsvalg": ["Forvalg", "Förval", "Preset", "Vorlage"],
+  "Velg …": ["Vælg …", "Välj …", "Choose …", "Auswählen …"],
+  "Ramme": ["Ramme", "Ram", "Frame", "Rahmen"],
+  "Form": ["Form", "Form", "Shape", "Form"],
+  "Rektangel": ["Rektangel", "Rektangel", "Rectangle", "Rechteck"],
+  "Sirkel": ["Cirkel", "Cirkel", "Circle", "Kreis"],
+  "Ellipse": ["Ellipse", "Ellips", "Ellipse", "Ellipse"],
+  "Trekant": ["Trekant", "Triangel", "Triangle", "Dreieck"],
+  "Rombe": ["Rombe", "Romb", "Rhombus", "Raute"],
+  "Sekskant": ["Sekskant", "Sexhörning", "Hexagon", "Sechseck"],
+  "Mangekant": ["Polygon", "Månghörning", "Polygon", "Vieleck"],
+  "Stjerne": ["Stjerne", "Stjärna", "Star", "Stern"],
+  "Bredde (mm)": ["Bredde (mm)", "Bredd (mm)", "Width (mm)", "Breite (mm)"],
+  "Diameter (mm)": ["Diameter (mm)", "Diameter (mm)", "Diameter (mm)", "Durchmesser (mm)"],
+  "Høyde (mm)": ["Højde (mm)", "Höjd (mm)", "Height (mm)", "Höhe (mm)"],
+  "Hjørner": ["Hjørner", "Hörn", "Corners", "Ecken"],
+  "Indre radius %": ["Indre radius %", "Inre radie %", "Inner radius %", "Innenradius %"],
+  "Rotasjon (°)": ["Rotation (°)", "Rotation (°)", "Rotation (°)", "Drehung (°)"],
+  "Flytt X": ["Flyt X", "Flytta X", "Move X", "Verschieben X"],
+  "Flytt Y": ["Flyt Y", "Flytta Y", "Move Y", "Verschieben Y"],
+  "Tegn ramme": ["Tegn ramme", "Rita ram", "Draw frame", "Rahmen zeichnen"],
+  "samme strek som mønsteret": ["samme streg som mønstret", "samma streck som mönstret", "same line as the pattern", "gleicher Strich wie das Muster"],
+  "Rammens bredde i mm": ["Rammens bredde i mm", "Ramens bredd i mm", "Frame width in mm", "Breite des Rahmens in mm"],
+  "Rammens høyde i mm": ["Rammens højde i mm", "Ramens höjd i mm", "Frame height in mm", "Höhe des Rahmens in mm"],
+  "Antall hjørner": ["Antal hjørner", "Antal hörn", "Number of corners", "Anzahl der Ecken"],
+  "Stjernens indre radius i prosent": ["Stjernens indre radius i procent", "Stjärnans inre radie i procent", "Inner radius of the star in per cent", "Innenradius des Sterns in Prozent"],
+  "Rammens rotasjon": ["Rammens rotation", "Ramens rotation", "Frame rotation", "Drehung des Rahmens"],
+  "Flytt rammen sidelengs": ["Flyt rammen sidelæns", "Flytta ramen i sidled", "Move the frame sideways", "Rahmen seitlich verschieben"],
+  "Flytt rammen opp og ned": ["Flyt rammen op og ned", "Flytta ramen upp och ned", "Move the frame up and down", "Rahmen nach oben und unten verschieben"],
+  "Rammens farge": ["Rammens farve", "Ramens färg", "Frame colour", "Farbe des Rahmens"],
+  "Lag 1": ["Lag 1", "Lager 1", "Layer 1", "Ebene 1"],
+  "Lag 2": ["Lag 2", "Lager 2", "Layer 2", "Ebene 2"],
+  "Lag 3": ["Lag 3", "Lager 3", "Layer 3", "Ebene 3"],
+  "på": ["til", "på", "on", "an"],
+  "Mønster": ["Mønster", "Mönster", "Pattern", "Muster"],
+  "Linjer": ["Linjer", "Linjer", "Lines", "Linien"],
+  "Rutenett": ["Gitter", "Rutnät", "Grid", "Raster"],
+  "Bølger": ["Bølger", "Vågor", "Waves", "Wellen"],
+  "Sirkler": ["Cirkler", "Cirklar", "Circles", "Kreise"],
+  "Spiral": ["Spiral", "Spiral", "Spiral", "Spirale"],
+  "Stråler": ["Stråler", "Strålar", "Rays", "Strahlen"],
+  "Noder": ["Noder", "Noder", "Nodes", "Knoten"],
+  "Avstand (mm)": ["Afstand (mm)", "Avstånd (mm)", "Spacing (mm)", "Abstand (mm)"],
+  "Avstand X (mm)": ["Afstand X (mm)", "Avstånd X (mm)", "Spacing X (mm)", "Abstand X (mm)"],
+  "Avstand Y (mm)": ["Afstand Y (mm)", "Avstånd Y (mm)", "Spacing Y (mm)", "Abstand Y (mm)"],
+  "Vinkel (°)": ["Vinkel (°)", "Vinkel (°)", "Angle (°)", "Winkel (°)"],
+  "Forskyv X": ["Forskyd X", "Förskjut X", "Offset X", "Versatz X"],
+  "Forskyv Y": ["Forskyd Y", "Förskjut Y", "Offset Y", "Versatz Y"],
+  "Amplitude": ["Amplitude", "Amplitud", "Amplitude", "Amplitude"],
+  "Bølgelengde": ["Bølgelængde", "Våglängd", "Wavelength", "Wellenlänge"],
+  "Antall stråler": ["Antal stråler", "Antal strålar", "Number of rays", "Anzahl der Strahlen"],
+  "Indre radius (mm)": ["Indre radius (mm)", "Inre radie (mm)", "Inner radius (mm)", "Innenradius (mm)"],
+  "Sirkel på indre ring": ["Cirkel på indre ring", "Cirkel på inre ring", "Circle on inner ring", "Kreis am Innenring"],
+  "Nodetype": ["Nodetype", "Nodtyp", "Node type", "Knotentyp"],
+  "Fylt prikk": ["Fyldt prik", "Fylld prick", "Filled dot", "Gefüllter Punkt"],
+  "Kryss": ["Kryds", "Kryss", "Cross", "Kreuz"],
+  "Pluss": ["Plus", "Plus", "Plus", "Plus"],
+  "Kvadrat": ["Kvadrat", "Kvadrat", "Square", "Quadrat"],
+  "Strek": ["Streg", "Streck", "Dash", "Strich"],
+  "Plassering": ["Placering", "Placering", "Arrangement", "Anordnung"],
+  "Forskjøvet (bikube)": ["Forskudt (bikube)", "Förskjutet (bikupa)", "Offset (honeycomb)", "Versetzt (Waben)"],
+  "Nodestørrelse": ["Nodestørrelse", "Nodstorlek", "Node size", "Knotengröße"],
+  "Pennfarge": ["Penfarve", "Pennfärg", "Pen colour", "Stiftfarbe"],
+  "Klassisk linjer": ["Klassiske linjer", "Klassiska linjer", "Classic lines", "Klassische Linien"],
+  "Sirkler i forskyvning": ["Forskudte cirkler", "Förskjutna cirklar", "Offset circles", "Versetzte Kreise"],
+  "Spiral over linjer": ["Spiral over linjer", "Spiral över linjer", "Spiral over lines", "Spirale über Linien"],
+  "Noder i rutenett": ["Noder i gitter", "Noder i rutnät", "Nodes in a grid", "Knoten im Raster"],
+  "Kryss og prikker": ["Krydser og prikker", "Kryss och prickar", "Crosses and dots", "Kreuze und Punkte"],
+  "Stråler og sirkler": ["Stråler og cirkler", "Strålar och cirklar", "Rays and circles", "Strahlen und Kreise"],
+  "Tre rutenett": ["Tre gitre", "Tre rutnät", "Three grids", "Drei Raster"],
+  "Forhåndsvisning": ["Forhåndsvisning", "Förhandsvisning", "Preview", "Vorschau"],
+  "Animer lag 2": ["Animér lag 2", "Animera lager 2", "Animate layer 2", "Ebene 2 animieren"],
+  "Optimaliser": ["Optimér", "Optimera", "Optimise", "Optimieren"],
+  "kortere pennvei": ["kortere penvej", "kortare pennväg", "shorter pen travel", "kürzerer Stiftweg"],
+  "Om eksporten": ["Om eksporten", "Om exporten", "About the export", "Über den Export"],
+  "SVG-en er i millimeter (viewBox = arkets mål), har bare": ["SVG-filen er i millimeter (viewBox = arkets mål), har kun", "SVG-filen är i millimeter (viewBox = arkets mått), har bara", "The SVG is in millimetres (viewBox = sheet size), contains only", "Die SVG-Datei ist in Millimetern (viewBox = Blattmaße), enthält nur"],
+  "-elementer uten fyll, og hver pennfarge får sitt eget lag i Inkscape/AxiDraw. Mønsterlag og ramme med samme farge havner i samme lag, så ett lag er én penn.": ["-elementer uden fyld, og hver penfarve får sit eget lag i Inkscape/AxiDraw. Mønsterlag og ramme med samme farve havner i samme lag, så ét lag er én pen.", "-element utan fyllning, och varje pennfärg får ett eget lager i Inkscape/AxiDraw. Mönsterlager och ram med samma färg hamnar i samma lager, så ett lager är en penna.", " elements without fill, and gives each pen colour its own layer in Inkscape/AxiDraw. Pattern layers and frame with the same colour end up in the same layer, so one layer is one pen.", "-Elemente ohne Füllung, und jede Stiftfarbe bekommt eine eigene Ebene in Inkscape/AxiDraw. Musterebenen und Rahmen mit derselben Farbe landen in derselben Ebene, also ist eine Ebene ein Stift."],
+  "Om og lisens": ["Om og licens", "Om och licens", "About and licence", "Info und Lizenz"],
+  "Urtica OpenMoireDesigner er laget av Urtica design. Kildekoden er åpen under GNU General Public License v3.0 (GPLv3). Tegningene du lager, er helt frie til privat og kommersiell bruk.": ["Urtica OpenMoireDesigner er lavet af Urtica design. Kildekoden er åben under GNU General Public License v3.0 (GPLv3). Tegningerne, du laver, er helt frie til privat og kommerciel brug.", "Urtica OpenMoireDesigner är gjort av Urtica design. Källkoden är öppen under GNU General Public License v3.0 (GPLv3). Teckningarna du gör är helt fria för privat och kommersiellt bruk.", "Urtica OpenMoireDesigner is made by Urtica design. The source code is open under the GNU General Public License v3.0 (GPLv3). The drawings you make are entirely free for private and commercial use.", "Urtica OpenMoireDesigner stammt von Urtica design. Der Quellcode ist offen unter der GNU General Public License v3.0 (GPLv3). Die Zeichnungen, die du erstellst, sind für private und kommerzielle Nutzung völlig frei."],
+  "Bruker p5.js (LGPL-2.1), jsPDF (MIT) og skrifttypen Hanken Grotesk (SIL OFL 1.1).": ["Bruger p5.js (LGPL-2.1), jsPDF (MIT) og skrifttypen Hanken Grotesk (SIL OFL 1.1).", "Använder p5.js (LGPL-2.1), jsPDF (MIT) och typsnittet Hanken Grotesk (SIL OFL 1.1).", "Uses p5.js (LGPL-2.1), jsPDF (MIT) and the typeface Hanken Grotesk (SIL OFL 1.1).", "Verwendet p5.js (LGPL-2.1), jsPDF (MIT) und die Schrift Hanken Grotesk (SIL OFL 1.1)."],
+  "{0} penn(er) · {1} stier · {2} m linje": ["{0} pen(ne) · {1} stier · {2} m linje", "{0} penna/pennor · {1} banor · {2} m linje", "{0} pen(s) · {1} paths · {2} m of line", "{0} Stift(e) · {1} Pfade · {2} m Linie"],
+  "Penn": ["Pen", "Penna", "Pen", "Stift"],
+  "Lagret {0}": ["Gemt {0}", "Sparat {0}", "Saved {0}", "{0} gespeichert"],
+  "Nedlasting avbrutt.": ["Download afbrudt.", "Nedladdningen avbröts.", "Download cancelled.", "Download abgebrochen."],
+  "Nedlasting gikk ikke her. Bruk «Kopier SVG».": ["Download virkede ikke her. Brug «Kopiér SVG».", "Nedladdningen fungerade inte här. Använd ”Kopiera SVG”.", "Download did not work here. Use \"Copy SVG\".", "Der Download ging hier nicht. Nutze „SVG kopieren“."],
+  "Laster ned {0}. Skjer ingenting? Bruk «Kopier SVG».": ["Downloader {0}. Sker der ikke noget? Brug «Kopiér SVG».", "Laddar ned {0}. Händer inget? Använd ”Kopiera SVG”.", "Downloading {0}. Nothing happening? Use \"Copy SVG\".", "{0} wird heruntergeladen. Passiert nichts? Nutze „SVG kopieren“."],
+  "Nedlasting blokkert. Bruk «Kopier SVG».": ["Download blokeret. Brug «Kopiér SVG».", "Nedladdningen blockerades. Använd ”Kopiera SVG”.", "Download blocked. Use \"Copy SVG\".", "Download blockiert. Nutze „SVG kopieren“."],
+  "Nedlasting gikk ikke her. Bruk kopier-knappen.": ["Download virkede ikke her. Brug kopiér-knappen.", "Nedladdningen fungerade inte här. Använd kopieringsknappen.", "Download did not work here. Use the copy button.", "Der Download ging hier nicht. Nutze die Kopieren-Schaltfläche."],
+  "Laster ned {0}.": ["Downloader {0}.", "Laddar ned {0}.", "Downloading {0}.", "{0} wird heruntergeladen."],
+  "Nedlasting blokkert. Bruk kopier-knappen.": ["Download blokeret. Brug kopiér-knappen.", "Nedladdningen blockerades. Använd kopieringsknappen.", "Download blocked. Use the copy button.", "Download blockiert. Nutze die Kopieren-Schaltfläche."],
+  "moire-innstillinger-": ["moire-indstillinger-", "moire-installningar-", "moire-settings-", "moire-einstellungen-"],
+  "Urtica OpenMoireDesigner innstillinger": ["Urtica OpenMoireDesigner indstillinger", "Urtica OpenMoireDesigner inställningar", "Urtica OpenMoireDesigner settings", "Urtica OpenMoireDesigner Einstellungen"],
+  "Last inn denne filen igjen for å gjenskape designet.": ["Indlæs denne fil igen for at genskabe designet.", "Läs in den här filen igen för att återskapa designen.", "Load this file again to recreate the design.", "Lade diese Datei wieder, um das Design wiederherzustellen."],
+  "Innstillingene er lastet inn.": ["Indstillingerne er indlæst.", "Inställningarna är inlästa.", "The settings have been loaded.", "Die Einstellungen sind geladen."],
+  "Fant ingen gyldige innstillinger i teksten.": ["Fandt ingen gyldige indstillinger i teksten.", "Hittade inga giltiga inställningar i texten.", "No valid settings found in the text.", "Keine gültigen Einstellungen im Text gefunden."],
+  "Diameter": ["Diameter", "Diameter", "Diameter", "Durchmesser"],
+  "Bredde": ["Bredde", "Bredd", "Width", "Breite"],
+  "Høyde": ["Højde", "Höjd", "Height", "Höhe"],
+  "Rotasjon": ["Rotation", "Rotation", "Rotation", "Drehung"],
+  "Indre radius": ["Indre radius", "Inre radie", "Inner radius", "Innenradius"],
+  "Flytt X / Y": ["Flyt X / Y", "Flytta X / Y", "Move X / Y", "Verschieben X / Y"],
+  "Tegnet ramme": ["Tegnet ramme", "Ritad ram", "Drawn frame", "Gezeichneter Rahmen"],
+  "Ja, farge {0}": ["Ja, farve {0}", "Ja, färg {0}", "Yes, colour {0}", "Ja, Farbe {0}"],
+  "Ja": ["Ja", "Ja", "Yes", "Ja"],
+  "Nei": ["Nej", "Nej", "No", "Nein"],
+  "Status": ["Status", "Status", "Status", "Status"],
+  "Av": ["Fra", "Av", "Off", "Aus"],
+  "Avstand X / Y": ["Afstand X / Y", "Avstånd X / Y", "Spacing X / Y", "Abstand X / Y"],
+  "Avstand": ["Afstand", "Avstånd", "Spacing", "Abstand"],
+  "Vinkel": ["Vinkel", "Vinkel", "Angle", "Winkel"],
+  "Forskyv X / Y": ["Forskyd X / Y", "Förskjut X / Y", "Offset X / Y", "Versatz X / Y"],
+  "Lager PDF …": ["Laver PDF …", "Skapar PDF …", "Creating PDF …", "PDF wird erstellt …"],
+  "PDF-biblioteket kunne ikke lastes. Bruk .txt i stedet.": ["PDF-biblioteket kunne ikke indlæses. Brug .txt i stedet.", "PDF-biblioteket kunde inte läsas in. Använd .txt i stället.", "The PDF library could not be loaded. Use .txt instead.", "Die PDF-Bibliothek konnte nicht geladen werden. Nutze stattdessen .txt."],
+  "Urtica OpenMoireDesigner: innstillinger": ["Urtica OpenMoireDesigner: indstillinger", "Urtica OpenMoireDesigner: inställningar", "Urtica OpenMoireDesigner: settings", "Urtica OpenMoireDesigner: Einstellungen"],
+  "Lagret {0}. Gjenskap designet ved å laste inn .txt-filen, eller lim inn teksten bakerst.": ["Gemt {0}. Genskab designet ved at indlæse .txt-filen, eller indsæt teksten bagerst.", "Sparat {0}. Återskapa designen genom att läsa in .txt-filen, eller klistra in texten längst bak.", "Saved {0}. Recreate the design by loading the .txt file, or paste in the text at the end.", "Gespeichert {0}. Zum Wiederherstellen die .txt-Datei laden oder den Text am Ende einfügen."],
+  "Innstillingene er kopiert.": ["Indstillingerne er kopieret.", "Inställningarna är kopierade.", "The settings have been copied.", "Die Einstellungen sind kopiert."],
+  "Innstillingene står i tekstfeltet, kopier dem derfra.": ["Indstillingerne står i tekstfeltet, kopiér dem derfra.", "Inställningarna står i textfältet, kopiera dem därifrån.", "The settings are in the text field, copy them from there.", "Die Einstellungen stehen im Textfeld, kopiere sie von dort."],
+  "SVG kopiert. Lim inn i en tom fil og lagre som .svg.": ["SVG kopieret. Indsæt i en tom fil, og gem som .svg.", "SVG kopierad. Klistra in i en tom fil och spara som .svg.", "SVG copied. Paste into an empty file and save as .svg.", "SVG kopiert. In eine leere Datei einfügen und als .svg speichern."],
+  "Kopiering ble blokkert av nettleseren.": ["Kopiering blev blokeret af browseren.", "Kopieringen blockerades av webbläsaren.", "Copying was blocked by the browser.", "Das Kopieren wurde vom Browser blockiert."],
+};
+const LANGKEY='moire-generator-lang';
+let lang='nb';
+const T = (s,...v) => (lang==='nb' ? s : I18N[s]?.[LANGS.indexOf(lang)] ?? s).replace(/\{(\d)\}/g, (m,i)=>v[i]);
+
 const TYPES = {lines:'Linjer', grid:'Rutenett', waves:'Bølger', circles:'Sirkler', spiral:'Spiral', radial:'Stråler', nodes:'Noder'};
 const NODES = {circle:'Sirkel', dot:'Fylt prikk', cross:'Kryss', plus:'Pluss', square:'Kvadrat', tri:'Trekant', hex:'Sekskant', star:'Stjerne', dash:'Strek'};
 const defLayer = (o={}) => Object.assign({on:true,type:'lines',spacing:3,angle:0,dx:0,dy:0,amp:4,wave:30,rays:180,rin:0,rring:false,ntype:'circle',nlay:'grid',nsize:1.5,gapy:3,color:'#111111'},o);
@@ -158,6 +319,7 @@ const PRESETS = {
 const S = {paper:'210x297', clip:'rect', fw:170, fh:257, fn:7, fin:50, frot:0, fx:0, fy:0, pen:0.3, frame:false, fcolor:'#111111', layers:structuredClone(PRESETS['Klassisk linjer'].layers)};
 
 const $ = id => document.getElementById(id);
+const dec = s => lang==='en' ? s : s.replace('.',','); // desimaltegn
 const msg = t => { $('msg').textContent = t; };
 
 // ---------- UI ----------
@@ -185,7 +347,7 @@ function layerHTML(i){
   </div>`;
 }
 $('layers').innerHTML = [0,1,2].map(layerHTML).join('');
-$('preset').innerHTML += Object.keys(PRESETS).map(k=>`<option>${k}</option>`).join('');
+$('preset').innerHTML += Object.keys(PRESETS).map(k=>`<option value="${k}">${k}</option>`).join('');
 
 function syncUI(){
   for (const k of ['paper','clip','pen','fcolor',...FNUM]) $(k).value = S[k];
@@ -201,13 +363,13 @@ function refreshLabels(){
   S.layers.forEach((L,i)=>{
     const box = document.querySelector(`.layer[data-i="${i}"]`);
     const nd=L.type==='nodes', show = {spacing: L.type!=='radial', angle:true, dx:true, dy:true, amp:L.type==='waves', wave:L.type==='waves', rays:L.type==='radial', rin:L.type==='radial', rring:L.type==='radial', ntype:nd, nlay:nd, nsize:nd, gapy:nd};
-    box.querySelector(`[for=spacing${i}]`).textContent = nd ? 'Avstand X (mm)' : 'Avstand (mm)';
+    box.querySelector(`[for=spacing${i}]`).textContent = T(nd ? 'Avstand X (mm)' : 'Avstand (mm)');
     box.querySelectorAll('[data-k]').forEach(r=>r.classList.toggle('hide', !show[r.dataset.k]));
     box.style.opacity = L.on ? 1 : .55;
   });
   const c=S.clip, fshow={fw:true, fh:c!=='circle', fn:c==='poly'||c==='star', fin:c==='star', frot:c!=='circle', fx:true, fy:true};
   document.querySelectorAll('#ff .row').forEach(r=>r.classList.toggle('hide', !fshow[r.dataset.f]));
-  $('ff').querySelector('[for=fw]').textContent = c==='circle' ? 'Diameter (mm)' : 'Bredde (mm)';
+  $('ff').querySelector('[for=fw]').textContent = T(c==='circle' ? 'Diameter (mm)' : 'Bredde (mm)');
 }
 const FNUM=['fw','fh','fn','fin','frot','fx','fy'];
 function getVal(id){ const m=id.match(/^([a-z]+)(\d)$/); return m ? S.layers[+m[2]][m[1]] : S[id]; }
@@ -396,8 +558,8 @@ function build(){
   return S.layers.map((L,i)=>{
     if (!L.on) return null;
     const out=[]; for (const pl of layerPaths(L,W,H)) clipPolyline(pl, inside, out);
-    return {id:'lag'+(i+1), color:L.color, label:`${i+1} Lag ${i+1} ${TYPES[L.type]}`, paths: (!animating && $('opt').checked && out.length<4000) ? optimize(out) : out};
-  }).filter(Boolean).concat(S.frame ? [{id:'ramme', color:S.fcolor, label:'Ramme', paths:[framePath(W,H)]}] : []);
+    return {id:'lag'+(i+1), color:L.color, label:`${i+1} ${T('Lag '+(i+1))} ${T(TYPES[L.type])}`, paths: (!animating && $('opt').checked && out.length<4000) ? optimize(out) : out};
+  }).filter(Boolean).concat(S.frame ? [{id:'ramme', color:S.fcolor, label:T('Ramme'), paths:[framePath(W,H)]}] : []);
 }
 // Rammen følger klippeformen nøyaktig, som én lukket sti
 function framePath(W,H){
@@ -425,7 +587,7 @@ function rebuild(){
   let n=0, len=0;
   for (const g of model){ n+=g.paths.length; for (const p of g.paths) for (let j=1;j<p.length;j++) len+=Math.hypot(p[j][0]-p[j-1][0], p[j][1]-p[j-1][1]); }
   const [W,H]=dims();
-  $('stats').textContent = `${W} × ${H} mm · ${new Set(model.map(g=>g.color.toLowerCase())).size} penn(er) · ${n.toLocaleString('nb-NO')} stier · ${(len/1000).toFixed(1).replace('.',',')} m linje`;
+  $('stats').textContent = `${W} × ${H} mm · ${T('{0} penn(er) · {1} stier · {2} m linje', new Set(model.map(g=>g.color.toLowerCase())).size, n.toLocaleString(LOCALES[lang]), dec((len/1000).toFixed(1)))}`;
   if (P) P.redraw();
 }
 
@@ -444,7 +606,7 @@ function toSVG(){
   const groups=[...byColor].map(([c,e],k)=>{
     const paths=($('opt').checked && e.paths.length<4000 ? optimize(e.paths) : e.paths).concat(e.frame);
     const ps = paths.map(p=>`    <path d="M${p.map(q=>f(q[0])+' '+f(q[1])).join(' L')}"/>`).join('\n');
-    return `  <g id="penn${k+1}" inkscape:groupmode="layer" inkscape:label="${k+1} Penn ${c} (${e.names.join(', ')})" fill="none" stroke="${c}" stroke-width="${S.pen}" stroke-linecap="round" stroke-linejoin="round">\n${ps}\n  </g>`;
+    return `  <g id="penn${k+1}" inkscape:groupmode="layer" inkscape:label="${k+1} ${T('Penn')} ${c} (${e.names.join(', ')})" fill="none" stroke="${c}" stroke-width="${S.pen}" stroke-linecap="round" stroke-linejoin="round">\n${ps}\n  </g>`;
   }).join('\n');
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="${W}mm" height="${H}mm" viewBox="0 0 ${W} ${H}">
@@ -459,59 +621,59 @@ if (window.claude && window.claude.use) window.claude.use('downloads').then(d=>{
 $('dl').addEventListener('click', async ()=>{
   const svg=toSVG(), name=fname();
   if (dlApi){
-    try { await dlApi.save({filename:name, data:svg}); msg('Lagret '+name); }
-    catch(e){ msg(e && e.code==='declined' ? 'Nedlasting avbrutt.' : 'Nedlasting gikk ikke her. Bruk «Kopier SVG».'); }
+    try { await dlApi.save({filename:name, data:svg}); msg(T('Lagret {0}',name)); }
+    catch(e){ msg(e && e.code==='declined' ? T('Nedlasting avbrutt.') : T('Nedlasting gikk ikke her. Bruk «Kopier SVG».')); }
     return;
   }
   try {
     const url=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}));
     const a=document.createElement('a'); a.href=url; a.download=name; document.body.appendChild(a); a.click(); a.remove();
     setTimeout(()=>URL.revokeObjectURL(url), 4000);
-    msg('Laster ned '+name+'. Skjer ingenting? Bruk «Kopier SVG».');
-  } catch(e){ msg('Nedlasting blokkert. Bruk «Kopier SVG».'); }
+    msg(T('Laster ned {0}. Skjer ingenting? Bruk «Kopier SVG».',name));
+  } catch(e){ msg(T('Nedlasting blokkert. Bruk «Kopier SVG».')); }
 });
 // ---------- Innstillinger som tekstfil ----------
-const settingsText = () => `Urtica OpenMoireDesigner innstillinger\nLagret ${new Date().toLocaleString('nb-NO')}\nLast inn denne filen igjen for å gjenskape designet.\n\n${JSON.stringify(S,null,2)}\n`;
+const settingsText = () => `${T('Urtica OpenMoireDesigner innstillinger')}\n${T('Lagret {0}', new Date().toLocaleString(LOCALES[lang]))}\n${T('Last inn denne filen igjen for å gjenskape designet.')}\n\n${JSON.stringify(S,null,2)}\n`;
 async function saveFile(name, data, mime){
   if (dlApi){
-    try { await dlApi.save({filename:name, data}); msg('Lagret '+name); }
-    catch(e){ msg(e && e.code==='declined' ? 'Nedlasting avbrutt.' : 'Nedlasting gikk ikke her. Bruk kopier-knappen.'); }
+    try { await dlApi.save({filename:name, data}); msg(T('Lagret {0}',name)); }
+    catch(e){ msg(e && e.code==='declined' ? T('Nedlasting avbrutt.') : T('Nedlasting gikk ikke her. Bruk kopier-knappen.')); }
     return;
   }
   try {
     const url=URL.createObjectURL(new Blob([data],{type:mime}));
     const a=document.createElement('a'); a.href=url; a.download=name; document.body.appendChild(a); a.click(); a.remove();
     setTimeout(()=>URL.revokeObjectURL(url), 4000);
-    msg('Laster ned '+name+'.');
-  } catch(e){ msg('Nedlasting blokkert. Bruk kopier-knappen.'); }
+    msg(T('Laster ned {0}.',name));
+  } catch(e){ msg(T('Nedlasting blokkert. Bruk kopier-knappen.')); }
 }
 function importText(txt){
   try{
     const a=txt.indexOf('{'), b=txt.lastIndexOf('}'); if (a<0||b<a) throw 0;
     const d=JSON.parse(txt.slice(a,b+1).replace(/\s+/g,'')); if (!d || !Array.isArray(d.layers)) throw 0;
-    applyState(d); $('preset').value=''; syncUI(); rebuild(); if (P) P.windowResized(); msg('Innstillingene er lastet inn.');
-  }catch(e){ msg('Fant ingen gyldige innstillinger i teksten.'); }
+    applyState(d); $('preset').value=''; syncUI(); rebuild(); if (P) P.windowResized(); msg(T('Innstillingene er lastet inn.'));
+  }catch(e){ msg(T('Fant ingen gyldige innstillinger i teksten.')); }
 }
 // ---------- Innstillinger som PDF (lesbar oversikt + forhåndsvisning) ----------
 const CLIPS={rect:'Rektangel',circle:'Sirkel',ellipse:'Ellipse',tri:'Trekant',diamond:'Rombe',hex:'Sekskant',poly:'Mangekant',star:'Stjerne'};
-const nf=v=>String(Math.round(v*1000)/1000).replace('.',',');
+const nf=v=>dec(String(Math.round(v*1000)/1000));
 function describe(){
   const [W,H]=dims(), c=S.clip, paperName=$('paper').selectedOptions[0]?.textContent||S.paper;
-  const fr=[['Form',CLIPS[c]||c],[c==='circle'?'Diameter':'Bredde',nf(S.fw)+' mm']];
-  if (c!=='circle') fr.push(['Høyde',nf(S.fh)+' mm'],['Rotasjon',nf(S.frot)+'°']);
-  if (c==='poly'||c==='star') fr.push(['Hjørner',nf(S.fn)]);
-  if (c==='star') fr.push(['Indre radius',nf(S.fin)+' %']);
-  fr.push(['Flytt X / Y',nf(S.fx)+' / '+nf(S.fy)+' mm'],['Tegnet ramme',S.frame?'Ja, farge '+S.fcolor:'Nei']);
-  const out=[['Ark',[['Format',`${paperName} (${W} × ${H} mm)`],['Pennbredde',nf(S.pen)+' mm']]],['Ramme',fr]];
+  const fr=[[T('Form'),T(CLIPS[c]||c)],[c==='circle'?T('Diameter'):T('Bredde'),nf(S.fw)+' mm']];
+  if (c!=='circle') fr.push([T('Høyde'),nf(S.fh)+' mm'],[T('Rotasjon'),nf(S.frot)+'°']);
+  if (c==='poly'||c==='star') fr.push([T('Hjørner'),nf(S.fn)]);
+  if (c==='star') fr.push([T('Indre radius'),nf(S.fin)+' %']);
+  fr.push([T('Flytt X / Y'),nf(S.fx)+' / '+nf(S.fy)+' mm'],[T('Tegnet ramme'),S.frame?T('Ja, farge {0}',S.fcolor):T('Nei')]);
+  const out=[[T('Ark'),[[T('Format'),`${paperName} (${W} × ${H} mm)`],[T('Pennbredde'),nf(S.pen)+' mm']]],[T('Ramme'),fr]];
   S.layers.forEach((L,i)=>{
-    if (!L.on){ out.push([`Lag ${i+1}`,[['Status','Av']]]); return; }
-    const t=L.type, rows=[['Mønster',TYPES[t]]];
-    if (t==='nodes') rows.push(['Nodetype',NODES[L.ntype]],['Plassering',L.nlay==='hex'?'Forskjøvet (bikube)':'Rutenett'],['Nodestørrelse',nf(L.nsize)+' mm'],['Avstand X / Y',nf(L.spacing)+' / '+nf(L.gapy)+' mm']);
-    else if (t!=='radial') rows.push(['Avstand',nf(L.spacing)+' mm']);
-    if (t==='waves') rows.push(['Amplitude',nf(L.amp)+' mm'],['Bølgelengde',nf(L.wave)+' mm']);
-    if (t==='radial') rows.push(['Antall stråler',nf(L.rays)],['Indre radius',nf(L.rin)+' mm'],['Sirkel på indre ring',L.rring?'Ja':'Nei']);
-    rows.push(['Vinkel',nf(L.angle)+'°'],['Forskyv X / Y',nf(L.dx)+' / '+nf(L.dy)+' mm'],['Pennfarge',L.color]);
-    out.push([`Lag ${i+1}`,rows]);
+    if (!L.on){ out.push([T('Lag '+(i+1)),[[T('Status'),T('Av')]]]); return; }
+    const t=L.type, rows=[[T('Mønster'),T(TYPES[t])]];
+    if (t==='nodes') rows.push([T('Nodetype'),T(NODES[L.ntype])],[T('Plassering'),L.nlay==='hex'?T('Forskjøvet (bikube)'):T('Rutenett')],[T('Nodestørrelse'),nf(L.nsize)+' mm'],[T('Avstand X / Y'),nf(L.spacing)+' / '+nf(L.gapy)+' mm']);
+    else if (t!=='radial') rows.push([T('Avstand'),nf(L.spacing)+' mm']);
+    if (t==='waves') rows.push([T('Amplitude'),nf(L.amp)+' mm'],[T('Bølgelengde'),nf(L.wave)+' mm']);
+    if (t==='radial') rows.push([T('Antall stråler'),nf(L.rays)],[T('Indre radius'),nf(L.rin)+' mm'],[T('Sirkel på indre ring'),L.rring?T('Ja'):T('Nei')]);
+    rows.push([T('Vinkel'),nf(L.angle)+'°'],[T('Forskyv X / Y'),nf(L.dx)+' / '+nf(L.dy)+' mm'],[T('Pennfarge'),L.color]);
+    out.push([T('Lag '+(i+1)),rows]);
   });
   return out;
 }
@@ -522,12 +684,12 @@ const loadJsPDF=()=> jsPDFp ||= new Promise((res,rej)=>{
   sc.onload=()=>res(window.jspdf); sc.onerror=()=>{ jsPDFp=null; rej(); }; document.head.appendChild(sc);
 });
 $('pset').addEventListener('click', async ()=>{
-  msg('Lager PDF …');
-  let lib; try { lib=await loadJsPDF(); } catch(e){ msg('PDF-biblioteket kunne ikke lastes. Bruk .txt i stedet.'); return; }
+  msg(T('Lager PDF …'));
+  let lib; try { lib=await loadJsPDF(); } catch(e){ msg(T('PDF-biblioteket kunne ikke lastes. Bruk .txt i stedet.')); return; }
   const doc=new lib.jsPDF({unit:'mm',format:'a4',compress:true,floatPrecision:3}), M=16;
-  doc.setFont('helvetica','bold'); doc.setFontSize(18); doc.text('Urtica OpenMoireDesigner: innstillinger', M, 22);
+  doc.setFont('helvetica','bold'); doc.setFontSize(18); doc.text(T('Urtica OpenMoireDesigner: innstillinger'), M, 22);
   doc.setFont('helvetica','normal'); doc.setFontSize(9); doc.setTextColor(90);
-  doc.text(`Lagret ${new Date().toLocaleString('nb-NO')}. Gjenskap designet ved å laste inn .txt-filen, eller lim inn teksten bakerst.`, M, 28);
+  doc.text(T('Lagret {0}. Gjenskap designet ved å laste inn .txt-filen, eller lim inn teksten bakerst.', new Date().toLocaleString(LOCALES[lang])), M, 28);
   doc.setTextColor(0);
   // Forhåndsvisning
   const [W,H]=dims(), box=78, sc=Math.min(box/W, box/H), iw=W*sc, ih=H*sc;
@@ -564,23 +726,23 @@ $('pset').addEventListener('click', async ()=>{
   const raw=JSON.stringify(S);
   const lines=doc.setFont('courier','normal').setFontSize(7).splitTextToSize(raw, 210-2*M);
   if (y+10+lines.length*3>287){ doc.addPage(); y=20; }
-  doc.setFont('helvetica','bold'); doc.setFontSize(11); doc.text('Innstillinger som tekst', M, y); y+=5;
+  doc.setFont('helvetica','bold'); doc.setFontSize(11); doc.text(T('Innstillinger som tekst'), M, y); y+=5;
   doc.setFont('courier','normal'); doc.setFontSize(7);
   for (const ln of lines){ if (y>287){ doc.addPage(); y=20; } doc.text(ln, M, y); y+=3; }
-  const name=fname().replace('moire-','moire-innstillinger-').replace('.svg','.pdf');
+  const name=fname().replace('moire-',T('moire-innstillinger-')).replace('.svg','.pdf');
   await saveFile(name, doc.output('arraybuffer'), 'application/pdf');
 });
-$('sset').addEventListener('click', ()=>saveFile(fname().replace('moire-','moire-innstillinger-').replace('.svg','.txt'), settingsText(), 'text/plain'));
+$('sset').addEventListener('click', ()=>saveFile(fname().replace('moire-',T('moire-innstillinger-')).replace('.svg','.txt'), settingsText(), 'text/plain'));
 $('lset').addEventListener('change', async e=>{ const f=e.target.files[0]; if (f) importText(await f.text()); e.target.value=''; });
 $('applyset').addEventListener('click', ()=>importText($('settxt').value));
 $('copyset').addEventListener('click', async ()=>{
   const t=settingsText(); $('settxt').value=t;
-  try { await navigator.clipboard.writeText(t); msg('Innstillingene er kopiert.'); } catch(e){ msg('Innstillingene står i tekstfeltet, kopier dem derfra.'); }
+  try { await navigator.clipboard.writeText(t); msg(T('Innstillingene er kopiert.')); } catch(e){ msg(T('Innstillingene står i tekstfeltet, kopier dem derfra.')); }
 });
 $('copy').addEventListener('click', async ()=>{
   const svg=toSVG();
-  try { await navigator.clipboard.writeText(svg); msg('SVG kopiert. Lim inn i en tom fil og lagre som .svg.'); }
-  catch(e){ msg('Kopiering ble blokkert av nettleseren.'); }
+  try { await navigator.clipboard.writeText(svg); msg(T('SVG kopiert. Lim inn i en tom fil og lagre som .svg.')); }
+  catch(e){ msg(T('Kopiering ble blokkert av nettleseren.')); }
 });
 $('rnd').addEventListener('click', ()=>{
   const types=Object.keys(TYPES), R=(a,b)=>a+Math.random()*(b-a), sp=+R(1.6,4).toFixed(1);
@@ -617,8 +779,29 @@ new ResizeObserver(()=>{ if(P&&P.windowResized) P.windowResized(); }).observe($(
 $('paper').addEventListener('change',()=>{ if(P) P.windowResized(); });
 document.querySelector('aside').addEventListener('focusout', e=>{ if (e.target.classList.contains('num')) setTimeout(refreshLabels); });
 
+// ---------- Språkvelger ----------
+// Den norske teksten i siden samles én gang; ved språkbytte skrives oversettelsen inn på samme plass
+const uiText=[];
+for (const root of [document.querySelector('header p'), document.querySelector('aside')]){
+  const w=document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+  while (w.nextNode()){ const n=w.currentNode, [,pre,t,post]=n.data.match(/^(\s*)([^]*?)(\s*)$/); if (t in I18N) uiText.push(()=>{ n.data=pre+T(t)+post; }); }
+}
+document.querySelectorAll('aside [aria-label]').forEach(e=>{ const t=e.getAttribute('aria-label'); uiText.push(()=>e.setAttribute('aria-label',T(t))); });
+function setLang(l){
+  lang = l in LOCALES ? l : 'nb';
+  document.documentElement.lang=lang; $('lang').value=lang;
+  uiText.forEach(f=>f()); msg(''); refreshLabels();
+}
+$('lang').addEventListener('change', e=>{
+  setLang(e.target.value); rebuild();
+  try{ localStorage.setItem(LANGKEY, lang); }catch(err){}
+});
+let startLang=(navigator.language||'').slice(0,2);
+try{ startLang=localStorage.getItem(LANGKEY)||startLang; }catch(e){}
+
 loadState();
 syncUI();
+setLang(startLang);
 }
 </script>
 </body>

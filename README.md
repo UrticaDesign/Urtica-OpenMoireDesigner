@@ -28,6 +28,7 @@ Programmet trenger nett når det åpnes, fordi p5.js hentes fra cdnjs. PDF-ekspo
 - **Tallfelt ved alle slidere**, så verdier kan skrives inn nøyaktig, også utenfor sliderens område.
 - **Innstillinger** kan lagres som tekstfil og lastes inn igjen for å gjenskape et design, eller lagres som PDF
   med designet i vektor.
+- **Fem språk:** norsk, dansk, svensk, engelsk og tysk, med språkvelger øverst. Innstillingsfiler kan lastes inn uansett språk.
 
 ## SVG-filen
 
@@ -68,6 +69,7 @@ Kode og skrift fra andre har egne lisenser og hentes over nett:
 **Urtica OpenMoireDesigner** is a browser tool that layers lines, grids, waves, circles, spirals, rays and nodes into
 optical moiré patterns, and exports them as plot-ready SVG for pen plotters in real millimetres, with one Inkscape
 layer per pen colour. Download [`index.html`](index.html) and open it in a browser (it needs internet access to load p5.js).
-Settings can be saved as text and loaded again to recreate a design. The interface is in Norwegian.
+Settings can be saved as text and loaded again to recreate a design. The interface is available in Norwegian,
+Danish, Swedish, English and German; pick a language at the top of the page.
 
 License: [GNU GPL v3.0](LICENSE) © 2026 Urtica design. The drawings you make are yours.
