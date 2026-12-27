@@ -15,6 +15,6 @@ jobs:
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "uten-nett-$GITHUB_RUN_NUMBER" uten-nett/*.html --latest --target "$GITHUB_SHA" \
+          gh release create "uten-nett-$GITHUB_RUN_NUMBER" uten-nett/*.html uten-nett/*.zip --latest --target "$GITHUB_SHA" \
             --title "Versjon uten nett $(date -u +%d.%m.%Y)" \
-            --notes 'Last ned HTML-filen og åpne den i nettleseren på en datamaskin. / Download the HTML file and open it in a browser on a computer.'
+            --notes 'Last ned HTML-filen og åpne den i nettleseren på en datamaskin. Zip-filen gir i tillegg ikon på skrivebordet, se LES-MEG.txt. / Download the HTML file and open it in a browser on a computer. The zip file also gives you a desktop icon, see LES-MEG.txt.'

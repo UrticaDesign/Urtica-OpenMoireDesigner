@@ -21,6 +21,11 @@ og åpne den i nettleseren på en datamaskin. p5.js, jsPDF og skrifttypen er byg
 På iPhone og iPad: åpne [nettsiden](https://urticadesign.github.io/Urtica-OpenMoireDesigner/) i Safari, legg den til på
 Hjem-skjermen og åpne den én gang derfra med nett.
 
+Vil du ha ikonet på skrivebordet i Windows, macOS eller Linux, uansett nettleser: last ned
+[zip-filen](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/releases/latest/download/Urtica-OpenMoireDesigner-uten-nett.zip),
+pakk den ut og kjør installasjonsfilen for maskinen din. Se `LES-MEG.txt`. Chrome, Edge og Safari på Mac kan også installere
+nettsiden som app. Firefox kan det bare på Windows.
+
 ## Funksjoner
 
 - **Tre lag** som legges over hverandre, hvert med eget mønster, avstand, vinkel, forskyvning og pennfarge.
@@ -62,7 +67,7 @@ HTML-filen for bruk uten nett henter ingenting.
 ## For utviklere
 
 `index.html` er hele programmet. Kjør `python3 verktoy/bygg-uten-nett.py` etter hver endring i den, så `uten-nett/` følger med.
-Når den nye filen er på `main`, lages en ny utgivelse automatisk. `sw.js` viser samme fil når nettsiden åpnes uten nett.
+Når den nye filen er på `main`, lages en ny utgivelse automatisk. `verktoy/lag-ikoner.py` lager ikonene fra `ikoner/kilde.png`. `sw.js` viser samme fil når nettsiden åpnes uten nett.
 
 ## Lisens
 

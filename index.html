@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Urtica OpenMoireDesigner</title>
 <meta name="claude:search" content="Et verktøy som lager moiré-mønstre av overlappende linjer, sirkler, spiraler, bølger, rutenett og noder (prikker, kryss, små figurer), og eksporterer dem som rene SVG-stier til penplotter. Man justerer avstand, vinkel og forskyvning for hvert lag med slidere eller tallfelt og ser interferensen live. Rammen kan være rektangel, sirkel, ellipse, trekant, rombe, sekskant, mangekant eller stjerne. Svart-hvitt arbeidsflate med kontroller til venstre og arket til høyre, bygget med p5.js. Språkvelger øverst: norsk, dansk, svensk, engelsk og tysk.">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -39,6 +40,8 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid 
 #home ol{margin:0 0 12px;padding-left:1.4em;max-width:46em}
 #home li{margin:6px 0}
 #home svg{vertical-align:-4px}
+#offline ul{padding-left:1.2em}
+#offline li{margin:6px 0}
 button:disabled{opacity:.45;cursor:default}
 #link{width:100%;font:13px/1.4 ui-monospace,monospace;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:8px;min-height:40px;margin:6px 0 12px}
 [data-uten-nett] #offline{display:none}
@@ -155,11 +158,23 @@ summary{cursor:pointer;font-weight:500}
   </fieldset>
 
   <details id="offline">
-    <summary>Bruk uten nett</summary>
-    <p><a href="https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/releases/latest/download/Urtica-OpenMoireDesigner-uten-nett.html" target="_blank" rel="noopener">Last ned versjon uten nett</a></p>
-    <p>Åpne HTML-filen i nettleseren på en datamaskin. Alt er bygget inn, så den virker uten nett.</p>
-    <p>På iPhone og iPad: åpne nettsiden i Safari, trykk Del-knappen og velg «Legg til på Hjem-skjerm». Åpne den én gang derfra med nett. Etterpå virker den uten nett.</p>
+    <summary>Installer som app og bruk uten nett</summary>
+    <p>Appen får eget ikon og virker uten nett. Den installeres fra nettsiden.</p>
+    <p><button id="install" hidden>Installer appen</button></p>
+    <ul>
+      <li>Chrome og Edge på datamaskin: trykk «Installer appen» hvis knappen vises over, eller installasjonsikonet til høyre i adressefeltet.</li>
+      <li>Safari på Mac (macOS 14 og nyere): velg menyen Arkiv › «Legg til i Dock».</li>
+      <li>Firefox på Windows: trykk knappen for nettapper til høyre i adressefeltet. Ikonet kommer på oppgavelinjen og i Start-menyen, ikke på skrivebordet.</li>
+      <li>Firefox på Mac og Linux kan ikke installere nettapper. Bruk zip-filen under.</li>
+      <li>iPhone og iPad: åpne nettsiden i Safari, trykk Del-knappen og velg «Legg til på Hjem-skjerm».</li>
+    </ul>
     <p><a href="https://urticadesign.github.io/Urtica-OpenMoireDesigner/" target="_blank" rel="noopener">Åpne nettsiden</a></p>
+    <p><b>Ikon på skrivebordet, for alle nettlesere</b></p>
+    <p>Pakk ut zip-filen og kjør installasjonsfilen for Windows, macOS eller Linux. LES-MEG.txt viser hvordan. Ikonet åpner generatoren i standardnettleseren din, også uten nett.</p>
+    <p><a href="https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/releases/latest/download/Urtica-OpenMoireDesigner-uten-nett.zip" target="_blank" rel="noopener">Last ned zip-fil med ikon</a></p>
+    <p><b>Bare filen</b></p>
+    <p>Åpne HTML-filen i nettleseren på en datamaskin. Alt er bygget inn, så den virker uten nett.</p>
+    <p><a href="https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/releases/latest/download/Urtica-OpenMoireDesigner-uten-nett.html" target="_blank" rel="noopener">Last ned versjon uten nett</a></p>
   </details>
   <details>
     <summary>Om eksporten</summary>
@@ -335,11 +350,9 @@ const I18N = {
   "Marker lenken under og kopier den.": ["Markér linket herunder, og kopiér det.", "Markera länken nedan och kopiera den.", "Select the link below and copy it.", "Markiere den Link unten und kopiere ihn."],
   "Det delte designet er åpnet. Trykk «Angre» for å få tilbake ditt eget.": ["Det delte design er åbnet. Tryk på «Fortryd» for at få dit eget tilbage.", "Den delade designen är öppnad. Tryck på ”Ångra” för att få tillbaka din egen.", "The shared design is open. Press \"Undo\" to get your own back.", "Das geteilte Design ist geöffnet. Mit „Rückgängig“ holst du dein eigenes zurück."],
   "Lenken er ufullstendig eller ødelagt. Be om å få den tilsendt på nytt.": ["Linket er ufuldstændigt eller ødelagt. Bed om at få det tilsendt igen.", "Länken är ofullständig eller trasig. Be om att få den skickad igen.", "The link is incomplete or broken. Ask for it to be sent again.", "Der Link ist unvollständig oder beschädigt. Bitte darum, ihn noch einmal zu schicken."],
-  "Bruk uten nett": ["Brug uden net", "Använd utan nät", "Use offline", "Offline nutzen"],
   "Last ned versjon uten nett": ["Download version uden net", "Ladda ned version utan nät", "Download offline version", "Offline-Version herunterladen"],
   "Åpne HTML-filen i nettleseren på en datamaskin. Alt er bygget inn, så den virker uten nett.": ["Åbn HTML-filen i browseren på en computer. Alt er bygget ind, så den virker uden net.", "Öppna HTML-filen i webbläsaren på en dator. Allt är inbyggt, så den fungerar utan nät.", "Open the HTML file in the browser on a computer. Everything is built in, so it works without internet.", "Öffne die HTML-Datei im Browser auf einem Computer. Alles ist eingebaut, sie funktioniert also ohne Internet."],
   "Åpne nettsiden": ["Åbn hjemmesiden", "Öppna webbplatsen", "Open the website", "Website öffnen"],
-  "På iPhone og iPad: åpne nettsiden i Safari, trykk Del-knappen og velg «Legg til på Hjem-skjerm». Åpne den én gang derfra med nett. Etterpå virker den uten nett.": ["På iPhone og iPad: åbn hjemmesiden i Safari, tryk på Del-knappen, og vælg «Føj til hjemmeskærm». Åbn den én gang derfra med net. Derefter virker den uden net.", "På iPhone och iPad: öppna webbplatsen i Safari, tryck på Dela-knappen och välj ”Lägg till på hemskärmen”. Öppna den en gång därifrån med nät. Sedan fungerar den utan nät.", "On iPhone and iPad: open the website in Safari, tap the Share button and choose \"Add to Home Screen\". Open it once from there while online. After that it works offline.", "Auf iPhone und iPad: Öffne die Website in Safari, tippe auf die Teilen-Taste und wähle „Zum Home-Bildschirm“. Öffne sie von dort einmal mit Internet. Danach funktioniert sie offline."],
   "Last ned PNG": ["Download PNG", "Ladda ned PNG", "Download PNG", "PNG herunterladen"],
   "Lager PNG …": ["Laver PNG …", "Skapar PNG …", "Creating PNG …", "PNG wird erstellt …"],
   "Legg generatoren på Hjem-skjermen": ["Føj generatoren til hjemmeskærmen", "Lägg generatorn på hemskärmen", "Put the generator on your Home Screen", "Generator auf den Home-Bildschirm legen"],
@@ -348,6 +361,19 @@ const I18N = {
   "Rull ned og velg «Legg til på Hjem-skjerm». Trykk deretter «Legg til».": ["Rul ned, og vælg «Føj til hjemmeskærm». Tryk derefter på «Tilføj».", "Bläddra ned och välj ”Lägg till på hemskärmen”. Tryck sedan på ”Lägg till”.", "Scroll down and choose \"Add to Home Screen\". Then tap \"Add\".", "Scrolle nach unten und wähle „Zum Home-Bildschirm“. Tippe dann auf „Hinzufügen“."],
   "Åpne generatoren fra det nye ikonet én gang mens du har nett. Etterpå virker den også uten nett.": ["Åbn generatoren fra det nye ikon én gang, mens du har net. Derefter virker den også uden net.", "Öppna generatorn från den nya ikonen en gång medan du har nät. Sedan fungerar den även utan nät.", "Open the generator from the new icon once while you are online. After that it also works offline.", "Öffne den Generator einmal über das neue Symbol, solange du Internet hast. Danach funktioniert er auch offline."],
   "Skjul": ["Skjul", "Dölj", "Hide", "Ausblenden"],
+  "Installer som app og bruk uten nett": ["Installer som app og brug uden net", "Installera som app och använd utan nät", "Install as an app and use offline", "Als App installieren und offline nutzen"],
+  "Appen får eget ikon og virker uten nett. Den installeres fra nettsiden.": ["Appen får sit eget ikon og virker uden net. Den installeres fra hjemmesiden.", "Appen får en egen ikon och fungerar utan nät. Den installeras från webbplatsen.", "The app gets its own icon and works offline. It is installed from the website.", "Die App bekommt ein eigenes Symbol und funktioniert offline. Sie wird von der Website installiert."],
+  "Installer appen": ["Installer appen", "Installera appen", "Install the app", "App installieren"],
+  "Appen er installert.": ["Appen er installeret.", "Appen är installerad.", "The app is installed.", "Die App ist installiert."],
+  "Chrome og Edge på datamaskin: trykk «Installer appen» hvis knappen vises over, eller installasjonsikonet til høyre i adressefeltet.": ["Chrome og Edge på computer: tryk på «Installer appen», hvis knappen vises ovenfor, eller på installationsikonet til højre i adressefeltet.", "Chrome och Edge på dator: tryck på ”Installera appen” om knappen visas ovan, eller på installationsikonen till höger i adressfältet.", "Chrome and Edge on a computer: press \"Install the app\" if the button is shown above, or the install icon at the right of the address bar.", "Chrome und Edge am Computer: Klicke auf „App installieren“, falls die Schaltfläche oben erscheint, oder auf das Installationssymbol rechts in der Adressleiste."],
+  "Safari på Mac (macOS 14 og nyere): velg menyen Arkiv › «Legg til i Dock».": ["Safari på Mac (macOS 14 og nyere): vælg menuen Arkiv › «Føj til Dock».", "Safari på Mac (macOS 14 och nyare): välj menyn Arkiv › ”Lägg till i Dock”.", "Safari on Mac (macOS 14 and newer): choose the File menu › \"Add to Dock\".", "Safari auf dem Mac (macOS 14 und neuer): Wähle das Menü Ablage › „Zum Dock hinzufügen“."],
+  "Firefox på Windows: trykk knappen for nettapper til høyre i adressefeltet. Ikonet kommer på oppgavelinjen og i Start-menyen, ikke på skrivebordet.": ["Firefox på Windows: tryk på knappen til webapps til højre i adressefeltet. Ikonet kommer på proceslinjen og i Start-menuen, ikke på skrivebordet.", "Firefox på Windows: tryck på knappen för webbappar till höger i adressfältet. Ikonen hamnar i aktivitetsfältet och på Start-menyn, inte på skrivbordet.", "Firefox on Windows: press the web apps button at the right of the address bar. The icon goes on the taskbar and in the Start menu, not on the desktop.", "Firefox unter Windows: Klicke auf die Schaltfläche für Web-Apps rechts in der Adressleiste. Das Symbol landet in der Taskleiste und im Startmenü, nicht auf dem Desktop."],
+  "Firefox på Mac og Linux kan ikke installere nettapper. Bruk zip-filen under.": ["Firefox på Mac og Linux kan ikke installere webapps. Brug zip-filen nedenfor.", "Firefox på Mac och Linux kan inte installera webbappar. Använd zip-filen nedan.", "Firefox on Mac and Linux cannot install web apps. Use the zip file below.", "Firefox auf Mac und Linux kann keine Web-Apps installieren. Nutze die Zip-Datei unten."],
+  "iPhone og iPad: åpne nettsiden i Safari, trykk Del-knappen og velg «Legg til på Hjem-skjerm».": ["iPhone og iPad: åbn hjemmesiden i Safari, tryk på Del-knappen, og vælg «Føj til hjemmeskærm».", "iPhone och iPad: öppna webbplatsen i Safari, tryck på Dela-knappen och välj ”Lägg till på hemskärmen”.", "iPhone and iPad: open the website in Safari, tap the Share button and choose \"Add to Home Screen\".", "iPhone und iPad: Öffne die Website in Safari, tippe auf die Teilen-Taste und wähle „Zum Home-Bildschirm“."],
+  "Ikon på skrivebordet, for alle nettlesere": ["Ikon på skrivebordet, til alle browsere", "Ikon på skrivbordet, för alla webbläsare", "Desktop icon, for every browser", "Symbol auf dem Desktop, für alle Browser"],
+  "Pakk ut zip-filen og kjør installasjonsfilen for Windows, macOS eller Linux. LES-MEG.txt viser hvordan. Ikonet åpner generatoren i standardnettleseren din, også uten nett.": ["Pak zip-filen ud, og kør installationsfilen til Windows, macOS eller Linux. LES-MEG.txt viser hvordan. Ikonet åbner generatoren i din standardbrowser, også uden net.", "Packa upp zip-filen och kör installationsfilen för Windows, macOS eller Linux. LES-MEG.txt visar hur. Ikonen öppnar generatorn i din standardwebbläsare, även utan nät.", "Unzip the file and run the installer for Windows, macOS or Linux. LES-MEG.txt shows how. The icon opens the generator in your default browser, also offline.", "Entpacke die Zip-Datei und starte die Installationsdatei für Windows, macOS oder Linux. LES-MEG.txt zeigt, wie es geht. Das Symbol öffnet den Generator in deinem Standardbrowser, auch offline."],
+  "Last ned zip-fil med ikon": ["Download zip-fil med ikon", "Ladda ned zip-fil med ikon", "Download zip file with icon", "Zip-Datei mit Symbol herunterladen"],
+  "Bare filen": ["Kun filen", "Bara filen", "Just the file", "Nur die Datei"],
 };
 const LANGKEY='moire-generator-lang';
 let lang='nb';
@@ -917,9 +943,14 @@ $('link').addEventListener('focus', ()=>$('link').select());
 
 // ---------- Nettsiden som app ----------
 // Bare på GitHub Pages: siden kan legges på Hjem-skjermen og åpnes uten nett.
+// Chrome og Edge har en egen installasjonsdialog, som knappen åpner.
+let askInstall=null;
+addEventListener('beforeinstallprompt', e=>{ e.preventDefault(); askInstall=e; $('install').hidden=false; });
+addEventListener('appinstalled', ()=>{ $('install').hidden=true; msg(T('Appen er installert.')); });
+$('install').addEventListener('click', ()=>{ $('install').hidden=true; if (askInstall) askInstall.prompt(); askInstall=null; });
 if (onSite && !document.documentElement.hasAttribute('data-uten-nett')){
   const add=(rel,href)=>{ const l=document.createElement('link'); l.rel=rel; l.href=href; document.head.appendChild(l); };
-  add('manifest','manifest.webmanifest'); add('apple-touch-icon','ikoner/ikon-180.png'); add('icon','ikoner/ikon-192.png');
+  add('manifest','manifest.webmanifest'); add('apple-touch-icon','ikoner/ikon-180.png');
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
 }
 
