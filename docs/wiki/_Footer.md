@@ -1,0 +1,1 @@
+© 2026 Urtica design · [GPL-3.0](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/blob/main/LICENSE) · [Urtica OpenMoireDesigner](https://urticadesign.github.io/Urtica-OpenMoireDesigner/) · [GitHub](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner)
