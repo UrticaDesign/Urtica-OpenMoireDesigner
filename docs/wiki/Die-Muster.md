@@ -1,23 +1,23 @@
-🌐 [Norsk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/M%C3%B8nstrene) · [Dansk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/M%C3%B8nstrene-%28Dansk%29) · [Svenska](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/M%C3%B6nstren) · [English](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/The-patterns) · **Deutsch**
+🌐 [Norsk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/M%C3%B8nstrene) · [Dansk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/M%C3%B8nstrene-%28Dansk%29) · [Svenska](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/M%C3%B6nstren) · [English](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/The-patterns) · **Deutsch**
 
-**[▶ Werkzeug öffnen](https://urticadesign.github.io/Urtica-OpenMoireDesigner/)**
+**[▶ Werkzeug öffnen](https://urticadesign.github.io/UrticaOpenMoire/)**
 
 **Auf dieser Seite**
 
-- [Winkel und Versatz](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Die-Muster#winkel-und-versatz)
-- [Knoten](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Die-Muster#knoten)
+- [Winkel und Versatz](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Die-Muster#winkel-und-versatz)
+- [Knoten](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Die-Muster#knoten)
 
 Wähle das Muster für jede Ebene unter **Muster**.
 
 | Muster | | Das kannst du anpassen |
 |---|---|---|
-| **Linien** | <img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/monster-linjer.png" width="150" alt="Linien"> | Den Abstand zwischen parallelen Linien. |
-| **Raster** | <img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/monster-rutenett.png" width="150" alt="Raster"> | Den Abstand zwischen den Linien, in beide Richtungen gleich. |
-| **Wellen** | <img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/monster-bolger.png" width="150" alt="Wellen"> | **Amplitude** ist die Höhe der Wellen. **Wellenlänge** ist der Abstand zwischen den Wellenbergen. |
-| **Kreise** | <img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/monster-sirkler.png" width="150" alt="Kreise"> | Den Abstand zwischen den Ringen. |
-| **Spirale** | <img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/monster-spiral.png" width="150" alt="Spirale"> | Den Abstand zwischen den Windungen. Die Spirale ist eine durchgehende Linie, solange der Rahmen sie nicht teilt. |
-| **Strahlen** | <img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/monster-straler.png" width="150" alt="Strahlen"> | **Anzahl der Strahlen** und **Innenradius (mm)**, um ein Stück außerhalb der Mitte zu beginnen. **Kreis am Innenring** zeichnet einen Ring, wo die Strahlen beginnen. |
-| **Knoten** | <img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/monster-noder.png" width="150" alt="Knoten"> | Kleine Figuren in Reihen. Siehe unten. |
+| **Linien** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-linjer.png" width="150" alt="Linien"> | Den Abstand zwischen parallelen Linien. |
+| **Raster** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-rutenett.png" width="150" alt="Raster"> | Den Abstand zwischen den Linien, in beide Richtungen gleich. |
+| **Wellen** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-bolger.png" width="150" alt="Wellen"> | **Amplitude** ist die Höhe der Wellen. **Wellenlänge** ist der Abstand zwischen den Wellenbergen. |
+| **Kreise** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-sirkler.png" width="150" alt="Kreise"> | Den Abstand zwischen den Ringen. |
+| **Spirale** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-spiral.png" width="150" alt="Spirale"> | Den Abstand zwischen den Windungen. Die Spirale ist eine durchgehende Linie, solange der Rahmen sie nicht teilt. |
+| **Strahlen** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-straler.png" width="150" alt="Strahlen"> | **Anzahl der Strahlen** und **Innenradius (mm)**, um ein Stück außerhalb der Mitte zu beginnen. **Kreis am Innenring** zeichnet einen Ring, wo die Strahlen beginnen. |
+| **Knoten** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-noder.png" width="150" alt="Knoten"> | Kleine Figuren in Reihen. Siehe unten. |
 
 > Strahlen, die sich in der Mitte treffen, bringen viel Tinte auf eine Stelle. Erhöhe **Innenradius (mm)**, wenn das Papier das nicht verträgt.
 
@@ -28,8 +28,8 @@ Alle Muster lassen sich mit **Winkel (°)** drehen und mit **Versatz X** und **V
 ### Knoten
 
 <table>
-<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/node-circle.png" width="110" alt="Kreis"><br><b>Kreis</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/node-dot.png" width="110" alt="Gefüllter Punkt"><br><b>Gefüllter Punkt</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/node-cross.png" width="110" alt="Kreuz"><br><b>Kreuz</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/node-plus.png" width="110" alt="Plus"><br><b>Plus</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/node-square.png" width="110" alt="Quadrat"><br><b>Quadrat</b></td></tr>
-<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/node-tri.png" width="110" alt="Dreieck"><br><b>Dreieck</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/node-hex.png" width="110" alt="Sechseck"><br><b>Sechseck</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/node-star.png" width="110" alt="Stern"><br><b>Stern</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/node-dash.png" width="110" alt="Strich"><br><b>Strich</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/node-circle.png" width="110" alt="Kreis"><br><b>Kreis</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/node-dot.png" width="110" alt="Gefüllter Punkt"><br><b>Gefüllter Punkt</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/node-cross.png" width="110" alt="Kreuz"><br><b>Kreuz</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/node-plus.png" width="110" alt="Plus"><br><b>Plus</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/node-square.png" width="110" alt="Quadrat"><br><b>Quadrat</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/node-tri.png" width="110" alt="Dreieck"><br><b>Dreieck</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/node-hex.png" width="110" alt="Sechseck"><br><b>Sechseck</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/node-star.png" width="110" alt="Stern"><br><b>Stern</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/node-dash.png" width="110" alt="Strich"><br><b>Strich</b></td></tr>
 </table>
 
 - **Knotengröße** ist die Größe jeder Figur.
@@ -41,4 +41,4 @@ Viele kleine Knoten bedeuten viele Stifthübe, und der Plot dauert länger.
 
 ---
 
-[← So funktioniert Moiré](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/So-funktioniert-Moir%C3%A9) · [Vorlagen →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Vorlagen)
+[← So funktioniert Moiré](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/So-funktioniert-Moir%C3%A9) · [Vorlagen →](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Vorlagen)

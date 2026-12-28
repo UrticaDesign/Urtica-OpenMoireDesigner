@@ -1,22 +1,22 @@
-🌐 **Norsk** · [Dansk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Lav-dit-f%C3%B8rste-m%C3%B8nster) · [Svenska](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/G%C3%B6r-ditt-f%C3%B6rsta-m%C3%B6nster) · [English](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Make-your-first-pattern) · [Deutsch](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Mach-dein-erstes-Muster)
+🌐 **Norsk** · [Dansk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Lav-dit-f%C3%B8rste-m%C3%B8nster) · [Svenska](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/G%C3%B6r-ditt-f%C3%B6rsta-m%C3%B6nster) · [English](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Make-your-first-pattern) · [Deutsch](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Mach-dein-erstes-Muster)
 
-**[▶ Åpne verktøyet](https://urticadesign.github.io/Urtica-OpenMoireDesigner/)**
+**[▶ Åpne verktøyet](https://urticadesign.github.io/UrticaOpenMoire/)**
 
 **På denne siden**
 
-- [Slik er skjermen delt opp](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Lag-ditt-f%C3%B8rste-m%C3%B8nster#slik-er-skjermen-delt-opp)
-- [Skriv inn nøyaktige tall](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Lag-ditt-f%C3%B8rste-m%C3%B8nster#skriv-inn-n%C3%B8yaktige-tall)
-- [Når du bruker Tilfeldig](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Lag-ditt-f%C3%B8rste-m%C3%B8nster#n%C3%A5r-du-bruker-tilfeldig)
-- [Angre og gjør om](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Lag-ditt-f%C3%B8rste-m%C3%B8nster#angre-og-gj%C3%B8r-om)
+- [Slik er skjermen delt opp](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Lag-ditt-f%C3%B8rste-m%C3%B8nster#slik-er-skjermen-delt-opp)
+- [Skriv inn nøyaktige tall](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Lag-ditt-f%C3%B8rste-m%C3%B8nster#skriv-inn-n%C3%B8yaktige-tall)
+- [Når du bruker Tilfeldig](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Lag-ditt-f%C3%B8rste-m%C3%B8nster#n%C3%A5r-du-bruker-tilfeldig)
+- [Angre og gjør om](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Lag-ditt-f%C3%B8rste-m%C3%B8nster#angre-og-gj%C3%B8r-om)
 
-1. Åpne [verktøyet](https://urticadesign.github.io/Urtica-OpenMoireDesigner/).
+1. Åpne [verktøyet](https://urticadesign.github.io/UrticaOpenMoire/).
 2. Velg språk i menyen 🌐 øverst til høyre.
 3. Velg arket du skal plotte på, under **Format**.
 4. Velg et utgangspunkt under **Forhåndsvalg**, for eksempel **Sirkler i forskyvning**.
 5. Finn **Lag 2** og dra sakte i **Vinkel (°)** eller **Forskyv X**. Se hvordan mønsteret flytter seg mye, selv om du bare drar litt.
 6. Sett **Pennbredde** til samme bredde som pennen din. Da viser arket omtrent hvor tett det blir.
 7. Trykk **Last ned** øverst til høyre og velg **SVG**. Det er filen plotteren bruker.
-8. Plott filen. Fremgangsmåten står i [Plott med iDraw og Inkscape](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plott-med-iDraw-og-Inkscape).
+8. Plott filen. Fremgangsmåten står i [Plott med iDraw og Inkscape](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Plott-med-iDraw-og-Inkscape).
 
 > Trykk **Last ned** › **Lagre innstillinger (.txt)** når du har laget noe du liker. SVG-filen kan ikke lastes inn igjen, men innstillingsfilen kan.
 
@@ -46,4 +46,4 @@ Alle glidebrytere har et tallfelt ved siden av. Der kan du skrive nøyaktige ver
 
 ---
 
-[← Startside](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Home) · [Slik virker moiré →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Slik-virker-moir%C3%A9)
+[← Startside](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Home) · [Slik virker moiré →](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Slik-virker-moir%C3%A9)

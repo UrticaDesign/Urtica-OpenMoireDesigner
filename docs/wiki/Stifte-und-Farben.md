@@ -1,11 +1,11 @@
-🌐 [Norsk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Penner-og-farger) · [Dansk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Penne-og-farver) · [Svenska](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Pennor-och-f%C3%A4rger) · [English](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Pens-and-colours) · **Deutsch**
+🌐 [Norsk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Penner-og-farger) · [Dansk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Penne-og-farver) · [Svenska](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Pennor-och-f%C3%A4rger) · [English](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Pens-and-colours) · **Deutsch**
 
-**[▶ Werkzeug öffnen](https://urticadesign.github.io/Urtica-OpenMoireDesigner/)**
+**[▶ Werkzeug öffnen](https://urticadesign.github.io/UrticaOpenMoire/)**
 
 **Auf dieser Seite**
 
-- [Gute Ratschläge](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Stifte-und-Farben#gute-ratschl%C3%A4ge)
-- [Stiftbreite](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Stifte-und-Farben#stiftbreite)
+- [Gute Ratschläge](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Stifte-und-Farben#gute-ratschl%C3%A4ge)
+- [Stiftbreite](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Stifte-und-Farben#stiftbreite)
 
 Jede Stiftfarbe wird eine Ebene in der SVG-Datei. Eine Ebene ist also ein Stift.
 
@@ -28,4 +28,4 @@ Musterebenen mit genau derselben Farbe werden zusammengefasst und in einem Durch
 
 ---
 
-[← Blatt und Rahmen](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Blatt-und-Rahmen) · [Herunterladen und speichern →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Herunterladen-und-speichern)
+[← Blatt und Rahmen](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Blatt-und-Rahmen) · [Herunterladen und speichern →](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Herunterladen-und-speichern)

@@ -1,13 +1,13 @@
-🌐 [Norsk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Personvern-og-lisens) · [Dansk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Privatliv-og-licens) · [Svenska](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Integritet-och-licens) · **English** · [Deutsch](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Datenschutz-und-Lizenz)
+🌐 [Norsk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Personvern-og-lisens) · [Dansk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Privatliv-og-licens) · [Svenska](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Integritet-och-licens) · **English** · [Deutsch](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Datenschutz-und-Lizenz)
 
-**[▶ Open the tool](https://urticadesign.github.io/Urtica-OpenMoireDesigner/)**
+**[▶ Open the tool](https://urticadesign.github.io/UrticaOpenMoire/)**
 
 **On this page**
 
-- [Privacy](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Privacy-and-licence#privacy)
-- [The drawings you make](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Privacy-and-licence#the-drawings-you-make)
-- [The source code](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Privacy-and-licence#the-source-code)
-- [Code and type from others](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Privacy-and-licence#code-and-type-from-others)
+- [Privacy](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Privacy-and-licence#privacy)
+- [The drawings you make](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Privacy-and-licence#the-drawings-you-make)
+- [The source code](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Privacy-and-licence#the-source-code)
+- [Code and type from others](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Privacy-and-licence#code-and-type-from-others)
 
 ### Privacy
 
@@ -23,7 +23,7 @@ The drawings are yours. You can use them freely, also in things you sell.
 
 ### The source code
 
-© 2026 Urtica design. The code is licensed under the [GNU GPL v3.0](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/blob/main/LICENSE). You may use, change and share it. If you share a changed version, you must also share the source code under the same licence.
+© 2026 Urtica design. The code is licensed under the [GNU GPL v3.0](https://github.com/UrticaDesign/UrticaOpenMoire/blob/main/LICENSE). You may use, change and share it. If you share a changed version, you must also share the source code under the same licence.
 
 ### Code and type from others
 
@@ -35,4 +35,4 @@ The drawings are yours. You can use them freely, also in things you sell.
 
 ---
 
-[← Troubleshooting](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Troubleshooting)
+[← Troubleshooting](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Troubleshooting)

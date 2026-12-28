@@ -1,22 +1,22 @@
-🌐 [Norsk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Lag-ditt-f%C3%B8rste-m%C3%B8nster) · [Dansk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Lav-dit-f%C3%B8rste-m%C3%B8nster) · [Svenska](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/G%C3%B6r-ditt-f%C3%B6rsta-m%C3%B6nster) · **English** · [Deutsch](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Mach-dein-erstes-Muster)
+🌐 [Norsk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Lag-ditt-f%C3%B8rste-m%C3%B8nster) · [Dansk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Lav-dit-f%C3%B8rste-m%C3%B8nster) · [Svenska](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/G%C3%B6r-ditt-f%C3%B6rsta-m%C3%B6nster) · **English** · [Deutsch](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Mach-dein-erstes-Muster)
 
-**[▶ Open the tool](https://urticadesign.github.io/Urtica-OpenMoireDesigner/)**
+**[▶ Open the tool](https://urticadesign.github.io/UrticaOpenMoire/)**
 
 **On this page**
 
-- [How the screen is divided](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Make-your-first-pattern#how-the-screen-is-divided)
-- [Enter exact numbers](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Make-your-first-pattern#enter-exact-numbers)
-- [When you make a random design](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Make-your-first-pattern#when-you-make-a-random-design)
-- [Undo and redo](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Make-your-first-pattern#undo-and-redo)
+- [How the screen is divided](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Make-your-first-pattern#how-the-screen-is-divided)
+- [Enter exact numbers](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Make-your-first-pattern#enter-exact-numbers)
+- [When you make a random design](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Make-your-first-pattern#when-you-make-a-random-design)
+- [Undo and redo](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Make-your-first-pattern#undo-and-redo)
 
-1. Open [the tool](https://urticadesign.github.io/Urtica-OpenMoireDesigner/).
+1. Open [the tool](https://urticadesign.github.io/UrticaOpenMoire/).
 2. Choose your language in the 🌐 menu at the top right.
 3. Choose the sheet you are going to plot on under **Format**.
 4. Choose a starting point under **Preset**, for example **Offset circles**.
 5. Find **Layer 2** and slowly drag **Angle (°)** or **Offset X**. Notice how far the pattern moves, even when you only drag a little.
 6. Set **Pen width** to the width of your pen. The sheet then shows roughly how dense the plot will be.
 7. Press **Download** at the top right and choose **SVG**. This is the file the plotter uses.
-8. Plot the file. The steps are in [Plot with iDraw and Inkscape](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plot-with-iDraw-and-Inkscape).
+8. Plot the file. The steps are in [Plot with iDraw and Inkscape](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Plot-with-iDraw-and-Inkscape).
 
 > Press **Download** › **Save settings (.txt)** when you have made something you like. The SVG file cannot be loaded again, but the settings file can.
 
@@ -46,4 +46,4 @@ Every slider has a number field next to it. You can type exact values there, inc
 
 ---
 
-[← Home](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/English) · [How moiré works →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/How-moir%C3%A9-works)
+[← Home](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/English) · [How moiré works →](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/How-moir%C3%A9-works)

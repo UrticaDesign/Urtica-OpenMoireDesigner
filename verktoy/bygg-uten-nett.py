@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Lager hele programmet i én fil som virker uten nett, og en zip med samme fil, ikonet og installasjonsfiler:
 
-  uten-nett/Urtica-OpenMoireDesigner-uten-nett.html
-  uten-nett/Urtica-OpenMoireDesigner-uten-nett.zip
+  uten-nett/UrticaOpenMoire-uten-nett.html
+  uten-nett/UrticaOpenMoire-uten-nett.zip
 
 Bruk: python3 verktoy/bygg-uten-nett.py      (kjør på nytt hver gang index.html er endret)
 """
@@ -14,7 +14,7 @@ from pathlib import Path
 
 V = Path(__file__).resolve().parent
 ROT = V.parent
-NAVN = 'Urtica-OpenMoireDesigner-uten-nett.html'
+NAVN = 'UrticaOpenMoire-uten-nett.html'
 
 
 def les(sti):
@@ -60,7 +60,7 @@ def bygg():
 
 def pakk(html, ut):
     """Zip med ikon og en installasjonsfil for hver maskin, så ikonet kan ligge på skrivebordet."""
-    navn = 'urtica-openmoiredesigner'
+    navn = 'urticaopenmoire'
     filer = {f'{navn}.html': html.encode(), f'{navn}.ico': (ROT / 'ikoner/ikon.ico').read_bytes(),
              f'{navn}.icns': (ROT / 'ikoner/ikon.icns').read_bytes(),
              'ikon-256.png': (ROT / 'ikoner/ikon-256.png').read_bytes()}
@@ -68,7 +68,7 @@ def pakk(html, ut):
     with zipfile.ZipFile(ut, 'w') as z:
         for n, data in filer.items():
             # fast tidsstempel, så zip-filen bare endres når innholdet gjør det
-            info = zipfile.ZipInfo('Urtica OpenMoireDesigner/' + n, (2026, 1, 1, 0, 0, 0))
+            info = zipfile.ZipInfo('UrticaOpenMoire/' + n, (2026, 1, 1, 0, 0, 0))
             info.create_system = 3
             info.external_attr = (0o100755 if n.endswith(('.sh', '.command')) else 0o100644) << 16
             z.writestr(info, data, zipfile.ZIP_DEFLATED, 9)

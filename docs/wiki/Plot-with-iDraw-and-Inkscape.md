@@ -1,13 +1,13 @@
-🌐 [Norsk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plott-med-iDraw-og-Inkscape) · [Dansk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plot-med-iDraw-og-Inkscape) · [Svenska](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plotta-med-iDraw-och-Inkscape) · **English** · [Deutsch](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Mit-iDraw-und-Inkscape-plotten)
+🌐 [Norsk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Plott-med-iDraw-og-Inkscape) · [Dansk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Plot-med-iDraw-og-Inkscape) · [Svenska](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Plotta-med-iDraw-och-Inkscape) · **English** · [Deutsch](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Mit-iDraw-und-Inkscape-plotten)
 
-**[▶ Open the tool](https://urticadesign.github.io/Urtica-OpenMoireDesigner/)**
+**[▶ Open the tool](https://urticadesign.github.io/UrticaOpenMoire/)**
 
 **On this page**
 
-- [Before the first plot](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plot-with-iDraw-and-Inkscape#before-the-first-plot)
-- [Plot a drawing](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plot-with-iDraw-and-Inkscape#plot-a-drawing)
-- [Speed](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plot-with-iDraw-and-Inkscape#speed)
-- [Make the plot shorter](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plot-with-iDraw-and-Inkscape#make-the-plot-shorter)
+- [Before the first plot](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Plot-with-iDraw-and-Inkscape#before-the-first-plot)
+- [Plot a drawing](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Plot-with-iDraw-and-Inkscape#plot-a-drawing)
+- [Speed](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Plot-with-iDraw-and-Inkscape#speed)
+- [Make the plot shorter](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Plot-with-iDraw-and-Inkscape#make-the-plot-shorter)
 
 The steps also work for AxiDraw, NextDraw and other plotters that are controlled from Inkscape.
 
@@ -46,4 +46,4 @@ Moiré makes small errors easy to see. If the lines are shaky, lower the speed o
 
 ---
 
-[← Install on your device](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Install-on-your-device) · [Troubleshooting →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Troubleshooting)
+[← Install on your device](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Install-on-your-device) · [Troubleshooting →](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Troubleshooting)
