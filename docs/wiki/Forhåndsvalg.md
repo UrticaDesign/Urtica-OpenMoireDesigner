@@ -14,6 +14,10 @@ Et forhåndsvalg bytter ut alle tre lagene. Arket, pennbredden og rammen blir so
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-13.png" width="340" alt="To kuler"><br><b>To kuler</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-14.png" width="340" alt="Sekskanttunnel"><br><b>Sekskanttunnel</b></td></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-15.png" width="340" alt="Blomst"><br><b>Blomst</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-16.png" width="340" alt="Dobbel virvel"><br><b>Dobbel virvel</b></td></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-17.png" width="340" alt="Virvel i virvel"><br><b>Virvel i virvel</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-18.png" width="340" alt="Spiralgalakse"><br><b>Spiralgalakse</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-19.png" width="340" alt="Bølgeringer"><br><b>Bølgeringer</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-20.png" width="340" alt="Fresnel i forskyvning"><br><b>Fresnel i forskyvning</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-21.png" width="340" alt="Hyperbler i dreining"><br><b>Hyperbler i dreining</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-22.png" width="340" alt="Solsikke"><br><b>Solsikke</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-23.png" width="340" alt="Øyne i tre"><br><b>Øyne i tre</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-24.png" width="340" alt="Lissajous-vev"><br><b>Lissajous-vev</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-25.png" width="340" alt="Dobbel Penrose"><br><b>Dobbel Penrose</b></td></tr>
 </table>
 
 ### Prøv dette
@@ -28,6 +32,9 @@ Et forhåndsvalg bytter ut alle tre lagene. Arket, pennbredden og rammen blir so
 - **Blomst**: gi de to lagene ulikt antall blader.
 - **Dobbel virvel**: endre vridningen i det ene laget.
 - **Spiralgalakse**: prøv ulikt antall armer i de to lagene.
+- **Fresnel i forskyvning**: øk forskyvningen, så blir det flere ekstra ringer eller striper.
+- **Øyne i tre**: gi begge lagene samme **Variant**, men litt ulik vinkel.
+- **Lissajous-vev**: endre svingningene i det ene laget med 1.
 
 ---
 

@@ -14,6 +14,10 @@ Et forvalg udskifter alle tre lag. Arket, penbredden og rammen forbliver som fø
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-13.png" width="340" alt="To kugler"><br><b>To kugler</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-14.png" width="340" alt="Sekskanttunnel"><br><b>Sekskanttunnel</b></td></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-15.png" width="340" alt="Blomst"><br><b>Blomst</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-16.png" width="340" alt="Dobbelt hvirvel"><br><b>Dobbelt hvirvel</b></td></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-17.png" width="340" alt="Hvirvel i hvirvel"><br><b>Hvirvel i hvirvel</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-18.png" width="340" alt="Spiralgalakse"><br><b>Spiralgalakse</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-19.png" width="340" alt="Bølgeringe"><br><b>Bølgeringe</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-20.png" width="340" alt="Forskudt Fresnel"><br><b>Forskudt Fresnel</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-21.png" width="340" alt="Drejede hyperbler"><br><b>Drejede hyperbler</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-22.png" width="340" alt="Solsikke"><br><b>Solsikke</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-23.png" width="340" alt="Øjne i træ"><br><b>Øjne i træ</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-24.png" width="340" alt="Lissajous-væv"><br><b>Lissajous-væv</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-25.png" width="340" alt="Dobbelt Penrose"><br><b>Dobbelt Penrose</b></td></tr>
 </table>
 
 ### Prøv dette
@@ -28,6 +32,9 @@ Et forvalg udskifter alle tre lag. Arket, penbredden og rammen forbliver som fø
 - **Blomst**: giv de to lag forskelligt antal blade.
 - **Dobbelt hvirvel**: ændr vridningen i det ene lag.
 - **Spiralgalakse**: prøv forskelligt antal arme i de to lag.
+- **Forskudt Fresnel**: øg forskydningen, så kommer der flere ekstra ringe eller striber.
+- **Øjne i træ**: giv begge lag samme **Variant**, men lidt forskellig vinkel.
+- **Lissajous-væv**: ændr svingningerne i det ene lag med 1.
 
 ---
 

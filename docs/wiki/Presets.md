@@ -14,6 +14,10 @@ A preset replaces all three layers. The sheet, the pen width and the frame stay 
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-13.png" width="340" alt="Two spheres"><br><b>Two spheres</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-14.png" width="340" alt="Hexagon tunnel"><br><b>Hexagon tunnel</b></td></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-15.png" width="340" alt="Flower"><br><b>Flower</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-16.png" width="340" alt="Double swirl"><br><b>Double swirl</b></td></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-17.png" width="340" alt="Swirl in a swirl"><br><b>Swirl in a swirl</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-18.png" width="340" alt="Spiral galaxy"><br><b>Spiral galaxy</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-19.png" width="340" alt="Wavy rings"><br><b>Wavy rings</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-20.png" width="340" alt="Offset Fresnel"><br><b>Offset Fresnel</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-21.png" width="340" alt="Turned hyperbolas"><br><b>Turned hyperbolas</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-22.png" width="340" alt="Sunflower"><br><b>Sunflower</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-23.png" width="340" alt="Eyes in wood"><br><b>Eyes in wood</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-24.png" width="340" alt="Lissajous weave"><br><b>Lissajous weave</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-25.png" width="340" alt="Double Penrose"><br><b>Double Penrose</b></td></tr>
 </table>
 
 ### Try this
@@ -28,6 +32,9 @@ A preset replaces all three layers. The sheet, the pen width and the frame stay 
 - **Flower**: give the two layers different numbers of petals.
 - **Double swirl**: change the twist in one of the layers.
 - **Spiral galaxy**: try different numbers of arms in the two layers.
+- **Offset Fresnel**: increase the offset to get more extra rings or stripes.
+- **Eyes in wood**: give both layers the same **Variant**, but slightly different angles.
+- **Lissajous weave**: change the oscillations in one of the layers by 1.
 
 ---
 

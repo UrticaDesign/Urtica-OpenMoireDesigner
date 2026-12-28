@@ -14,6 +14,10 @@ Eine Vorlage ersetzt alle drei Ebenen. Blatt, Stiftbreite und Rahmen bleiben, wi
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-13.png" width="340" alt="Zwei Kugeln"><br><b>Zwei Kugeln</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-14.png" width="340" alt="Sechsecktunnel"><br><b>Sechsecktunnel</b></td></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-15.png" width="340" alt="Blüte"><br><b>Blüte</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-16.png" width="340" alt="Doppelter Wirbel"><br><b>Doppelter Wirbel</b></td></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-17.png" width="340" alt="Wirbel im Wirbel"><br><b>Wirbel im Wirbel</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-18.png" width="340" alt="Spiralgalaxie"><br><b>Spiralgalaxie</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-19.png" width="340" alt="Wellenringe"><br><b>Wellenringe</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-20.png" width="340" alt="Versetzter Fresnel"><br><b>Versetzter Fresnel</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-21.png" width="340" alt="Gedrehte Hyperbeln"><br><b>Gedrehte Hyperbeln</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-22.png" width="340" alt="Sonnenblume"><br><b>Sonnenblume</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-23.png" width="340" alt="Augen im Holz"><br><b>Augen im Holz</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-24.png" width="340" alt="Lissajous-Gewebe"><br><b>Lissajous-Gewebe</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-25.png" width="340" alt="Doppeltes Penrose"><br><b>Doppeltes Penrose</b></td></tr>
 </table>
 
 ### Probiere das aus
@@ -28,6 +32,9 @@ Eine Vorlage ersetzt alle drei Ebenen. Blatt, Stiftbreite und Rahmen bleiben, wi
 - **Blüte**: Gib den beiden Ebenen verschieden viele Blätter.
 - **Doppelter Wirbel**: Ändere die Verdrehung in einer der Ebenen.
 - **Spiralgalaxie**: Probiere verschieden viele Arme in den beiden Ebenen.
+- **Versetzter Fresnel**: Vergrößere den Versatz, dann entstehen mehr zusätzliche Ringe oder Streifen.
+- **Augen im Holz**: Gib beiden Ebenen dieselbe **Variante**, aber leicht verschiedene Winkel.
+- **Lissajous-Gewebe**: Ändere die Schwingungen in einer der Ebenen um 1.
 
 ---
 

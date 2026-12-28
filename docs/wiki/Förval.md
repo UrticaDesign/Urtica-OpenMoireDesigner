@@ -14,6 +14,10 @@ Ett förval byter ut alla tre lagren. Arket, pennbredden och ramen förblir som 
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-13.png" width="340" alt="Två kulor"><br><b>Två kulor</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-14.png" width="340" alt="Sexhörnig tunnel"><br><b>Sexhörnig tunnel</b></td></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-15.png" width="340" alt="Blomma"><br><b>Blomma</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-16.png" width="340" alt="Dubbel virvel"><br><b>Dubbel virvel</b></td></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-17.png" width="340" alt="Virvel i virvel"><br><b>Virvel i virvel</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-18.png" width="340" alt="Spiralgalax"><br><b>Spiralgalax</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-19.png" width="340" alt="Vågringar"><br><b>Vågringar</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-20.png" width="340" alt="Förskjuten Fresnel"><br><b>Förskjuten Fresnel</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-21.png" width="340" alt="Vridna hyperblar"><br><b>Vridna hyperblar</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-22.png" width="340" alt="Solros"><br><b>Solros</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-23.png" width="340" alt="Ögon i trä"><br><b>Ögon i trä</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-24.png" width="340" alt="Lissajousväv"><br><b>Lissajousväv</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-25.png" width="340" alt="Dubbel Penrose"><br><b>Dubbel Penrose</b></td></tr>
 </table>
 
 ### Prova det här
@@ -28,6 +32,9 @@ Ett förval byter ut alla tre lagren. Arket, pennbredden och ramen förblir som 
 - **Blomma**: ge de två lagren olika antal blad.
 - **Dubbel virvel**: ändra vridningen i det ena lagret.
 - **Spiralgalax**: prova olika antal armar i de två lagren.
+- **Förskjuten Fresnel**: öka förskjutningen, så blir det fler extra ringar eller ränder.
+- **Ögon i trä**: ge båda lagren samma **Variant**, men lite olika vinkel.
+- **Lissajousväv**: ändra svängningarna i det ena lagret med 1.
 
 ---
 
