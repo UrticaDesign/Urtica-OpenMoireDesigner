@@ -43,9 +43,16 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid 
 #home svg{vertical-align:-4px}
 #offline ul{padding-left:1.2em}
 #offline li{margin:6px 0}
-.note{margin:-4px 0 10px;font-size:13px;opacity:.8}
-#more{margin:0 0 10px}
-#savebtn{margin:6px 0 12px}
+header{position:sticky;top:0;z-index:5;background:var(--bg)}
+#pastebox{margin:0 0 14px}
+.menu{position:relative;align-self:center}
+#menubtn::after{content:"";display:inline-block;width:7px;height:7px;margin:0 0 3px 9px;border:solid;border-width:0 2px 2px 0;transform:rotate(45deg)}
+#menu{position:absolute;right:0;top:calc(100% + 6px);width:270px;max-height:75vh;overflow:auto;padding:6px;background:var(--bg);border:1px solid var(--ink);border-radius:6px;box-shadow:0 8px 30px rgba(0,0,0,.2)}
+#menu button{display:block;width:100%;text-align:left;border-color:transparent}
+#menu button:hover{background:var(--plane)}
+#menu hr{border:0;border-top:1px solid var(--line);margin:6px 0}
+#toast{position:absolute;right:18px;top:calc(100% + 8px);max-width:min(360px,calc(100vw - 36px));display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;padding:10px 14px;background:var(--ink);color:var(--bg);border-radius:6px;font-size:14px;line-height:1.4;overflow-wrap:anywhere}
+#toast:not(.on){visibility:hidden}
 button:disabled{opacity:.45;cursor:default}
 #link{width:100%;font:13px/1.4 ui-monospace,monospace;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:8px;min-height:40px;margin:6px 0 12px}
 [data-uten-nett] #offline{display:none}
@@ -59,10 +66,9 @@ textarea{width:100%;font:13px/1.4 ui-monospace,monospace;background:var(--bg);co
 .filebtn{display:inline-flex;align-items:center;font-weight:500;border:1px solid var(--ink);background:var(--bg);border-radius:4px;padding:10px 14px;min-height:44px;cursor:pointer}
 .vh{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
 .vh:focus-visible+*,#lset:focus-visible{outline:3px solid var(--acc)}
-#msg{height:2.9em;overflow:hidden;font-size:13px;line-height:1.45}
 details{margin-top:12px;font-size:14px}
 summary{cursor:pointer;font-weight:500}
-@media(max-width:760px){main{grid-template-columns:1fr}aside{max-height:none;order:2}#holder{min-height:260px}}
+@media(max-width:760px){header{top:-34px;padding:10px 12px 8px;gap:8px}header p{display:none}h1{font-size:20px;line-height:24px;flex:1 0 100%}main{grid-template-columns:1fr}aside{max-height:none;order:2}#holder{min-height:260px}}
 </style>
 </head>
 <body>
@@ -76,6 +82,19 @@ summary{cursor:pointer;font-weight:500}
     <option value="en">English</option>
     <option value="de">Deutsch</option>
   </select></label>
+  <div class="menu">
+    <button class="go" id="menubtn" aria-expanded="false" aria-controls="menu">Last ned</button>
+    <div id="menu" hidden>
+      <button id="dl">SVG</button>
+      <button id="png">PNG</button>
+      <button id="pset">PDF med innstillinger</button>
+      <button id="all">Last ned alle tre</button>
+      <hr>
+      <button id="copy">Kopier SVG</button>
+      <button id="sset">Lagre innstillinger (.txt)</button>
+    </div>
+  </div>
+  <div id="toast"><span id="msg" role="status"></span><button id="savebtn" hidden>Lagre nå</button></div>
 </header>
 <noscript><p style="margin:0;padding:14px 18px;background:#ffe600;color:#111">Generatoren virker ikke i denne visningen. Åpne filen i en nettleser, eller åpne nettsiden: / The generator does not work in this view. Open the file in a browser, or open the website:<br><a href="https://urticadesign.github.io/Urtica-OpenMoireDesigner/" style="color:#111">urticadesign.github.io/Urtica-OpenMoireDesigner</a></p></noscript>
 <section id="home" hidden aria-labelledby="homeh">
@@ -90,37 +109,21 @@ summary{cursor:pointer;font-weight:500}
 </section>
 <main>
 <aside>
-  <div class="btns" id="main">
-    <button class="go" id="all">Last ned</button>
-    <button id="share">Del design</button>
-  </div>
-  <p class="note">SVG til plotteren, PNG og PDF med innstillinger, med samme navn.</p>
   <div class="btns">
     <button id="rnd">Tilfeldig</button>
     <button id="undo" disabled>Angre</button>
     <button id="redo" disabled>Gjør om</button>
   </div>
-  <details id="more">
-    <summary>Mer</summary>
-    <div class="btns">
-      <button id="dl">Bare SVG</button>
-      <button id="png">Bare PNG</button>
-      <button id="pset">Bare PDF</button>
-      <button id="copy">Kopier SVG</button>
-    </div>
-    <div class="btns">
-      <button id="sset">Lagre innstillinger (.txt)</button>
-      <label class="filebtn" for="lset">Last inn innstillinger</label><input type="file" id="lset" accept=".txt,.json,text/plain" class="vh">
-    </div>
-    <details id="pastebox">
-      <summary>Lim inn eller kopier innstillinger som tekst</summary>
-      <textarea id="settxt" rows="6" spellcheck="false" aria-label="Innstillinger som tekst"></textarea>
-      <div class="btns"><button id="applyset">Bruk innstillingene</button><button id="copyset">Kopier nåværende</button></div>
-    </details>
-  </details>
-  <div id="msg" role="status"></div>
-  <button id="savebtn" hidden>Lagre nå</button>
+  <div class="btns">
+    <label class="filebtn" for="lset">Last inn innstillinger</label><input type="file" id="lset" accept=".txt,.json,text/plain" class="vh">
+    <button id="share">Del design</button>
+  </div>
   <input type="text" id="link" readonly hidden aria-label="Lenke til designet">
+  <details id="pastebox">
+    <summary>Lim inn eller kopier innstillinger som tekst</summary>
+    <textarea id="settxt" rows="6" spellcheck="false" aria-label="Innstillinger som tekst"></textarea>
+    <div class="btns"><button id="applyset">Bruk innstillingene</button><button id="copyset">Kopier nåværende</button></div>
+  </details>
 
   <fieldset>
     <legend>Ark</legend>
@@ -384,16 +387,13 @@ const I18N = {
   "Velg «Arkiver bilde» eller «Arkiver i Filer».": ["Vælg «Arkiver billede» eller «Arkiver i Filer».", "Välj ”Spara bild” eller ”Spara i Filer”.", "Choose \"Save Image\" or \"Save to Files\".", "Wähle „Bild sichern“ oder „In Dateien sichern“."],
   "Velg «Arkiver i Filer».": ["Vælg «Arkiver i Filer».", "Välj ”Spara i Filer”.", "Choose \"Save to Files\".", "Wähle „In Dateien sichern“."],
   "Last ned": ["Download", "Ladda ned", "Download", "Herunterladen"],
-  "SVG til plotteren, PNG og PDF med innstillinger, med samme navn.": ["SVG til plotteren, PNG og PDF med indstillinger, med samme navn.", "SVG till plottern, PNG och PDF med inställningar, med samma namn.", "SVG for the plotter, PNG and PDF with settings, all with the same name.", "SVG für den Plotter, PNG und PDF mit Einstellungen, alle mit demselben Namen."],
-  "Mer": ["Mere", "Mer", "More", "Mehr"],
-  "Bare SVG": ["Kun SVG", "Bara SVG", "SVG only", "Nur SVG"],
-  "Bare PNG": ["Kun PNG", "Bara PNG", "PNG only", "Nur PNG"],
-  "Bare PDF": ["Kun PDF", "Bara PDF", "PDF only", "Nur PDF"],
   "Lager filene …": ["Laver filerne …", "Skapar filerna …", "Creating the files …", "Dateien werden erstellt …"],
   "Laster ned {0} filer. Spør nettleseren om lov til flere filer, velg å tillate det.": ["Downloader {0} filer. Spørger browseren om lov til flere filer, så vælg at tillade det.", "Laddar ned {0} filer. Frågar webbläsaren om flera filer, välj att tillåta det.", "Downloading {0} files. If the browser asks about multiple files, choose to allow it.", "{0} Dateien werden heruntergeladen. Fragt der Browser nach mehreren Dateien, erlaube es."],
   "Velg «Arkiver i Filer», så lagres alle filene.": ["Vælg «Arkiver i Filer», så gemmes alle filerne.", "Välj ”Spara i Filer”, så sparas alla filerna.", "Choose \"Save to Files\" to save all the files.", "Wähle „In Dateien sichern“, dann werden alle Dateien gesichert."],
   "Lagre nå": ["Gem nu", "Spara nu", "Save now", "Jetzt sichern"],
   "Klart. Trykk «Lagre nå».": ["Klar. Tryk på «Gem nu».", "Klart. Tryck på ”Spara nu”.", "Ready. Press \"Save now\".", "Fertig. Tippe auf „Jetzt sichern“."],
+  "PDF med innstillinger": ["PDF med indstillinger", "PDF med inställningar", "PDF with settings", "PDF mit Einstellungen"],
+  "Last ned alle tre": ["Download alle tre", "Ladda ned alla tre", "Download all three", "Alle drei herunterladen"],
 };
 const LANGKEY='moire-generator-lang';
 let lang='nb';
@@ -418,7 +418,12 @@ const S = {paper:'210x297', clip:'rect', fw:170, fh:257, fn:7, fin:50, frot:0, f
 
 const $ = id => document.getElementById(id);
 const dec = s => lang==='en' ? s : s.replace('.',','); // desimaltegn
-const msg = t => { $('msg').textContent = t; };
+// Meldingen vises under toppfeltet, så den synes også på mobil
+let msgT;
+const msg = t => {
+  clearTimeout(msgT); $('msg').textContent=t; $('toast').classList.toggle('on', !!t);
+  if (t) msgT=setTimeout(()=>{ if ($('savebtn').hidden) msg(''); }, 9000);
+};
 
 // ---------- UI ----------
 function layerHTML(i){
@@ -789,6 +794,11 @@ async function saveAs(kinds){
     if (!lib && kinds.includes('pdf')) msg(T(NOPDF));
   } catch(e){ msg(T('Nedlasting gikk ikke her. Bruk «Kopier SVG».')); }
 }
+// Nedlastingsmenyen i toppfeltet
+function menu(open){ $('menu').hidden=!open; $('menubtn').setAttribute('aria-expanded', open); }
+$('menubtn').addEventListener('click', ()=>{ msg(''); menu($('menu').hidden); });
+document.addEventListener('click', e=>{ if (!$('menubtn').contains(e.target)) menu(false); });
+document.addEventListener('keydown', e=>{ if (e.key==='Escape' && !$('menu').hidden){ menu(false); $('menubtn').focus(); } });
 $('all').addEventListener('click', ()=>saveAs('svg png pdf'));
 $('dl').addEventListener('click', ()=>saveAs('svg'));
 $('png').addEventListener('click', ()=>saveAs('png'));
@@ -1048,7 +1058,7 @@ document.querySelector('aside').addEventListener('focusout', e=>{ if (e.target.c
 // ---------- Språkvelger ----------
 // Den norske teksten i siden samles én gang; ved språkbytte skrives oversettelsen inn på samme plass
 const uiText=[];
-for (const root of [document.querySelector('header p'), $('home'), document.querySelector('aside')]){
+for (const root of [document.querySelector('header'), $('home'), document.querySelector('aside')]){
   const w=document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
   while (w.nextNode()){ const n=w.currentNode, [,pre,t,post]=n.data.match(/^(\s*)([^]*?)(\s*)$/); if (t in I18N) uiText.push(()=>{ n.data=pre+T(t)+post; }); }
 }
