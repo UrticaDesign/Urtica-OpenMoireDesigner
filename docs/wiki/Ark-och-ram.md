@@ -1,12 +1,12 @@
-🌐 [Norsk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Ark-og-ramme) · [Dansk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Ark-og-ramme-%28Dansk%29) · **Svenska** · [English](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Sheet-and-frame) · [Deutsch](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Blatt-und-Rahmen)
+🌐 [Norsk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Ark-og-ramme) · [Dansk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Ark-og-ramme-%28Dansk%29) · **Svenska** · [English](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Sheet-and-frame) · [Deutsch](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Blatt-und-Rahmen)
 
-**[▶ Öppna verktyget](https://urticadesign.github.io/UrticaOpenMoire/)**
+**[▶ Öppna verktyget](https://urticadesign.github.io/Urtica-OpenMoireDesigner/)**
 
 **På den här sidan**
 
-- [Ark](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Ark-och-ram#ark)
-- [Ramens form](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Ark-och-ram#ramens-form)
-- [Rita ramen](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Ark-och-ram#rita-ramen)
+- [Ark](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Ark-och-ram#ark)
+- [Ramens form](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Ark-och-ram#ramens-form)
+- [Rita ramen](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Ark-och-ram#rita-ramen)
 
 ### Ark
 
@@ -19,8 +19,8 @@ Byter du till ett mindre ark krymper ramen så att den får plats med 10 mm marg
 Mönstret klipps till ramen. Välj form under **Form**:
 
 <table>
-<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/ramme-rect.png" width="170" alt="Rektangel"><br><b>Rektangel</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/ramme-circle.png" width="170" alt="Cirkel"><br><b>Cirkel</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/ramme-ellipse.png" width="170" alt="Ellips"><br><b>Ellips</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/ramme-tri.png" width="170" alt="Triangel"><br><b>Triangel</b></td></tr>
-<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/ramme-diamond.png" width="170" alt="Romb"><br><b>Romb</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/ramme-hex.png" width="170" alt="Sexhörning"><br><b>Sexhörning</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/ramme-poly.png" width="170" alt="Månghörning"><br><b>Månghörning</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/ramme-star.png" width="170" alt="Stjärna"><br><b>Stjärna</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/ramme-rect.png" width="170" alt="Rektangel"><br><b>Rektangel</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/ramme-circle.png" width="170" alt="Cirkel"><br><b>Cirkel</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/ramme-ellipse.png" width="170" alt="Ellips"><br><b>Ellips</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/ramme-tri.png" width="170" alt="Triangel"><br><b>Triangel</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/ramme-diamond.png" width="170" alt="Romb"><br><b>Romb</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/ramme-hex.png" width="170" alt="Sexhörning"><br><b>Sexhörning</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/ramme-poly.png" width="170" alt="Månghörning"><br><b>Månghörning</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/ramme-star.png" width="170" alt="Stjärna"><br><b>Stjärna</b></td></tr>
 </table>
 
 | Inställning | Vad den gör |
@@ -39,4 +39,4 @@ Slå på **Rita ram** för att få med konturen som ett streck. Ramen har samma 
 
 ---
 
-[← Förval](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/F%C3%B6rval) · [Pennor och färger →](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Pennor-och-f%C3%A4rger)
+[← Förval](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/F%C3%B6rval) · [Pennor och färger →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Pennor-och-f%C3%A4rger)

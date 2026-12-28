@@ -1,13 +1,13 @@
-🌐 [Norsk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Plott-med-iDraw-og-Inkscape) · [Dansk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Plot-med-iDraw-og-Inkscape) · **Svenska** · [English](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Plot-with-iDraw-and-Inkscape) · [Deutsch](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Mit-iDraw-und-Inkscape-plotten)
+🌐 [Norsk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plott-med-iDraw-og-Inkscape) · [Dansk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plot-med-iDraw-og-Inkscape) · **Svenska** · [English](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plot-with-iDraw-and-Inkscape) · [Deutsch](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Mit-iDraw-und-Inkscape-plotten)
 
-**[▶ Öppna verktyget](https://urticadesign.github.io/UrticaOpenMoire/)**
+**[▶ Öppna verktyget](https://urticadesign.github.io/Urtica-OpenMoireDesigner/)**
 
 **På den här sidan**
 
-- [Före den första plotten](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Plotta-med-iDraw-och-Inkscape#f%C3%B6re-den-f%C3%B6rsta-plotten)
-- [Plotta en teckning](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Plotta-med-iDraw-och-Inkscape#plotta-en-teckning)
-- [Fart](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Plotta-med-iDraw-och-Inkscape#fart)
-- [Gör plotten kortare](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Plotta-med-iDraw-och-Inkscape#g%C3%B6r-plotten-kortare)
+- [Före den första plotten](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plotta-med-iDraw-och-Inkscape#f%C3%B6re-den-f%C3%B6rsta-plotten)
+- [Plotta en teckning](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plotta-med-iDraw-och-Inkscape#plotta-en-teckning)
+- [Fart](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plotta-med-iDraw-och-Inkscape#fart)
+- [Gör plotten kortare](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plotta-med-iDraw-och-Inkscape#g%C3%B6r-plotten-kortare)
 
 Tillvägagångssättet passar också AxiDraw, NextDraw och andra plottrar som styrs från Inkscape.
 
@@ -46,4 +46,4 @@ Moiré visar små fel tydligt. Skakar linjerna sänker du farten eller accelerat
 
 ---
 
-[← Installera på din enhet](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Installera-p%C3%A5-din-enhet) · [Felsökning →](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Fels%C3%B6kning)
+[← Installera på din enhet](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Installera-p%C3%A5-din-enhet) · [Felsökning →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Fels%C3%B6kning)

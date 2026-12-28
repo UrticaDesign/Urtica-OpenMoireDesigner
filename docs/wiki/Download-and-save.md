@@ -1,15 +1,15 @@
-🌐 [Norsk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Last-ned-og-lagre) · [Dansk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Download-og-gem) · [Svenska](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Ladda-ner-och-spara) · **English** · [Deutsch](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Herunterladen-und-speichern)
+🌐 [Norsk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Last-ned-og-lagre) · [Dansk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-og-gem) · [Svenska](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Ladda-ner-och-spara) · **English** · [Deutsch](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Herunterladen-und-speichern)
 
-**[▶ Open the tool](https://urticadesign.github.io/UrticaOpenMoire/)**
+**[▶ Open the tool](https://urticadesign.github.io/Urtica-OpenMoireDesigner/)**
 
 **On this page**
 
-- [How the files are saved](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Download-and-save#how-the-files-are-saved)
-- [The SVG file](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Download-and-save#the-svg-file)
-- [Share a design with a link](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Download-and-save#share-a-design-with-a-link)
-- [Settings as text](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Download-and-save#settings-as-text)
-- [The browser remembers the design](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Download-and-save#the-browser-remembers-the-design)
-- [Put the tool on Google Sites](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Download-and-save#put-the-tool-on-google-sites)
+- [How the files are saved](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-and-save#how-the-files-are-saved)
+- [The SVG file](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-and-save#the-svg-file)
+- [Share a design with a link](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-and-save#share-a-design-with-a-link)
+- [Settings as text](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-and-save#settings-as-text)
+- [The browser remembers the design](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-and-save#the-browser-remembers-the-design)
+- [Put the tool on Google Sites](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-and-save#put-the-tool-on-google-sites)
 
 Press **Download** at the top right and choose from the menu:
 
@@ -54,10 +54,10 @@ Your last design is there when you open the tool again in the same browser. It d
 
 ### Put the tool on Google Sites
 
-1. Open [index.html on GitHub](https://github.com/UrticaDesign/UrticaOpenMoire/blob/main/index.html) and copy all of it.
+1. Open [index.html on GitHub](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/blob/main/index.html) and copy all of it.
 2. Choose **Insert › Embed › Embed code** in Google Sites, and paste.
 3. If downloads are blocked there, use **Download** › **Copy SVG** and copy the settings as text.
 
 ---
 
-[← Pens and colours](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Pens-and-colours) · [Install on your device →](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Install-on-your-device)
+[← Pens and colours](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Pens-and-colours) · [Install on your device →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Install-on-your-device)

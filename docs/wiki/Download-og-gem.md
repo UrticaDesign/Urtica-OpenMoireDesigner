@@ -1,15 +1,15 @@
-🌐 [Norsk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Last-ned-og-lagre) · **Dansk** · [Svenska](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Ladda-ner-och-spara) · [English](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Download-and-save) · [Deutsch](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Herunterladen-und-speichern)
+🌐 [Norsk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Last-ned-og-lagre) · **Dansk** · [Svenska](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Ladda-ner-och-spara) · [English](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-and-save) · [Deutsch](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Herunterladen-und-speichern)
 
-**[▶ Åbn værktøjet](https://urticadesign.github.io/UrticaOpenMoire/)**
+**[▶ Åbn værktøjet](https://urticadesign.github.io/Urtica-OpenMoireDesigner/)**
 
 **På denne side**
 
-- [Sådan gemmes filerne](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Download-og-gem#s%C3%A5dan-gemmes-filerne)
-- [SVG-filen](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Download-og-gem#svg-filen)
-- [Del design med et link](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Download-og-gem#del-design-med-et-link)
-- [Indstillinger som tekst](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Download-og-gem#indstillinger-som-tekst)
-- [Browseren husker designet](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Download-og-gem#browseren-husker-designet)
-- [Læg værktøjet ind på Google Sites](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Download-og-gem#l%C3%A6g-v%C3%A6rkt%C3%B8jet-ind-p%C3%A5-google-sites)
+- [Sådan gemmes filerne](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-og-gem#s%C3%A5dan-gemmes-filerne)
+- [SVG-filen](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-og-gem#svg-filen)
+- [Del design med et link](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-og-gem#del-design-med-et-link)
+- [Indstillinger som tekst](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-og-gem#indstillinger-som-tekst)
+- [Browseren husker designet](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-og-gem#browseren-husker-designet)
+- [Læg værktøjet ind på Google Sites](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-og-gem#l%C3%A6g-v%C3%A6rkt%C3%B8jet-ind-p%C3%A5-google-sites)
 
 Tryk på **Download** øverst til højre, og vælg i menuen:
 
@@ -54,10 +54,10 @@ Det seneste design er der, når du åbner værktøjet igen i samme browser. Det 
 
 ### Læg værktøjet ind på Google Sites
 
-1. Åbn [index.html på GitHub](https://github.com/UrticaDesign/UrticaOpenMoire/blob/main/index.html), og kopiér hele indholdet.
+1. Åbn [index.html på GitHub](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/blob/main/index.html), og kopiér hele indholdet.
 2. Vælg at indlejre kode fra menuen til at indsætte i Google Sites, og indsæt indholdet.
 3. Blokeres download der, bruger du **Download** › **Kopiér SVG** og kopierer indstillingerne som tekst.
 
 ---
 
-[← Penne og farver](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Penne-og-farver) · [Installér på din enhed →](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Install%C3%A9r-p%C3%A5-din-enhed)
+[← Penne og farver](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Penne-og-farver) · [Installér på din enhed →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Install%C3%A9r-p%C3%A5-din-enhed)

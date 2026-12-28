@@ -1,11 +1,11 @@
-🌐 **Norsk** · [Dansk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Penne-og-farver) · [Svenska](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Pennor-och-f%C3%A4rger) · [English](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Pens-and-colours) · [Deutsch](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Stifte-und-Farben)
+🌐 **Norsk** · [Dansk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Penne-og-farver) · [Svenska](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Pennor-och-f%C3%A4rger) · [English](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Pens-and-colours) · [Deutsch](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Stifte-und-Farben)
 
-**[▶ Åpne verktøyet](https://urticadesign.github.io/UrticaOpenMoire/)**
+**[▶ Åpne verktøyet](https://urticadesign.github.io/Urtica-OpenMoireDesigner/)**
 
 **På denne siden**
 
-- [Gode råd](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Penner-og-farger#gode-r%C3%A5d)
-- [Pennbredde](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Penner-og-farger#pennbredde)
+- [Gode råd](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Penner-og-farger#gode-r%C3%A5d)
+- [Pennbredde](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Penner-og-farger#pennbredde)
 
 Hver pennfarge blir ett lag i SVG-filen. Ett lag er altså én penn.
 
@@ -28,4 +28,4 @@ Mønsterlag med nøyaktig samme farge slås sammen og plottes i én omgang. Vil 
 
 ---
 
-[← Ark og ramme](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Ark-og-ramme) · [Last ned og lagre →](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Last-ned-og-lagre)
+[← Ark og ramme](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Ark-og-ramme) · [Last ned og lagre →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Last-ned-og-lagre)

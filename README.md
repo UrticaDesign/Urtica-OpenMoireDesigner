@@ -11,19 +11,19 @@ for penplottere, i millimeter. Hele programmet er én HTML-fil.
 
 ## Kom i gang
 
-1. [Åpne generatoren](https://urticadesign.github.io/UrticaOpenMoire/) i nettleseren.
+1. [Åpne generatoren](https://urticadesign.github.io/Urtica-OpenMoireDesigner/) i nettleseren.
 2. Velg et forhåndsvalg eller trykk «Tilfeldig», juster lagene, og åpne menyen «Last ned» øverst.
    Der velger du SVG til plotteren, PNG, PDF med innstillinger, eller alle tre.
 
 ### Uten nett
 
-[Last ned HTML-filen](https://github.com/UrticaDesign/UrticaOpenMoire/releases/latest/download/UrticaOpenMoire-uten-nett.html)
+[Last ned HTML-filen](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/releases/latest/download/UrticaOpenMoire-uten-nett.html)
 og åpne den i nettleseren på en datamaskin. p5.js, jsPDF og skrifttypen er bygget inn, så alt virker uten nett.
-På iPhone og iPad: åpne [nettsiden](https://urticadesign.github.io/UrticaOpenMoire/) i Safari, legg den til på
+På iPhone og iPad: åpne [nettsiden](https://urticadesign.github.io/Urtica-OpenMoireDesigner/) i Safari, legg den til på
 Hjem-skjermen og åpne den én gang derfra med nett. HTML-filen kan også legges på Hjem-skjermen med Del-knappen.
 
 Vil du ha ikonet på skrivebordet i Windows, macOS eller Linux, uansett nettleser: last ned
-[zip-filen](https://github.com/UrticaDesign/UrticaOpenMoire/releases/latest/download/UrticaOpenMoire-uten-nett.zip),
+[zip-filen](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/releases/latest/download/UrticaOpenMoire-uten-nett.zip),
 pakk den ut og kjør installasjonsfilen for maskinen din. Se `LES-MEG.txt`. Chrome, Edge og Safari på Mac kan også installere
 nettsiden som app. Firefox kan det bare på Windows.
 
@@ -88,8 +88,8 @@ Kode og skrift fra andre har egne lisenser. `index.html` henter dem over nett, o
 
 **UrticaOpenMoire** is a browser tool that layers lines, grids, waves, circles, spirals, rays and nodes into
 optical moiré patterns, and exports them as plot-ready SVG for pen plotters in real millimetres, with one Inkscape
-layer per pen colour. [Open the generator](https://urticadesign.github.io/UrticaOpenMoire/) online, or
-[download the offline HTML file](https://github.com/UrticaDesign/UrticaOpenMoire/releases/latest/download/UrticaOpenMoire-uten-nett.html) and open it in a browser on a computer.
+layer per pen colour. [Open the generator](https://urticadesign.github.io/Urtica-OpenMoireDesigner/) online, or
+[download the offline HTML file](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/releases/latest/download/UrticaOpenMoire-uten-nett.html) and open it in a browser on a computer.
 Designs can be shared as a link, and settings can be saved as text and loaded again to recreate a design. The interface is available in Norwegian,
 Danish, Swedish, English and German; pick a language at the top of the page.
 

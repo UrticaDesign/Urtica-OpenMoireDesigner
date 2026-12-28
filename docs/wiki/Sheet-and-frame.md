@@ -1,12 +1,12 @@
-🌐 [Norsk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Ark-og-ramme) · [Dansk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Ark-og-ramme-%28Dansk%29) · [Svenska](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Ark-och-ram) · **English** · [Deutsch](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Blatt-und-Rahmen)
+🌐 [Norsk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Ark-og-ramme) · [Dansk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Ark-og-ramme-%28Dansk%29) · [Svenska](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Ark-och-ram) · **English** · [Deutsch](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Blatt-und-Rahmen)
 
-**[▶ Open the tool](https://urticadesign.github.io/UrticaOpenMoire/)**
+**[▶ Open the tool](https://urticadesign.github.io/Urtica-OpenMoireDesigner/)**
 
 **On this page**
 
-- [Sheet](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Sheet-and-frame#sheet)
-- [The shape of the frame](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Sheet-and-frame#the-shape-of-the-frame)
-- [Draw the frame](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Sheet-and-frame#draw-the-frame)
+- [Sheet](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Sheet-and-frame#sheet)
+- [The shape of the frame](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Sheet-and-frame#the-shape-of-the-frame)
+- [Draw the frame](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Sheet-and-frame#draw-the-frame)
 
 ### Sheet
 
@@ -19,8 +19,8 @@ If you change to a smaller sheet, the frame shrinks to fit with a 10 mm margin. 
 The pattern is clipped to the frame. Choose a shape under **Shape**:
 
 <table>
-<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/ramme-rect.png" width="170" alt="Rectangle"><br><b>Rectangle</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/ramme-circle.png" width="170" alt="Circle"><br><b>Circle</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/ramme-ellipse.png" width="170" alt="Ellipse"><br><b>Ellipse</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/ramme-tri.png" width="170" alt="Triangle"><br><b>Triangle</b></td></tr>
-<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/ramme-diamond.png" width="170" alt="Rhombus"><br><b>Rhombus</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/ramme-hex.png" width="170" alt="Hexagon"><br><b>Hexagon</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/ramme-poly.png" width="170" alt="Polygon"><br><b>Polygon</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/ramme-star.png" width="170" alt="Star"><br><b>Star</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/ramme-rect.png" width="170" alt="Rectangle"><br><b>Rectangle</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/ramme-circle.png" width="170" alt="Circle"><br><b>Circle</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/ramme-ellipse.png" width="170" alt="Ellipse"><br><b>Ellipse</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/ramme-tri.png" width="170" alt="Triangle"><br><b>Triangle</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/ramme-diamond.png" width="170" alt="Rhombus"><br><b>Rhombus</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/ramme-hex.png" width="170" alt="Hexagon"><br><b>Hexagon</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/ramme-poly.png" width="170" alt="Polygon"><br><b>Polygon</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/Urtica-OpenMoireDesigner/main/docs/wiki/bilder/ramme-star.png" width="170" alt="Star"><br><b>Star</b></td></tr>
 </table>
 
 | Setting | What it does |
@@ -39,4 +39,4 @@ Turn on **Draw frame** to include the outline as a line. The frame has the same 
 
 ---
 
-[← Presets](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Presets) · [Pens and colours →](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Pens-and-colours)
+[← Presets](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Presets) · [Pens and colours →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Pens-and-colours)

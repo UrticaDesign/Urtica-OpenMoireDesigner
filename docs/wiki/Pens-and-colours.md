@@ -1,11 +1,11 @@
-🌐 [Norsk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Penner-og-farger) · [Dansk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Penne-og-farver) · [Svenska](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Pennor-och-f%C3%A4rger) · **English** · [Deutsch](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Stifte-und-Farben)
+🌐 [Norsk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Penner-og-farger) · [Dansk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Penne-og-farver) · [Svenska](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Pennor-och-f%C3%A4rger) · **English** · [Deutsch](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Stifte-und-Farben)
 
-**[▶ Open the tool](https://urticadesign.github.io/UrticaOpenMoire/)**
+**[▶ Open the tool](https://urticadesign.github.io/Urtica-OpenMoireDesigner/)**
 
 **On this page**
 
-- [Good advice](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Pens-and-colours#good-advice)
-- [Pen width](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Pens-and-colours#pen-width)
+- [Good advice](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Pens-and-colours#good-advice)
+- [Pen width](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Pens-and-colours#pen-width)
 
 Each pen colour becomes one layer in the SVG file. In other words, one layer is one pen.
 
@@ -28,4 +28,4 @@ Pattern layers with exactly the same colour are merged and plotted in one go. If
 
 ---
 
-[← Sheet and frame](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Sheet-and-frame) · [Download and save →](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Download-and-save)
+[← Sheet and frame](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Sheet-and-frame) · [Download and save →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-and-save)
