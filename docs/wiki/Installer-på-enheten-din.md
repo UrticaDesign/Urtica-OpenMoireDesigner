@@ -93,7 +93,7 @@ Trykk [Last ned versjon uten nett](https://github.com/UrticaDesign/Urtica-OpenMo
 
 ### Ta med deg designet
 
-Appen kan ha sitt eget lager, så designet du laget i nettleseren, kan mangle når du åpner ikonet første gang. Trykk **Del design** i nettleseren, åpne appen, lim lenken inn under **Lim inn eller kopier innstillinger som tekst** og trykk **Bruk innstillingene**.
+Appen kan ha sitt eget lager, så designet du laget i nettleseren, kan mangle når du åpner ikonet første gang. Trykk **Del design** i nettleseren, åpne appen, lim lenken inn under **Mer** › **Lim inn eller kopier innstillinger som tekst** og trykk **Bruk innstillingene**.
 
 ### Fjern den igjen
 

@@ -19,7 +19,7 @@ Tillvägagångssättet passar också AxiDraw, NextDraw och andra plottrar som st
 ### Plotta en teckning
 
 1. Välj samma pappersformat i verktyget som arket du lägger i plottern.
-2. Ladda ner SVG och öppna filen i Inkscape. Kontrollera att dokumentet har rätt storlek.
+2. Tryck på **Ladda ned** och öppna SVG-filen i Inkscape. Kontrollera att dokumentet har rätt storlek.
 3. Tejpa fast arket i alla hörn. På A3 bör du också tejpa längs kanterna.
 4. Sätt pennan i hemläget, vanligen högst upp till vänster.
 5. Ställ in höjden. Med pennan uppe ska den gå fri från arket, och med pennan nere ska den nätt och jämnt röra vid det.

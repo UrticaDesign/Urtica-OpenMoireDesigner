@@ -15,10 +15,10 @@
 4. Wähle unter **Vorlage** einen Ausgangspunkt, zum Beispiel **Versetzte Kreise**.
 5. Suche **Ebene 2** und ziehe langsam an **Winkel (°)** oder **Versatz X**. Das Muster bewegt sich stark, auch wenn du nur wenig ziehst.
 6. Stelle **Stiftbreite** auf die Breite deines Stifts ein. Dann zeigt das Blatt ungefähr, wie dicht es wird.
-7. Klicke auf **SVG herunterladen**. Die Datei landet in deinen Downloads.
+7. Klicke auf **Herunterladen**. Du bekommst drei Dateien mit demselben Namen: SVG für den Plotter, PNG und PDF mit Einstellungen.
 8. Plotte die Datei. Die Schritte stehen unter [Mit iDraw und Inkscape plotten](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Mit-iDraw-und-Inkscape-plotten).
 
-> Klicke auf **Einstellungen speichern (.txt)**, wenn dir etwas gefällt. Die SVG-Datei lässt sich nicht wieder laden, die Einstellungsdatei schon.
+> Klicke auf **Mehr** › **Einstellungen speichern (.txt)**, wenn dir etwas gefällt. Die SVG-Datei lässt sich nicht wieder laden, die Einstellungsdatei schon.
 
 ### So ist der Bildschirm aufgeteilt
 

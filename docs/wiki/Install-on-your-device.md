@@ -93,7 +93,7 @@ Press [Download offline version](https://github.com/UrticaDesign/Urtica-OpenMoir
 
 ### Bring your design along
 
-The app may have its own storage, so the design you made in the browser can be missing the first time you open the icon. Press **Share design** in the browser, open the app, paste the link under **Paste or copy settings as text** and press **Apply settings**.
+The app may have its own storage, so the design you made in the browser can be missing the first time you open the icon. Press **Share design** in the browser, open the app, paste the link under **More** › **Paste or copy settings as text** and press **Apply settings**.
 
 ### Remove it again
 

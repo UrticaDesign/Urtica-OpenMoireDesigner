@@ -19,7 +19,7 @@ The steps also work for AxiDraw, NextDraw and other plotters that are controlled
 ### Plot a drawing
 
 1. Choose the same paper format in the tool as the sheet you put in the plotter.
-2. Download the SVG and open the file in Inkscape. Check that the document has the right size.
+2. Press **Download** and open the SVG file in Inkscape. Check that the document has the right size.
 3. Tape the sheet down at all corners. For A3 you should also tape along the edges.
 4. Put the pen in the home position, usually at the top left.
 5. Set the height. With the pen up it should clear the sheet, and with the pen down it should just touch.
