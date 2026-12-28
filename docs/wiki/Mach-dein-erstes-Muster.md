@@ -15,16 +15,17 @@
 4. Wähle unter **Vorlage** einen Ausgangspunkt, zum Beispiel **Versetzte Kreise**.
 5. Suche **Ebene 2** und ziehe langsam an **Winkel (°)** oder **Versatz X**. Das Muster bewegt sich stark, auch wenn du nur wenig ziehst.
 6. Stelle **Stiftbreite** auf die Breite deines Stifts ein. Dann zeigt das Blatt ungefähr, wie dicht es wird.
-7. Klicke auf **Herunterladen**. Du bekommst drei Dateien mit demselben Namen: SVG für den Plotter, PNG und PDF mit Einstellungen.
+7. Klicke oben rechts auf **Herunterladen** und wähle **SVG**. Das ist die Datei, die der Plotter verwendet.
 8. Plotte die Datei. Die Schritte stehen unter [Mit iDraw und Inkscape plotten](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Mit-iDraw-und-Inkscape-plotten).
 
-> Klicke auf **Mehr** › **Einstellungen speichern (.txt)**, wenn dir etwas gefällt. Die SVG-Datei lässt sich nicht wieder laden, die Einstellungsdatei schon.
+> Klicke auf **Herunterladen** › **Einstellungen speichern (.txt)**, wenn dir etwas gefällt. Die SVG-Datei lässt sich nicht wieder laden, die Einstellungsdatei schon.
 
 ### So ist der Bildschirm aufgeteilt
 
 | Teil | Was du dort machst |
 |---|---|
-| Die Knöpfe oben | Herunterladen, kopieren, speichern und laden. **Zufällig** erstellt einen neuen Entwurf, und mit **Rückgängig** und **Wiederholen** gehst du zwischen den Änderungen vor und zurück. |
+| **Herunterladen** oben rechts | Die Dateien für den Plotter und zum Aufbewahren des Entwurfs. |
+| Die Knöpfe im Bereich links | **Zufällig** erstellt einen neuen Entwurf, und mit **Rückgängig** und **Wiederholen** gehst du zwischen den Änderungen vor und zurück. Hier lädst du auch Einstellungen und teilst den Entwurf. |
 | **Blatt** | Papierformat, Stiftbreite und Vorlagen. |
 | **Rahmen** | Die Form, auf die das Muster zugeschnitten wird. |
 | **Ebene 1**, **Ebene 2** und **Ebene 3** | Jede Ebene hat ihr eigenes Muster und ihre eigene Stiftfarbe. Schalte die Ebene mit dem Kästchen ein und aus. |

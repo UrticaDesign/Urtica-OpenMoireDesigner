@@ -15,16 +15,17 @@
 4. Välj en utgångspunkt under **Förval**, till exempel **Förskjutna cirklar**.
 5. Leta upp **Lager 2** och dra långsamt i **Vinkel (°)** eller **Förskjut X**. Se hur mönstret flyttar sig mycket, även om du bara drar lite.
 6. Ställ in **Pennbredd** på samma bredd som din penna. Då visar arket ungefär hur tätt det blir.
-7. Tryck på **Ladda ned**. Du får tre filer med samma namn: SVG till plottern, PNG och PDF med inställningar.
+7. Tryck på **Ladda ned** högst upp till höger och välj **SVG**. Det är filen som plottern använder.
 8. Plotta filen. Så gör du står i [Plotta med iDraw och Inkscape](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plotta-med-iDraw-och-Inkscape).
 
-> Tryck på **Mer** › **Spara inställningar (.txt)** när du har gjort något du gillar. SVG-filen kan inte läsas in igen, men det kan inställningsfilen.
+> Tryck på **Ladda ned** › **Spara inställningar (.txt)** när du har gjort något du gillar. SVG-filen kan inte läsas in igen, men det kan inställningsfilen.
 
 ### Så är skärmen uppdelad
 
 | Del | Vad du gör där |
 |---|---|
-| Knapparna högst upp | Ladda ner, kopiera, spara och läs in. **Slumpmässigt** gör en ny design, och **Ångra** och **Gör om** går fram och tillbaka mellan ändringarna. |
+| **Ladda ned** högst upp till höger | Filerna till plottern och för att spara designen. |
+| Knapparna i panelen | **Slumpmässigt** gör en ny design, och **Ångra** och **Gör om** går fram och tillbaka mellan ändringarna. Här läser du också in inställningar och delar designen. |
 | **Ark** | Pappersformat, pennbredd och förval. |
 | **Ram** | Formen som mönstret klipps till. |
 | **Lager 1**, **Lager 2** och **Lager 3** | Varje lager har sitt eget mönster och sin egen pennfärg. Slå på och av lagret med kryssrutan. |

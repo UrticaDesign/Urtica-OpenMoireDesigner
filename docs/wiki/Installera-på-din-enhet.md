@@ -93,7 +93,7 @@ Tryck på [Ladda ned version utan nät](https://github.com/UrticaDesign/Urtica-O
 
 ### Ta med designen
 
-Appen kan ha sitt eget lager, så designen du gjorde i webbläsaren kan saknas när du öppnar ikonen första gången. Tryck på **Dela design** i webbläsaren, öppna appen, klistra in länken under **Mer** › **Klistra in eller kopiera inställningar som text** och tryck på **Använd inställningarna**.
+Appen kan ha sitt eget lager, så designen du gjorde i webbläsaren kan saknas när du öppnar ikonen första gången. Tryck på **Dela design** i webbläsaren, öppna appen, klistra in länken under **Klistra in eller kopiera inställningar som text** och tryck på **Använd inställningarna**.
 
 ### Ta bort den igen
 

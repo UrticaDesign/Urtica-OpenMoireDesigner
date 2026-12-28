@@ -11,27 +11,23 @@
 - [The browser remembers the design](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-and-save#the-browser-remembers-the-design)
 - [Put the tool on Google Sites](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-and-save#put-the-tool-on-google-sites)
 
-Press **Download** to get three files with the same name:
+Press **Download** at the top right and choose from the menu:
 
-| File | What it is for |
+| Choice | What you get |
 |---|---|
-| SVG | The drawing for the plotter. |
-| PNG | An image of the whole sheet on a white background at 300 dpi (slightly lower for A3). It has the right size when you print it. |
-| PDF | An overview with a picture of the design and all the values, good for printing and keeping. |
-
-The rest is under **More**:
-
-| Button | What you get |
-|---|---|
-| **SVG only**, **PNG only** and **PDF only** | One of the files at a time. |
+| **SVG** | The drawing for the plotter. |
+| **PNG** | An image of the whole sheet on a white background at 300 dpi (slightly lower for A3). It has the right size when you print it. |
+| **PDF with settings** | An overview with a picture of the design and all the values, good for printing and keeping. |
+| **Download all three** | All three files at once, with the same name. |
 | **Copy SVG** | The same as text on the clipboard. Paste it into an empty file and save it as `.svg`. |
 | **Save settings (.txt)** | A text file that recreates the design. |
-| **Load settings** | Opens a `.txt` file you have saved. |
+
+In the panel on the left, **Load settings** brings a design back by opening a `.txt` file you have saved.
 
 ### How the files are saved
 
 - **Computer:** The files end up in your downloads. If the browser asks whether to download multiple files, choose to allow it.
-- **iPhone and iPad:** The share menu opens. Choose "Save to Files" to save all the files. If the **Save now** button appears, tap it first. With **PNG only** you can also choose "Save Image".
+- **iPhone and iPad:** The share menu opens. Choose "Save to Files" to save all the files. If the **Save now** button appears, tap it first. If you choose **PNG**, you can also choose "Save Image".
 
 ### The SVG file
 
@@ -42,13 +38,13 @@ The rest is under **More**:
 
 ### Share a design with a link
 
-Press **Share design** to copy a link that opens exactly the same design for the other person. The whole design is in the link, and nothing is stored online. The link can also be pasted under **More** › **Paste or copy settings as text**.
+Press **Share design** to copy a link that opens exactly the same design for the other person. The whole design is in the link, and nothing is stored online. The link can also be pasted under **Paste or copy settings as text**.
 
 If you open a link from someone else, press **Undo** to get your own design back.
 
 ### Settings as text
 
-Open **More** › **Paste or copy settings as text** to share a design without a file. **Copy current** puts the settings on the clipboard. The other person pastes the text into the field and presses **Apply settings**.
+Open **Paste or copy settings as text** to share a design without a file. **Copy current** puts the settings on the clipboard. The other person pastes the text into the field and presses **Apply settings**.
 
 If you only have the PDF, you can copy the text at the end of it and paste it in the same way.
 
@@ -60,7 +56,7 @@ Your last design is there when you open the tool again in the same browser. It d
 
 1. Open [index.html on GitHub](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/blob/main/index.html) and copy all of it.
 2. Choose **Insert › Embed › Embed code** in Google Sites, and paste.
-3. If downloads are blocked there, use **More** › **Copy SVG** and copy the settings as text.
+3. If downloads are blocked there, use **Download** › **Copy SVG** and copy the settings as text.
 
 ---
 

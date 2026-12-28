@@ -11,27 +11,23 @@
 - [Browseren husker designet](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-og-gem#browseren-husker-designet)
 - [Læg værktøjet ind på Google Sites](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-og-gem#l%C3%A6g-v%C3%A6rkt%C3%B8jet-ind-p%C3%A5-google-sites)
 
-Tryk på **Download** for at få tre filer med samme navn:
+Tryk på **Download** øverst til højre, og vælg i menuen:
 
-| Fil | Hvad den er til |
+| Valg | Hvad du får |
 |---|---|
-| SVG | Tegningen til plotteren. |
-| PNG | Et billede af hele arket på hvid baggrund i 300 dpi (lidt lavere for A3). Det har den rigtige størrelse, når du printer det. |
-| PDF | En oversigt med billede af designet og alle værdierne, god at printe og gemme. |
-
-Under **Mere** ligger resten:
-
-| Knap | Hvad du får |
-|---|---|
-| **Kun SVG**, **Kun PNG** og **Kun PDF** | Én af filerne ad gangen. |
+| **SVG** | Tegningen til plotteren. |
+| **PNG** | Et billede af hele arket på hvid baggrund i 300 dpi (lidt lavere for A3). Det har den rigtige størrelse, når du printer det. |
+| **PDF med indstillinger** | En oversigt med billede af designet og alle værdierne, god at printe og gemme. |
+| **Download alle tre** | Alle tre filer på én gang, med samme navn. |
 | **Kopiér SVG** | Det samme som tekst på udklipsholderen. Indsæt i en tom fil, og gem den som `.svg`. |
 | **Gem indstillinger (.txt)** | En tekstfil, der genskaber designet. |
-| **Indlæs indstillinger** | Åbner en `.txt`-fil, du har gemt. |
+
+I panelet til venstre henter du et design ind igen med **Indlæs indstillinger**, som åbner en `.txt`-fil, du har gemt.
 
 ### Sådan gemmes filerne
 
 - **Computer:** Filerne lægger sig blandt dine downloads. Spørger browseren om lov til at downloade flere filer, vælger du at tillade det.
-- **iPhone og iPad:** Delingsmenuen åbnes. Vælg «Arkiver i Filer», så gemmes alle filerne. Kommer knappen **Gem nu** frem, trykker du på den først. Med **Kun PNG** kan du også vælge «Arkiver billede».
+- **iPhone og iPad:** Delingsmenuen åbnes. Vælg «Arkiver i Filer», så gemmes alle filerne. Kommer knappen **Gem nu** frem, trykker du på den først. Vælger du **PNG**, kan du også vælge «Arkiver billede».
 
 ### SVG-filen
 
@@ -42,13 +38,13 @@ Under **Mere** ligger resten:
 
 ### Del design med et link
 
-Tryk på **Del design** for at kopiere et link, der åbner præcis det samme design hos modtageren. Hele designet ligger i linket, og intet gemmes på nettet. Linket kan også indsættes under **Mere** › **Indsæt eller kopiér indstillinger som tekst**.
+Tryk på **Del design** for at kopiere et link, der åbner præcis det samme design hos modtageren. Hele designet ligger i linket, og intet gemmes på nettet. Linket kan også indsættes under **Indsæt eller kopiér indstillinger som tekst**.
 
 Åbner du et link fra andre, trykker du på **Fortryd** for at få dit eget design tilbage.
 
 ### Indstillinger som tekst
 
-Åbn **Mere** › **Indsæt eller kopiér indstillinger som tekst** for at dele et design uden fil. **Kopiér nuværende** lægger indstillingerne på udklipsholderen. Modtageren indsætter teksten i feltet og trykker på **Brug indstillingerne**.
+Åbn **Indsæt eller kopiér indstillinger som tekst** for at dele et design uden fil. **Kopiér nuværende** lægger indstillingerne på udklipsholderen. Modtageren indsætter teksten i feltet og trykker på **Brug indstillingerne**.
 
 Har du kun PDF'en, kan du kopiere teksten bagest i den og indsætte den på samme måde.
 
@@ -60,7 +56,7 @@ Det seneste design er der, når du åbner værktøjet igen i samme browser. Det 
 
 1. Åbn [index.html på GitHub](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/blob/main/index.html), og kopiér hele indholdet.
 2. Vælg at indlejre kode fra menuen til at indsætte i Google Sites, og indsæt indholdet.
-3. Blokeres download der, bruger du **Mere** › **Kopiér SVG** og kopierer indstillingerne som tekst.
+3. Blokeres download der, bruger du **Download** › **Kopiér SVG** og kopierer indstillingerne som tekst.
 
 ---
 

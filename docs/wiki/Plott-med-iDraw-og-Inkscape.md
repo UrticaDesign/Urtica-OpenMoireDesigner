@@ -19,7 +19,7 @@ Fremgangsmåten passer også til AxiDraw, NextDraw og andre plottere som styres 
 ### Plott en tegning
 
 1. Velg samme papirformat i verktøyet som arket du legger i plotteren.
-2. Trykk **Last ned** og åpne SVG-filen i Inkscape. Sjekk at dokumentet har riktig størrelse.
+2. Trykk **Last ned** › **SVG** og åpne filen i Inkscape. Sjekk at dokumentet har riktig størrelse.
 3. Tape arket fast i alle hjørner. På A3 bør du også tape langs kantene.
 4. Sett pennen i hjemposisjonen, vanligvis øverst til venstre.
 5. Still inn høyden. Med pennen oppe skal den gå klar av arket, og med pennen nede skal den så vidt berøre.
