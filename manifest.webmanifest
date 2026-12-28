@@ -1,7 +1,7 @@
 {
   "id": "./",
   "name": "Urtica OpenMoireDesigner",
-  "short_name": "OpenMoireDesigner",
+  "short_name": "Urtica OpenMoireDesigner",
   "description": "Moiré-mønstre som plotteklare SVG-filer for penplottere.",
   "lang": "no",
   "start_url": "./",
