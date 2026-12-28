@@ -46,4 +46,4 @@ Moiré viser små fejl tydeligt. Ryster linjerne, så sænk hastigheden eller ac
 
 ---
 
-[← Download og gem](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-og-gem) · [Fejlsøgning →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Fejls%C3%B8gning)
+[← Installér på din enhed](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Install%C3%A9r-p%C3%A5-din-enhed) · [Fejlsøgning →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Fejls%C3%B8gning)

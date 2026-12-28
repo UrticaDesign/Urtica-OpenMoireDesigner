@@ -5,6 +5,7 @@
 **På denne side**
 
 - [SVG-filen](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-og-gem#svg-filen)
+- [Del design med et link](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-og-gem#del-design-med-et-link)
 - [Indstillinger som tekst](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-og-gem#indstillinger-som-tekst)
 - [Browseren husker designet](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-og-gem#browseren-husker-designet)
 - [Læg værktøjet ind på Google Sites](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-og-gem#l%C3%A6g-v%C3%A6rkt%C3%B8jet-ind-p%C3%A5-google-sites)
@@ -12,6 +13,7 @@
 | Knap | Hvad du får |
 |---|---|
 | **Download SVG** | Tegningen til plotteren. |
+| **Download PNG** | Et billede af hele arket på hvid baggrund i 300 dpi (lidt lavere for A3). Det har den rigtige størrelse, når du printer det. |
 | **Kopiér SVG** | Det samme som tekst på udklipsholderen. Indsæt i en tom fil, og gem den som `.svg`. |
 | **Gem indstillinger (.txt)** | En tekstfil, der genskaber designet. |
 | **Indstillinger som PDF** | En oversigt med billede af designet og alle værdierne, god at printe og gemme. |
@@ -23,6 +25,12 @@
 - Filen har kun streger, ingen fyld.
 - Hver penfarve har sit eget Inkscape-lag. Lagnavnet begynder med et nummer.
 - **Optimér** sorterer stregerne, så pennen flytter sig kortere. Det bruges kun, når en farve har færre end 4000 stier.
+
+### Del design med et link
+
+Tryk på **Del design** for at kopiere et link, der åbner præcis det samme design hos modtageren. Hele designet ligger i linket, og intet gemmes på nettet. Linket kan også indsættes under **Indsæt eller kopiér indstillinger som tekst**.
+
+Åbner du et link fra andre, trykker du på **Fortryd** for at få dit eget design tilbage.
 
 ### Indstillinger som tekst
 
@@ -42,4 +50,4 @@ Det seneste design er der, når du åbner værktøjet igen i samme browser. Det 
 
 ---
 
-[← Penne og farver](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Penne-og-farver) · [Plot med iDraw og Inkscape →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plot-med-iDraw-og-Inkscape)
+[← Penne og farver](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Penne-og-farver) · [Installér på din enhed →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Install%C3%A9r-p%C3%A5-din-enhed)

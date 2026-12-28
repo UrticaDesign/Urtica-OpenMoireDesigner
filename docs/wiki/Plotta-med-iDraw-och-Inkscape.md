@@ -46,4 +46,4 @@ Moiré visar små fel tydligt. Skakar linjerna sänker du farten eller accelerat
 
 ---
 
-[← Ladda ner och spara](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Ladda-ner-och-spara) · [Felsökning →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Fels%C3%B6kning)
+[← Installera på din enhet](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Installera-p%C3%A5-din-enhet) · [Felsökning →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Fels%C3%B6kning)

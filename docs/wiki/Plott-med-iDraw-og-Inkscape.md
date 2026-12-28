@@ -46,4 +46,4 @@ Moiré viser små feil tydelig. Skjelver linjene, senker du farten eller akseler
 
 ---
 
-[← Last ned og lagre](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Last-ned-og-lagre) · [Feilsøking →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Feils%C3%B8king)
+[← Installer på enheten din](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Installer-p%C3%A5-enheten-din) · [Feilsøking →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Feils%C3%B8king)

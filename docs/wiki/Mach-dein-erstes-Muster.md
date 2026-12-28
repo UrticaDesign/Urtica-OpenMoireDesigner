@@ -7,6 +7,7 @@
 - [So ist der Bildschirm aufgeteilt](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Mach-dein-erstes-Muster#so-ist-der-bildschirm-aufgeteilt)
 - [Genaue Zahlen eingeben](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Mach-dein-erstes-Muster#genaue-zahlen-eingeben)
 - [Wenn du einen zufälligen Entwurf erstellst](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Mach-dein-erstes-Muster#wenn-du-einen-zuf%C3%A4lligen-entwurf-erstellst)
+- [Rückgängig und wiederholen](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Mach-dein-erstes-Muster#r%C3%BCckg%C3%A4ngig-und-wiederholen)
 
 1. Öffne [das Werkzeug](https://urticadesign.github.io/Urtica-OpenMoireDesigner/).
 2. Wähle oben rechts im Menü 🌐 deine Sprache.
@@ -23,7 +24,7 @@
 
 | Teil | Was du dort machst |
 |---|---|
-| Die Knöpfe oben | Herunterladen, kopieren, speichern und laden. **Zufällig** erstellt einen neuen Entwurf. |
+| Die Knöpfe oben | Herunterladen, kopieren, speichern und laden. **Zufällig** erstellt einen neuen Entwurf, und mit **Rückgängig** und **Wiederholen** gehst du zwischen den Änderungen vor und zurück. |
 | **Blatt** | Papierformat, Stiftbreite und Vorlagen. |
 | **Rahmen** | Die Form, auf die das Muster zugeschnitten wird. |
 | **Ebene 1**, **Ebene 2** und **Ebene 3** | Jede Ebene hat ihr eigenes Muster und ihre eigene Stiftfarbe. Schalte die Ebene mit dem Kästchen ein und aus. |
@@ -36,7 +37,11 @@ Neben jedem Regler steht ein Zahlenfeld. Dort kannst du genaue Werte eingeben, a
 
 ### Wenn du einen zufälligen Entwurf erstellst
 
-**Zufällig** ersetzt alle drei Ebenen und macht sie schwarz. Blatt und Rahmen bleiben, wie sie waren. Das lässt sich nicht rückgängig machen. Speichere also zuerst die Einstellungen, wenn du den jetzigen Entwurf behalten willst.
+**Zufällig** ersetzt alle drei Ebenen und macht sie schwarz. Blatt und Rahmen bleiben, wie sie waren. Klicke auf **Rückgängig**, um den vorherigen Entwurf zurückzuholen.
+
+### Rückgängig und wiederholen
+
+**Rückgängig** und **Wiederholen** gelten für alle Änderungen am Entwurf, auch für Vorlagen und geladene Einstellungen. Du kannst auch Strg+Z und Strg+Umschalt+Z verwenden, oder ⌘Z und ⌘⇧Z auf dem Mac. Die Liste bleibt, bis du die Seite schließt.
 
 ---
 

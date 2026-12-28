@@ -17,6 +17,7 @@ Urtica OpenMoireDesigner is a free browser tool that makes moiré patterns for p
 | Choose a sheet and a shape | [Sheet and frame](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Sheet-and-frame) |
 | Use several pens and colours | [Pens and colours](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Pens-and-colours) |
 | Save a design or download the file | [Download and save](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-and-save) |
+| Put the generator on your Home Screen or desktop | [Install on your device](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Install-on-your-device) |
 | Plot the file | [Plot with iDraw and Inkscape](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plot-with-iDraw-and-Inkscape) |
 | Solve a problem | [Troubleshooting](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Troubleshooting) |
 

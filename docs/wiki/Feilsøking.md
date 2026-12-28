@@ -4,7 +4,7 @@
 
 | Problem | Prøv dette |
 |---|---|
-| Arket vises ikke | Verktøyet må ha nett når det åpnes, fordi det henter tegnebiblioteket p5.js. Last siden på nytt, og sjekk om en blokkering stopper cdnjs.cloudflare.com. |
+| Arket vises ikke | Verktøyet må ha nett når det åpnes, fordi det henter tegnebiblioteket p5.js. Last siden på nytt, og sjekk om en blokkering stopper cdnjs.cloudflare.com. Du kan også bruke versjonen uten nett, se [Installer på enheten din](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Installer-p%C3%A5-enheten-din). |
 | Arket er tomt | Sjekk at minst ett lag er slått på, og at rammen ikke er flyttet bort fra arket. |
 | Jeg ser ingen moiré | Bruk omtrent samme avstand i to lag, og en vinkel på 2 til 6 grader. Se [Slik virker moiré](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Slik-virker-moir%C3%A9). |
 | Alt blir svart | Øk avstanden, eller bruk en tynnere penn. |
@@ -18,6 +18,8 @@
 | Verktøyet er tregt | Bruk større avstand eller færre noder, og slå av **Optimaliser** mens du prøver deg fram. |
 | Tegningen har feil størrelse i Inkscape | Sjekk papirformatet i begge programmene, og at filen ikke er skalert ved import. |
 | Fargene treffer ikke hverandre | Ikke flytt arket mellom lagene, og sjekk at det er godt tapet. |
+| Lenken åpner ikke designet | Lenken er ufullstendig. Be om å få den tilsendt på nytt. |
+| Designet mangler i appen | Appen kan ha sitt eget lager. Se [Installer på enheten din](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Installer-p%C3%A5-enheten-din). |
 
 Finner du en feil, eller savner du noe? Skriv en sak under [Issues på GitHub](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/issues), og legg ved innstillingsfilen.
 

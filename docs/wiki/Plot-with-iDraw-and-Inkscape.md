@@ -46,4 +46,4 @@ Moiré makes small errors easy to see. If the lines are shaky, lower the speed o
 
 ---
 
-[← Download and save](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Download-and-save) · [Troubleshooting →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Troubleshooting)
+[← Install on your device](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Install-on-your-device) · [Troubleshooting →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Troubleshooting)

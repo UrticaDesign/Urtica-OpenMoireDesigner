@@ -15,6 +15,8 @@ Verktyget har ingen inloggning och ingen spårning. Designen och inställningarn
 
 Sidan ligger på GitHub Pages. Den hämtar p5.js och jsPDF från cdnjs och typsnittet från Google Fonts, så de tjänsterna ser din IP-adress precis som på andra webbsidor.
 
+Använder du **Dela design** ligger designen i själva länken. Versionen utan nät hämtar inget från andra.
+
 ### Teckningarna du gör
 
 Teckningarna är dina. Du kan använda dem fritt, även i saker du säljer.

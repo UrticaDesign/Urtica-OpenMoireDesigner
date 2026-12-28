@@ -17,6 +17,7 @@ Urtica OpenMoireDesigner ist ein kostenloses Werkzeug im Browser, das Moiré-Mus
 | Blatt und Form wählen | [Blatt und Rahmen](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Blatt-und-Rahmen) |
 | Mehrere Stifte und Farben verwenden | [Stifte und Farben](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Stifte-und-Farben) |
 | Einen Entwurf speichern oder die Datei herunterladen | [Herunterladen und speichern](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Herunterladen-und-speichern) |
+| Den Generator auf den Home-Bildschirm oder Desktop legen | [Auf deinem Gerät installieren](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Auf-deinem-Ger%C3%A4t-installieren) |
 | Die Datei plotten | [Mit iDraw und Inkscape plotten](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Mit-iDraw-und-Inkscape-plotten) |
 | Ein Problem lösen | [Fehlersuche](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Fehlersuche) |
 

@@ -7,6 +7,7 @@
 - [Sådan er skærmen delt op](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Lav-dit-f%C3%B8rste-m%C3%B8nster#s%C3%A5dan-er-sk%C3%A6rmen-delt-op)
 - [Skriv præcise tal](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Lav-dit-f%C3%B8rste-m%C3%B8nster#skriv-pr%C3%A6cise-tal)
 - [Når du bruger den tilfældige knap](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Lav-dit-f%C3%B8rste-m%C3%B8nster#n%C3%A5r-du-bruger-den-tilf%C3%A6ldige-knap)
+- [Fortryd og gentag](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Lav-dit-f%C3%B8rste-m%C3%B8nster#fortryd-og-gentag)
 
 1. Åbn [værktøjet](https://urticadesign.github.io/Urtica-OpenMoireDesigner/).
 2. Vælg sprog i menuen 🌐 øverst til højre.
@@ -23,7 +24,7 @@
 
 | Del | Hvad du gør der |
 |---|---|
-| Knapperne øverst | Download, kopiér, gem og indlæs. **Tilfældig** laver et nyt design. |
+| Knapperne øverst | Download, kopiér, gem og indlæs. **Tilfældig** laver et nyt design, og **Fortryd** og **Gentag** går frem og tilbage mellem ændringerne. |
 | **Ark** | Papirformat, penbredde og forvalg. |
 | **Ramme** | Den form, mønstret klippes til. |
 | **Lag 1**, **Lag 2** og **Lag 3** | Hvert lag har sit eget mønster og sin egen penfarve. Slå laget til og fra med afkrydsningsfeltet. |
@@ -36,7 +37,11 @@ Alle skydere har et talfelt ved siden af. Der kan du skrive præcise værdier, o
 
 ### Når du bruger den tilfældige knap
 
-**Tilfældig** udskifter alle tre lag og gør dem sorte. Arket og rammen forbliver som før. Knappen kan ikke fortrydes, så gem indstillingerne først, hvis du vil beholde det, du har.
+**Tilfældig** udskifter alle tre lag og gør dem sorte. Arket og rammen forbliver som før. Tryk på **Fortryd** for at få det tilbage, du havde.
+
+### Fortryd og gentag
+
+**Fortryd** og **Gentag** gælder alle ændringer i designet, også forvalg og indstillinger, du indlæser. Du kan også bruge Ctrl+Z og Ctrl+Shift+Z, eller ⌘Z og ⌘⇧Z på Mac. Listen varer, til du lukker siden.
 
 ---
 

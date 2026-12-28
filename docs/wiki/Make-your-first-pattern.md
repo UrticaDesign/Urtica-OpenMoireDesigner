@@ -7,6 +7,7 @@
 - [How the screen is divided](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Make-your-first-pattern#how-the-screen-is-divided)
 - [Enter exact numbers](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Make-your-first-pattern#enter-exact-numbers)
 - [When you make a random design](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Make-your-first-pattern#when-you-make-a-random-design)
+- [Undo and redo](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Make-your-first-pattern#undo-and-redo)
 
 1. Open [the tool](https://urticadesign.github.io/Urtica-OpenMoireDesigner/).
 2. Choose your language in the 🌐 menu at the top right.
@@ -23,7 +24,7 @@
 
 | Part | What you do there |
 |---|---|
-| The buttons at the top | Download, copy, save and load. **Random** makes a new design. |
+| The buttons at the top | Download, copy, save and load. **Random** makes a new design, and **Undo** and **Redo** step back and forth through your changes. |
 | **Sheet** | Paper format, pen width and presets. |
 | **Frame** | The shape the pattern is clipped to. |
 | **Layer 1**, **Layer 2** and **Layer 3** | Each layer has its own pattern and its own pen colour. Turn the layer on and off with the checkbox. |
@@ -36,7 +37,11 @@ Every slider has a number field next to it. You can type exact values there, inc
 
 ### When you make a random design
 
-**Random** replaces all three layers and makes them black. The sheet and the frame stay as they were. There is no undo, so save the settings first if you want to keep what you have.
+**Random** replaces all three layers and makes them black. The sheet and the frame stay as they were. Press **Undo** to get back what you had.
+
+### Undo and redo
+
+**Undo** and **Redo** cover all changes to the design, including presets and settings you load. You can also use Ctrl+Z and Ctrl+Shift+Z, or ⌘Z and ⌘⇧Z on Mac. The list lasts until you close the page.
 
 ---
 
