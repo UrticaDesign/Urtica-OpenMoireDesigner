@@ -19,7 +19,7 @@ for penplottere, i millimeter. Hele programmet er én HTML-fil.
 [Last ned HTML-filen](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/releases/latest/download/Urtica-OpenMoireDesigner-uten-nett.html)
 og åpne den i nettleseren på en datamaskin. p5.js, jsPDF og skrifttypen er bygget inn, så alt virker uten nett.
 På iPhone og iPad: åpne [nettsiden](https://urticadesign.github.io/Urtica-OpenMoireDesigner/) i Safari, legg den til på
-Hjem-skjermen og åpne den én gang derfra med nett.
+Hjem-skjermen og åpne den én gang derfra med nett. HTML-filen kan også legges på Hjem-skjermen med Del-knappen.
 
 Vil du ha ikonet på skrivebordet i Windows, macOS eller Linux, uansett nettleser: last ned
 [zip-filen](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/releases/latest/download/Urtica-OpenMoireDesigner-uten-nett.zip),

@@ -48,6 +48,9 @@ def bygg():
     html = les(ROT / 'index.html')
     html = bytt(html, r'<link rel="preconnect" href="https://fonts\.googleapis\.com">\n', '')
     html = bytt(html, r'<link href="https://fonts\.googleapis\.com[^>]*>\n', font)
+    # Ikonet til Hjem-skjermen ligger i selve filen, så den klarer seg alene
+    ikon = base64.b64encode((ROT / 'ikoner/ikon-180.png').read_bytes()).decode()
+    html = bytt(html, r'(?=<link rel="icon")', f'<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,{ikon}">\n')
     html = bytt(html, r'<html lang="nb">', '<html lang="nb" data-uten-nett>')
     html = bytt(html, r'<script src="https://cdnjs[^"]*/p5\.min\.js"></script>',
                 '<script type="text/plain" id="lisenser">\n' + lisenser + '\n</script>\n'
