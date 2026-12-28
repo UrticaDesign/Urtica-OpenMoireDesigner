@@ -96,11 +96,11 @@ summary{cursor:pointer;font-weight:500}
   </div>
   <div id="toast"><span id="msg" role="status"></span><button id="savebtn" hidden>Lagre nå</button></div>
 </header>
-<noscript><p style="margin:0;padding:14px 18px;background:#ffe600;color:#111">Generatoren virker ikke i denne visningen. Åpne filen i en nettleser, eller åpne nettsiden: / The generator does not work in this view. Open the file in a browser, or open the website:<br><a href="https://urticadesign.github.io/Urtica-OpenMoireDesigner/" style="color:#111">urticadesign.github.io/Urtica-OpenMoireDesigner</a></p></noscript>
+<noscript><p style="margin:0;padding:14px 18px;background:#ffe600;color:#111">Generatoren virker ikke i denne visningen. Åpne filen i en nettleser, eller åpne nettsiden: / The generator does not work in this view. Open the file in a browser, or open the website:<br><a href="https://urticadesign.github.io/UrticaOpenMoire/" style="color:#111">urticadesign.github.io/UrticaOpenMoire</a></p></noscript>
 <section id="home" hidden aria-labelledby="homeh">
   <h2 id="homeh">Legg generatoren på Hjem-skjermen</h2>
   <ol>
-    <li id="homesite"><span>Åpne nettsiden i Safari.</span> <a href="https://urticadesign.github.io/Urtica-OpenMoireDesigner/" target="_blank" rel="noopener">Åpne nettsiden</a></li>
+    <li id="homesite"><span>Åpne nettsiden i Safari.</span> <a href="https://urticadesign.github.io/UrticaOpenMoire/" target="_blank" rel="noopener">Åpne nettsiden</a></li>
     <li><span>Trykk Del-knappen, firkanten med pil opp. Ser du den ikke, trykk på de tre prikkene først.</span> <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 9H5v12h14V9h-3M12 15V2M8 6l4-4 4 4"/></svg></li>
     <li>Rull ned og velg «Legg til på Hjem-skjerm». Trykk deretter «Legg til».</li>
     <li id="homeonce">Åpne generatoren fra det nye ikonet én gang mens du har nett. Etterpå virker den også uten nett.</li>
@@ -185,13 +185,13 @@ summary{cursor:pointer;font-weight:500}
       <li>Firefox på Mac og Linux kan ikke installere nettapper. Bruk zip-filen under.</li>
       <li>iPhone og iPad: åpne nettsiden i Safari, trykk Del-knappen og velg «Legg til på Hjem-skjerm».</li>
     </ul>
-    <p><a href="https://urticadesign.github.io/Urtica-OpenMoireDesigner/" target="_blank" rel="noopener">Åpne nettsiden</a></p>
+    <p><a href="https://urticadesign.github.io/UrticaOpenMoire/" target="_blank" rel="noopener">Åpne nettsiden</a></p>
     <p><b>Ikon på skrivebordet, for alle nettlesere</b></p>
     <p>Pakk ut zip-filen og kjør installasjonsfilen for Windows, macOS eller Linux. LES-MEG.txt viser hvordan. Ikonet åpner generatoren i standardnettleseren din, også uten nett.</p>
-    <p><a href="https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/releases/latest/download/UrticaOpenMoire-uten-nett.zip" target="_blank" rel="noopener">Last ned zip-fil med ikon</a></p>
+    <p><a href="https://github.com/UrticaDesign/UrticaOpenMoire/releases/latest/download/UrticaOpenMoire-uten-nett.zip" target="_blank" rel="noopener">Last ned zip-fil med ikon</a></p>
     <p><b>Bare filen</b></p>
     <p>Åpne HTML-filen i nettleseren. Alt er bygget inn, så den virker uten nett. På iPhone og iPad kan du legge også filen på Hjem-skjermen med Del-knappen.</p>
-    <p><a href="https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/releases/latest/download/UrticaOpenMoire-uten-nett.html" target="_blank" rel="noopener">Last ned versjon uten nett</a></p>
+    <p><a href="https://github.com/UrticaDesign/UrticaOpenMoire/releases/latest/download/UrticaOpenMoire-uten-nett.html" target="_blank" rel="noopener">Last ned versjon uten nett</a></p>
   </details>
   <details>
     <summary>Om eksporten</summary>
@@ -1951,7 +1951,7 @@ document.addEventListener('keydown', e=>{
 // ---------- Delingslenke ----------
 // Hele designet ligger etter # i lenken, så nettleseren sender det aldri til serveren. Verdiene står i fast
 // rekkefølge: nye innstillinger legges til på slutten, og ingen flyttes, ellers slutter gamle lenker å virke.
-const SHARE_URL='https://urticadesign.github.io/Urtica-OpenMoireDesigner/';
+const SHARE_URL='https://urticadesign.github.io/UrticaOpenMoire/';
 const LINK_S=['paper','clip','fw','fh','fn','fin','frot','fx','fy','pen','frame','fcolor'];
 const LINK_L=['on','type','spacing','angle','dx','dy','amp','wave','rays','rin','rring','ntype','nlay','nsize','gapy','color'];
 const framed=(()=>{ try { return window.top!==window; } catch(e){ return true; } })();

@@ -1,13 +1,13 @@
-🌐 [Norsk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plott-med-iDraw-og-Inkscape) · [Dansk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plot-med-iDraw-og-Inkscape) · [Svenska](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plotta-med-iDraw-och-Inkscape) · [English](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plot-with-iDraw-and-Inkscape) · **Deutsch**
+🌐 [Norsk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Plott-med-iDraw-og-Inkscape) · [Dansk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Plot-med-iDraw-og-Inkscape) · [Svenska](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Plotta-med-iDraw-och-Inkscape) · [English](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Plot-with-iDraw-and-Inkscape) · **Deutsch**
 
-**[▶ Werkzeug öffnen](https://urticadesign.github.io/Urtica-OpenMoireDesigner/)**
+**[▶ Werkzeug öffnen](https://urticadesign.github.io/UrticaOpenMoire/)**
 
 **Auf dieser Seite**
 
-- [Vor dem ersten Plot](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Mit-iDraw-und-Inkscape-plotten#vor-dem-ersten-plot)
-- [Eine Zeichnung plotten](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Mit-iDraw-und-Inkscape-plotten#eine-zeichnung-plotten)
-- [Geschwindigkeit](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Mit-iDraw-und-Inkscape-plotten#geschwindigkeit)
-- [Den Plot verkürzen](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Mit-iDraw-und-Inkscape-plotten#den-plot-verk%C3%BCrzen)
+- [Vor dem ersten Plot](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Mit-iDraw-und-Inkscape-plotten#vor-dem-ersten-plot)
+- [Eine Zeichnung plotten](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Mit-iDraw-und-Inkscape-plotten#eine-zeichnung-plotten)
+- [Geschwindigkeit](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Mit-iDraw-und-Inkscape-plotten#geschwindigkeit)
+- [Den Plot verkürzen](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Mit-iDraw-und-Inkscape-plotten#den-plot-verk%C3%BCrzen)
 
 Die Schritte passen auch für AxiDraw, NextDraw und andere Plotter, die über Inkscape gesteuert werden.
 
@@ -46,4 +46,4 @@ Moiré macht kleine Fehler deutlich sichtbar. Zittern die Linien, senke die Gesc
 
 ---
 
-[← Auf deinem Gerät installieren](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Auf-deinem-Ger%C3%A4t-installieren) · [Fehlersuche →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Fehlersuche)
+[← Auf deinem Gerät installieren](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Auf-deinem-Ger%C3%A4t-installieren) · [Fehlersuche →](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Fehlersuche)

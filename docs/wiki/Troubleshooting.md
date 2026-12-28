@@ -1,12 +1,12 @@
-🌐 [Norsk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Feils%C3%B8king) · [Dansk](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Fejls%C3%B8gning) · [Svenska](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Fels%C3%B6kning) · **English** · [Deutsch](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Fehlersuche)
+🌐 [Norsk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Feils%C3%B8king) · [Dansk](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Fejls%C3%B8gning) · [Svenska](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Fels%C3%B6kning) · **English** · [Deutsch](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Fehlersuche)
 
-**[▶ Open the tool](https://urticadesign.github.io/Urtica-OpenMoireDesigner/)**
+**[▶ Open the tool](https://urticadesign.github.io/UrticaOpenMoire/)**
 
 | Problem | Try this |
 |---|---|
-| The sheet does not appear | The tool needs internet when it opens, because it fetches the drawing library p5.js. Reload the page, and check whether something is blocking cdnjs.cloudflare.com. You can also use the offline version, see [Install on your device](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Install-on-your-device). |
+| The sheet does not appear | The tool needs internet when it opens, because it fetches the drawing library p5.js. Reload the page, and check whether something is blocking cdnjs.cloudflare.com. You can also use the offline version, see [Install on your device](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Install-on-your-device). |
 | The sheet is empty | Check that at least one layer is on, and that the frame has not been moved off the sheet. |
-| I cannot see any moiré | Use roughly the same spacing in two layers, and an angle of 2 to 6 degrees. See [How moiré works](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/How-moir%C3%A9-works). |
+| I cannot see any moiré | Use roughly the same spacing in two layers, and an angle of 2 to 6 degrees. See [How moiré works](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/How-moir%C3%A9-works). |
 | Everything turns black | Increase the spacing, or use a thinner pen. |
 | The centre gets soaked | Increase **Inner radius (mm)** for the rays. |
 | The pattern does not fill the sheet | Make the frame larger. It does not grow by itself when you choose a larger sheet. |
@@ -20,10 +20,10 @@
 | The drawing has the wrong size in Inkscape | Check the paper format in both programs, and that the file was not scaled on import. |
 | The colours do not line up | Do not move the sheet between layers, and check that it is taped down well. |
 | The link does not open the design | The link is incomplete. Ask for it to be sent again. |
-| The design is missing in the app | The app may have its own storage. See [Install on your device](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Install-on-your-device). |
+| The design is missing in the app | The app may have its own storage. See [Install on your device](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Install-on-your-device). |
 
-Found a bug, or missing something? Open an issue under [Issues on GitHub](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/issues) and attach the settings file.
+Found a bug, or missing something? Open an issue under [Issues on GitHub](https://github.com/UrticaDesign/UrticaOpenMoire/issues) and attach the settings file.
 
 ---
 
-[← Plot with iDraw and Inkscape](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plot-with-iDraw-and-Inkscape) · [Privacy and licence →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Privacy-and-licence)
+[← Plot with iDraw and Inkscape](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Plot-with-iDraw-and-Inkscape) · [Privacy and licence →](https://github.com/UrticaDesign/UrticaOpenMoire/wiki/Privacy-and-licence)
