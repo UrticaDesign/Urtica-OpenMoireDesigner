@@ -9,6 +9,11 @@ Eine Vorlage ersetzt alle drei Ebenen. Blatt, Stiftbreite und Rahmen bleiben, wi
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-3.png" width="340" alt="Spirale über Linien"><br><b>Spirale über Linien</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-4.png" width="340" alt="Wellen"><br><b>Wellen</b></td></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-5.png" width="340" alt="Knoten im Raster"><br><b>Knoten im Raster</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-6.png" width="340" alt="Kreuze und Punkte"><br><b>Kreuze und Punkte</b></td></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-7.png" width="340" alt="Strahlen und Kreise"><br><b>Strahlen und Kreise</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-8.png" width="340" alt="Drei Raster"><br><b>Drei Raster</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-9.png" width="340" alt="Dreieckssterne"><br><b>Dreieckssterne</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-10.png" width="340" alt="Doppelte Wabe"><br><b>Doppelte Wabe</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-11.png" width="340" alt="Zickzack in Bewegung"><br><b>Zickzack in Bewegung</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-12.png" width="340" alt="Kugel"><br><b>Kugel</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-13.png" width="340" alt="Zwei Kugeln"><br><b>Zwei Kugeln</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-14.png" width="340" alt="Sechsecktunnel"><br><b>Sechsecktunnel</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-15.png" width="340" alt="Blüte"><br><b>Blüte</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-16.png" width="340" alt="Doppelter Wirbel"><br><b>Doppelter Wirbel</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-17.png" width="340" alt="Wirbel im Wirbel"><br><b>Wirbel im Wirbel</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-18.png" width="340" alt="Spiralgalaxie"><br><b>Spiralgalaxie</b></td></tr>
 </table>
 
 ### Probiere das aus
@@ -18,6 +23,11 @@ Eine Vorlage ersetzt alle drei Ebenen. Blatt, Stiftbreite und Rahmen bleiben, wi
 - **Wellen**: Mache die Wellenlänge in den beiden Ebenen etwas verschieden.
 - **Strahlen und Kreise**: Erhöhe den inneren Radius in Ebene 1.
 - **Drei Raster**: Verwende drei helle Farben, die sich teilweise überdecken.
+- **Doppelte Wabe**: Ändere den Winkel von Ebene 2. Je kleiner der Winkel, desto größer werden die Rosetten.
+- **Kugel**: Mache die Kugelstärke in beiden Ebenen negativ, dann wird die Kugel zur Mulde.
+- **Blüte**: Gib den beiden Ebenen verschieden viele Blätter.
+- **Doppelter Wirbel**: Ändere die Verdrehung in einer der Ebenen.
+- **Spiralgalaxie**: Probiere verschieden viele Arme in den beiden Ebenen.
 
 ---
 

@@ -15,11 +15,18 @@ Wähle das Muster für jede Ebene unter **Muster**.
 | **Raster** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-rutenett.png" width="150" alt="Raster"> | Den Abstand zwischen den Linien, in beide Richtungen gleich. |
 | **Wellen** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-bolger.png" width="150" alt="Wellen"> | **Amplitude** ist die Höhe der Wellen. **Wellenlänge** ist der Abstand zwischen den Wellenbergen. |
 | **Kreise** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-sirkler.png" width="150" alt="Kreise"> | Den Abstand zwischen den Ringen. |
-| **Spirale** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-spiral.png" width="150" alt="Spirale"> | Den Abstand zwischen den Windungen. Die Spirale ist eine durchgehende Linie, solange der Rahmen sie nicht teilt. |
+| **Spirale** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-spiral.png" width="150" alt="Spirale"> | Den Abstand zwischen den Windungen. Die Spirale ist eine durchgehende Linie, solange der Rahmen sie nicht teilt. **Anzahl der Arme** ergibt mehrere Spiralen ineinander, mit gleichem Abstand zwischen den Linien. |
 | **Strahlen** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-straler.png" width="150" alt="Strahlen"> | **Anzahl der Strahlen** und **Innenradius (mm)**, um ein Stück außerhalb der Mitte zu beginnen. **Kreis am Innenring** zeichnet einen Ring, wo die Strahlen beginnen. |
 | **Knoten** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-noder.png" width="150" alt="Knoten"> | Kleine Figuren in Reihen. Siehe unten. |
+| **Dreiecksraster** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-trekantnett.png" width="150" alt="Dreiecksraster"> | Den Abstand zwischen den Linien in drei Richtungen. |
+| **Wabenraster** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-bikubenett.png" width="150" alt="Wabenraster"> | Den Abstand zwischen zwei parallelen Seiten einer Zelle. |
+| **Zickzack** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-sikksakk.png" width="150" alt="Zickzack"> | **Amplitude** und **Wellenlänge** wie bei Wellen, aber mit scharfen Ecken. |
+| **Kugellinien** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-kulelinjer.png" width="150" alt="Kugellinien"> | Gerade Linien, die sich wie eine Kugel vorwölben. **Kugelstärke (%)** gibt an, wie stark. Negative Zahlen ziehen die Linien nach innen. **Kugelradius (mm)** ist die Größe der Kugel. |
+| **Vielecke** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-mangekanter.png" width="150" alt="Vielecke"> | Vielecke ineinander. **Ecken** ist die Anzahl der Ecken, vom Dreieck aufwärts. |
+| **Blütenringe** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-blomsterringer.png" width="150" alt="Blütenringe"> | Ringe mit welligem Rand. **Anzahl der Blätter** gibt an, wie viele Blätter die Blüte hat, und **Amplitude**, wie groß sie sind. |
+| **Wirbel** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-virvel.png" width="150" alt="Wirbel"> | Gebogene Strahlen. **Verdrehung (°)** gibt an, wie stark sie sich biegen. Negative Zahlen kehren die Richtung um. Der Rest ist wie bei Strahlen. |
 
-> Strahlen, die sich in der Mitte treffen, bringen viel Tinte auf eine Stelle. Erhöhe **Innenradius (mm)**, wenn das Papier das nicht verträgt.
+> Strahlen und Wirbel, die sich in der Mitte treffen, bringen viel Tinte auf eine Stelle. Erhöhe **Innenradius (mm)**, wenn das Papier das nicht verträgt.
 
 ### Winkel und Versatz
 

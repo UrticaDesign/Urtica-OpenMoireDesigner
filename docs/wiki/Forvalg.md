@@ -9,6 +9,11 @@ Et forvalg udskifter alle tre lag. Arket, penbredden og rammen forbliver som fø
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-3.png" width="340" alt="Spiral over linjer"><br><b>Spiral over linjer</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-4.png" width="340" alt="Bølger"><br><b>Bølger</b></td></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-5.png" width="340" alt="Noder i gitter"><br><b>Noder i gitter</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-6.png" width="340" alt="Krydser og prikker"><br><b>Krydser og prikker</b></td></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-7.png" width="340" alt="Stråler og cirkler"><br><b>Stråler og cirkler</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-8.png" width="340" alt="Tre gitre"><br><b>Tre gitre</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-9.png" width="340" alt="Trekantstjerner"><br><b>Trekantstjerner</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-10.png" width="340" alt="Dobbelt bikube"><br><b>Dobbelt bikube</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-11.png" width="340" alt="Zigzag i bevægelse"><br><b>Zigzag i bevægelse</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-12.png" width="340" alt="Kugle"><br><b>Kugle</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-13.png" width="340" alt="To kugler"><br><b>To kugler</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-14.png" width="340" alt="Sekskanttunnel"><br><b>Sekskanttunnel</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-15.png" width="340" alt="Blomst"><br><b>Blomst</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-16.png" width="340" alt="Dobbelt hvirvel"><br><b>Dobbelt hvirvel</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-17.png" width="340" alt="Hvirvel i hvirvel"><br><b>Hvirvel i hvirvel</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-18.png" width="340" alt="Spiralgalakse"><br><b>Spiralgalakse</b></td></tr>
 </table>
 
 ### Prøv dette
@@ -18,6 +23,11 @@ Et forvalg udskifter alle tre lag. Arket, penbredden og rammen forbliver som fø
 - **Bølger**: gør bølgelængden lidt forskellig i de to lag.
 - **Stråler og cirkler**: øg den indre radius i lag 1.
 - **Tre gitre**: brug tre lyse farver, der delvist dækker hinanden.
+- **Dobbelt bikube**: ændr vinklen på lag 2. Jo mindre vinkel, jo større bliver rosetterne.
+- **Kugle**: gør kuglestyrken negativ i begge lag, så bliver kuglen til en fordybning.
+- **Blomst**: giv de to lag forskelligt antal blade.
+- **Dobbelt hvirvel**: ændr vridningen i det ene lag.
+- **Spiralgalakse**: prøv forskelligt antal arme i de to lag.
 
 ---
 

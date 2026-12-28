@@ -15,11 +15,18 @@ Vælg mønster for hvert lag under **Mønster**.
 | **Gitter** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-rutenett.png" width="150" alt="Gitter"> | Afstanden mellem linjerne, ens i begge retninger. |
 | **Bølger** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-bolger.png" width="150" alt="Bølger"> | **Amplitude** er, hvor høje bølgerne er. **Bølgelængde** er, hvor langt der er mellem toppene. |
 | **Cirkler** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-sirkler.png" width="150" alt="Cirkler"> | Afstanden mellem ringene. |
-| **Spiral** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-spiral.png" width="150" alt="Spiral"> | Afstanden mellem omgangene. Spiralen er én sammenhængende streg, når rammen ikke deler den. |
+| **Spiral** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-spiral.png" width="150" alt="Spiral"> | Afstanden mellem omgangene. Spiralen er én sammenhængende streg, når rammen ikke deler den. **Antal arme** giver flere spiraler i hinanden med samme afstand mellem stregerne. |
 | **Stråler** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-straler.png" width="150" alt="Stråler"> | **Antal stråler** og **Indre radius (mm)** for at begynde et stykke ude fra centrum. **Cirkel på indre ring** tegner en ring, hvor strålerne starter. |
 | **Noder** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-noder.png" width="150" alt="Noder"> | Små figurer i rækker. Se nedenfor. |
+| **Trekantgitter** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-trekantnett.png" width="150" alt="Trekantgitter"> | Afstanden mellem linjerne i tre retninger. |
+| **Bikubegitter** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-bikubenett.png" width="150" alt="Bikubegitter"> | Afstanden mellem to parallelle sider i en celle. |
+| **Zigzag** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-sikksakk.png" width="150" alt="Zigzag"> | **Amplitude** og **Bølgelængde** som for bølger, men med skarpe knæk. |
+| **Kuglelinjer** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-kulelinjer.png" width="150" alt="Kuglelinjer"> | Lige linjer, der buler ud som en kugle. **Kuglestyrke (%)** er hvor meget, og negative tal trækker linjerne ind. **Kugleradius (mm)** er, hvor stor kuglen er. |
+| **Polygoner** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-mangekanter.png" width="150" alt="Polygoner"> | Polygoner inden i hinanden. **Hjørner** er antallet af hjørner, fra trekant og opefter. |
+| **Blomsterringe** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-blomsterringer.png" width="150" alt="Blomsterringe"> | Ringe med bølget kant. **Antal blade** er, hvor mange blade blomsten har, og **Amplitude** er, hvor store de er. |
+| **Hvirvel** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-virvel.png" width="150" alt="Hvirvel"> | Buede stråler. **Vridning (°)** er, hvor meget de bøjer af, og negative tal vender retningen. Resten er som for stråler. |
 
-> Stråler, der mødes i centrum, lægger meget blæk samme sted. Øg **Indre radius (mm)**, hvis papiret ikke kan tåle det.
+> Stråler og hvirvler, der mødes i centrum, lægger meget blæk samme sted. Øg **Indre radius (mm)**, hvis papiret ikke kan tåle det.
 
 ### Vinkel og forskydning
 

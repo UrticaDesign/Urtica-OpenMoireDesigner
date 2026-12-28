@@ -30,8 +30,10 @@ nettsiden som app. Firefox kan det bare på Windows.
 ## Funksjoner
 
 - **Tre lag** som legges over hverandre, hvert med eget mønster, avstand, vinkel, forskyvning og pennfarge.
-- **Sju mønstre:** linjer, rutenett, bølger, sirkler, spiral, stråler og noder. Nodene har ni former og kan
+- **Fjorten mønstre:** linjer, rutenett, bølger, sirkler, spiral, stråler, noder, trekantnett, bikubenett, sikksakk,
+  kulelinjer, mangekanter, blomsterringer og virvel. Spiralen kan ha flere armer. Nodene har ni former og kan
   stå i rutenett eller forskjøvet.
+- **Atten ferdige design** å begynne med, under «Forhåndsvalg».
 - **Ramme i åtte former:** rektangel, sirkel, ellipse, trekant, rombe, sekskant, mangekant og stjerne, med valgfri
   størrelse, rotasjon og plassering. Mønsteret klippes til rammen, og rammen kan tegnes med samme strek.
 - **Ark:** A5, A4, A3 og kvadrat på 140, 200 eller 300 mm.
@@ -86,7 +88,7 @@ Kode og skrift fra andre har egne lisenser. `index.html` henter dem over nett, o
 
 ## English summary
 
-**UrticaOpenMoire** is a browser tool that layers lines, grids, waves, circles, spirals, rays and nodes into
+**UrticaOpenMoire** is a browser tool that layers fourteen patterns, from lines, waves and spirals to honeycombs, flower rings and swirls, into
 optical moiré patterns, and exports them as plot-ready SVG for pen plotters in real millimetres, with one Inkscape
 layer per pen colour. [Open the generator](https://urticadesign.github.io/UrticaOpenMoire/) online, or
 [download the offline HTML file](https://github.com/UrticaDesign/UrticaOpenMoire/releases/latest/download/UrticaOpenMoire-uten-nett.html) and open it in a browser on a computer.

@@ -9,6 +9,11 @@ Ett förval byter ut alla tre lagren. Arket, pennbredden och ramen förblir som 
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-3.png" width="340" alt="Spiral över linjer"><br><b>Spiral över linjer</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-4.png" width="340" alt="Vågor"><br><b>Vågor</b></td></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-5.png" width="340" alt="Noder i rutnät"><br><b>Noder i rutnät</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-6.png" width="340" alt="Kryss och prickar"><br><b>Kryss och prickar</b></td></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-7.png" width="340" alt="Strålar och cirklar"><br><b>Strålar och cirklar</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-8.png" width="340" alt="Tre rutnät"><br><b>Tre rutnät</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-9.png" width="340" alt="Triangelstjärnor"><br><b>Triangelstjärnor</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-10.png" width="340" alt="Dubbel bikupa"><br><b>Dubbel bikupa</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-11.png" width="340" alt="Sicksack i rörelse"><br><b>Sicksack i rörelse</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-12.png" width="340" alt="Kula"><br><b>Kula</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-13.png" width="340" alt="Två kulor"><br><b>Två kulor</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-14.png" width="340" alt="Sexhörnig tunnel"><br><b>Sexhörnig tunnel</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-15.png" width="340" alt="Blomma"><br><b>Blomma</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-16.png" width="340" alt="Dubbel virvel"><br><b>Dubbel virvel</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-17.png" width="340" alt="Virvel i virvel"><br><b>Virvel i virvel</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-18.png" width="340" alt="Spiralgalax"><br><b>Spiralgalax</b></td></tr>
 </table>
 
 ### Prova det här
@@ -18,6 +23,11 @@ Ett förval byter ut alla tre lagren. Arket, pennbredden och ramen förblir som 
 - **Vågor**: gör våglängden lite olika i de två lagren.
 - **Strålar och cirklar**: öka den inre radien i lager 1.
 - **Tre rutnät**: använd tre ljusa färger som delvis täcker varandra.
+- **Dubbel bikupa**: ändra vinkeln på lager 2. Ju mindre vinkel, desto större blir rosetterna.
+- **Kula**: gör kulstyrkan negativ i båda lagren, så blir kulan en grop.
+- **Blomma**: ge de två lagren olika antal blad.
+- **Dubbel virvel**: ändra vridningen i det ena lagret.
+- **Spiralgalax**: prova olika antal armar i de två lagren.
 
 ---
 

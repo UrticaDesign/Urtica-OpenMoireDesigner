@@ -9,6 +9,11 @@ A preset replaces all three layers. The sheet, the pen width and the frame stay 
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-3.png" width="340" alt="Spiral over lines"><br><b>Spiral over lines</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-4.png" width="340" alt="Waves"><br><b>Waves</b></td></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-5.png" width="340" alt="Nodes in a grid"><br><b>Nodes in a grid</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-6.png" width="340" alt="Crosses and dots"><br><b>Crosses and dots</b></td></tr>
 <tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-7.png" width="340" alt="Rays and circles"><br><b>Rays and circles</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-8.png" width="340" alt="Three grids"><br><b>Three grids</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-9.png" width="340" alt="Triangle stars"><br><b>Triangle stars</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-10.png" width="340" alt="Double honeycomb"><br><b>Double honeycomb</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-11.png" width="340" alt="Moving zigzag"><br><b>Moving zigzag</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-12.png" width="340" alt="Sphere"><br><b>Sphere</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-13.png" width="340" alt="Two spheres"><br><b>Two spheres</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-14.png" width="340" alt="Hexagon tunnel"><br><b>Hexagon tunnel</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-15.png" width="340" alt="Flower"><br><b>Flower</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-16.png" width="340" alt="Double swirl"><br><b>Double swirl</b></td></tr>
+<tr><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-17.png" width="340" alt="Swirl in a swirl"><br><b>Swirl in a swirl</b></td><td align="center"><img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/valg-18.png" width="340" alt="Spiral galaxy"><br><b>Spiral galaxy</b></td></tr>
 </table>
 
 ### Try this
@@ -18,6 +23,11 @@ A preset replaces all three layers. The sheet, the pen width and the frame stay 
 - **Waves**: make the wavelength slightly different in the two layers.
 - **Rays and circles**: increase the inner radius in layer 1.
 - **Three grids**: use three light colours that partly cover each other.
+- **Double honeycomb**: change the angle of layer 2. The smaller the angle, the bigger the rosettes.
+- **Sphere**: make the sphere strength negative in both layers, and the sphere becomes a hollow.
+- **Flower**: give the two layers different numbers of petals.
+- **Double swirl**: change the twist in one of the layers.
+- **Spiral galaxy**: try different numbers of arms in the two layers.
 
 ---
 

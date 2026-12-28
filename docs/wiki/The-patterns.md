@@ -15,11 +15,18 @@ Choose a pattern for each layer under **Pattern**.
 | **Grid** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-rutenett.png" width="150" alt="Grid"> | The distance between the lines, the same in both directions. |
 | **Waves** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-bolger.png" width="150" alt="Waves"> | **Amplitude** is how high the waves are. **Wavelength** is how far it is between the peaks. |
 | **Circles** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-sirkler.png" width="150" alt="Circles"> | The distance between the rings. |
-| **Spiral** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-spiral.png" width="150" alt="Spiral"> | The distance between the turns. The spiral is one continuous line as long as the frame does not cut it. |
+| **Spiral** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-spiral.png" width="150" alt="Spiral"> | The distance between the turns. The spiral is one continuous line as long as the frame does not cut it. **Number of arms** gives several spirals inside each other, with the same spacing between the lines. |
 | **Rays** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-straler.png" width="150" alt="Rays"> | **Number of rays**, and **Inner radius (mm)** to start some way out from the centre. **Circle on inner ring** draws a ring where the rays begin. |
 | **Nodes** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-noder.png" width="150" alt="Nodes"> | Small figures in rows. See below. |
+| **Triangular grid** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-trekantnett.png" width="150" alt="Triangular grid"> | The distance between the lines in three directions. |
+| **Honeycomb** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-bikubenett.png" width="150" alt="Honeycomb"> | The distance between two parallel sides of a cell. |
+| **Zigzag** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-sikksakk.png" width="150" alt="Zigzag"> | **Amplitude** and **Wavelength**, as for waves, but with sharp corners. |
+| **Sphere lines** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-kulelinjer.png" width="150" alt="Sphere lines"> | Straight lines that bulge out like a sphere. **Sphere strength (%)** is how much, and negative numbers pull the lines in. **Sphere radius (mm)** is how big the sphere is. |
+| **Polygons** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-mangekanter.png" width="150" alt="Polygons"> | Polygons inside each other. **Corners** is the number of corners, from a triangle upwards. |
+| **Flower rings** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-blomsterringer.png" width="150" alt="Flower rings"> | Rings with a wavy edge. **Number of petals** is how many petals the flower has, and **Amplitude** is how big they are. |
+| **Swirl** | <img src="https://raw.githubusercontent.com/UrticaDesign/UrticaOpenMoire/main/docs/wiki/bilder/monster-virvel.png" width="150" alt="Swirl"> | Curved rays. **Twist (°)** is how much they bend, and negative numbers reverse the direction. The rest is as for rays. |
 
-> Rays that meet in the centre put a lot of ink in one spot. Increase **Inner radius (mm)** if the paper cannot take it.
+> Rays and swirls that meet in the centre put a lot of ink in one spot. Increase **Inner radius (mm)** if the paper cannot take it.
 
 ### Angle and offset
 
