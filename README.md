@@ -12,7 +12,7 @@ for penplottere, i millimeter. Hele programmet er én HTML-fil.
 ## Kom i gang
 
 1. [Åpne generatoren](https://urticadesign.github.io/Urtica-OpenMoireDesigner/) i nettleseren.
-2. Velg et forhåndsvalg eller trykk «Tilfeldig», juster lagene, og trykk «Last ned SVG».
+2. Velg et forhåndsvalg eller trykk «Tilfeldig», juster lagene, og trykk «Last ned». Da får du SVG til plotteren, PNG og PDF med innstillinger, med samme navn.
 
 ### Uten nett
 

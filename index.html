@@ -43,6 +43,8 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid 
 #home svg{vertical-align:-4px}
 #offline ul{padding-left:1.2em}
 #offline li{margin:6px 0}
+.note{margin:-4px 0 10px;font-size:13px;opacity:.8}
+#more{margin:0 0 10px}
 #savebtn{margin:6px 0 12px}
 button:disabled{opacity:.45;cursor:default}
 #link{width:100%;font:13px/1.4 ui-monospace,monospace;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:8px;min-height:40px;margin:6px 0 12px}
@@ -88,27 +90,36 @@ summary{cursor:pointer;font-weight:500}
 </section>
 <main>
 <aside>
+  <div class="btns" id="main">
+    <button class="go" id="all">Last ned</button>
+    <button id="share">Del design</button>
+  </div>
+  <p class="note">SVG til plotteren, PNG og PDF med innstillinger, med samme navn.</p>
   <div class="btns">
-    <button class="go" id="dl">Last ned SVG</button>
-    <button id="png">Last ned PNG</button>
-    <button id="copy">Kopier SVG</button>
     <button id="rnd">Tilfeldig</button>
     <button id="undo" disabled>Angre</button>
     <button id="redo" disabled>Gjør om</button>
   </div>
-  <div class="btns">
-    <button id="sset">Lagre innstillinger (.txt)</button>
-    <button id="pset">Innstillinger som PDF</button>
-    <label class="filebtn" for="lset">Last inn innstillinger</label><input type="file" id="lset" accept=".txt,.json,text/plain" class="vh">
-  </div>
-  <details id="pastebox">
-    <summary>Lim inn eller kopier innstillinger som tekst</summary>
-    <textarea id="settxt" rows="6" spellcheck="false" aria-label="Innstillinger som tekst"></textarea>
-    <div class="btns"><button id="applyset">Bruk innstillingene</button><button id="copyset">Kopier nåværende</button></div>
+  <details id="more">
+    <summary>Mer</summary>
+    <div class="btns">
+      <button id="dl">Bare SVG</button>
+      <button id="png">Bare PNG</button>
+      <button id="pset">Bare PDF</button>
+      <button id="copy">Kopier SVG</button>
+    </div>
+    <div class="btns">
+      <button id="sset">Lagre innstillinger (.txt)</button>
+      <label class="filebtn" for="lset">Last inn innstillinger</label><input type="file" id="lset" accept=".txt,.json,text/plain" class="vh">
+    </div>
+    <details id="pastebox">
+      <summary>Lim inn eller kopier innstillinger som tekst</summary>
+      <textarea id="settxt" rows="6" spellcheck="false" aria-label="Innstillinger som tekst"></textarea>
+      <div class="btns"><button id="applyset">Bruk innstillingene</button><button id="copyset">Kopier nåværende</button></div>
+    </details>
   </details>
-  <div class="btns"><button id="share">Del design</button></div>
   <div id="msg" role="status"></div>
-  <button id="savebtn" hidden>Lagre filen</button>
+  <button id="savebtn" hidden>Lagre nå</button>
   <input type="text" id="link" readonly hidden aria-label="Lenke til designet">
 
   <fieldset>
@@ -204,11 +215,9 @@ summary{cursor:pointer;font-weight:500}
 const LANGS = ['da','sv','en','de'], LOCALES = {nb:'nb-NO', da:'da-DK', sv:'sv-SE', en:'en-GB', de:'de-DE'};
 const I18N = {
   "Lag over lag med linjer. Interferensen oppstår der de møtes. Eksporteres som rene stier for penplotter.": ["Lag på lag af linjer. Interferensen opstår, hvor de mødes. Eksporteres som rene stier til penplotter.", "Lager på lager av linjer. Interferensen uppstår där de möts. Exporteras som rena banor för pennplotter.", "Layer upon layer of lines. The interference appears where they meet. Exported as clean paths for pen plotters.", "Ebene über Ebene aus Linien. Die Interferenz entsteht, wo sie sich treffen. Export als reine Pfade für Stiftplotter."],
-  "Last ned SVG": ["Download SVG", "Ladda ned SVG", "Download SVG", "SVG herunterladen"],
   "Kopier SVG": ["Kopiér SVG", "Kopiera SVG", "Copy SVG", "SVG kopieren"],
   "Tilfeldig": ["Tilfældig", "Slumpmässigt", "Random", "Zufällig"],
   "Lagre innstillinger (.txt)": ["Gem indstillinger (.txt)", "Spara inställningar (.txt)", "Save settings (.txt)", "Einstellungen speichern (.txt)"],
-  "Innstillinger som PDF": ["Indstillinger som PDF", "Inställningar som PDF", "Settings as PDF", "Einstellungen als PDF"],
   "Last inn innstillinger": ["Indlæs indstillinger", "Läs in inställningar", "Load settings", "Einstellungen laden"],
   "Lim inn eller kopier innstillinger som tekst": ["Indsæt eller kopiér indstillinger som tekst", "Klistra in eller kopiera inställningar som text", "Paste or copy settings as text", "Einstellungen als Text einfügen oder kopieren"],
   "Innstillinger som tekst": ["Indstillinger som tekst", "Inställningar som text", "Settings as text", "Einstellungen als Text"],
@@ -311,12 +320,10 @@ const I18N = {
   "Lagret {0}": ["Gemt {0}", "Sparat {0}", "Saved {0}", "{0} gespeichert"],
   "Nedlasting avbrutt.": ["Download afbrudt.", "Nedladdningen avbröts.", "Download cancelled.", "Download abgebrochen."],
   "Nedlasting gikk ikke her. Bruk «Kopier SVG».": ["Download virkede ikke her. Brug «Kopiér SVG».", "Nedladdningen fungerade inte här. Använd ”Kopiera SVG”.", "Download did not work here. Use \"Copy SVG\".", "Der Download ging hier nicht. Nutze „SVG kopieren“."],
-  "Laster ned {0}. Skjer ingenting? Bruk «Kopier SVG».": ["Downloader {0}. Sker der ikke noget? Brug «Kopiér SVG».", "Laddar ned {0}. Händer inget? Använd ”Kopiera SVG”.", "Downloading {0}. Nothing happening? Use \"Copy SVG\".", "{0} wird heruntergeladen. Passiert nichts? Nutze „SVG kopieren“."],
   "Nedlasting blokkert. Bruk «Kopier SVG».": ["Download blokeret. Brug «Kopiér SVG».", "Nedladdningen blockerades. Använd ”Kopiera SVG”.", "Download blocked. Use \"Copy SVG\".", "Download blockiert. Nutze „SVG kopieren“."],
   "Nedlasting gikk ikke her. Bruk kopier-knappen.": ["Download virkede ikke her. Brug kopiér-knappen.", "Nedladdningen fungerade inte här. Använd kopieringsknappen.", "Download did not work here. Use the copy button.", "Der Download ging hier nicht. Nutze die Kopieren-Schaltfläche."],
   "Laster ned {0}.": ["Downloader {0}.", "Laddar ned {0}.", "Downloading {0}.", "{0} wird heruntergeladen."],
   "Nedlasting blokkert. Bruk kopier-knappen.": ["Download blokeret. Brug kopiér-knappen.", "Nedladdningen blockerades. Använd kopieringsknappen.", "Download blocked. Use the copy button.", "Download blockiert. Nutze die Kopieren-Schaltfläche."],
-  "moire-innstillinger-": ["moire-indstillinger-", "moire-installningar-", "moire-settings-", "moire-einstellungen-"],
   "Urtica OpenMoireDesigner innstillinger": ["Urtica OpenMoireDesigner indstillinger", "Urtica OpenMoireDesigner inställningar", "Urtica OpenMoireDesigner settings", "Urtica OpenMoireDesigner Einstellungen"],
   "Last inn denne filen igjen for å gjenskape designet.": ["Indlæs denne fil igen for at genskabe designet.", "Läs in den här filen igen för att återskapa designen.", "Load this file again to recreate the design.", "Lade diese Datei wieder, um das Design wiederherzustellen."],
   "Innstillingene er lastet inn.": ["Indstillingerne er indlæst.", "Inställningarna är inlästa.", "The settings have been loaded.", "Die Einstellungen sind geladen."],
@@ -337,7 +344,6 @@ const I18N = {
   "Avstand": ["Afstand", "Avstånd", "Spacing", "Abstand"],
   "Vinkel": ["Vinkel", "Vinkel", "Angle", "Winkel"],
   "Forskyv X / Y": ["Forskyd X / Y", "Förskjut X / Y", "Offset X / Y", "Versatz X / Y"],
-  "Lager PDF …": ["Laver PDF …", "Skapar PDF …", "Creating PDF …", "PDF wird erstellt …"],
   "PDF-biblioteket kunne ikke lastes. Bruk .txt i stedet.": ["PDF-biblioteket kunne ikke indlæses. Brug .txt i stedet.", "PDF-biblioteket kunde inte läsas in. Använd .txt i stället.", "The PDF library could not be loaded. Use .txt instead.", "Die PDF-Bibliothek konnte nicht geladen werden. Nutze stattdessen .txt."],
   "Urtica OpenMoireDesigner: innstillinger": ["Urtica OpenMoireDesigner: indstillinger", "Urtica OpenMoireDesigner: inställningar", "Urtica OpenMoireDesigner: settings", "Urtica OpenMoireDesigner: Einstellungen"],
   "Lagret {0}. Gjenskap designet ved å laste inn .txt-filen, eller lim inn teksten bakerst.": ["Gemt {0}. Genskab designet ved at indlæse .txt-filen, eller indsæt teksten bagerst.", "Sparat {0}. Återskapa designen genom att läsa in .txt-filen, eller klistra in texten längst bak.", "Saved {0}. Recreate the design by loading the .txt file, or paste in the text at the end.", "Gespeichert {0}. Zum Wiederherstellen die .txt-Datei laden oder den Text am Ende einfügen."],
@@ -356,8 +362,6 @@ const I18N = {
   "Last ned versjon uten nett": ["Download version uden net", "Ladda ned version utan nät", "Download offline version", "Offline-Version herunterladen"],
   "Åpne HTML-filen i nettleseren. Alt er bygget inn, så den virker uten nett. På iPhone og iPad kan du legge også filen på Hjem-skjermen med Del-knappen.": ["Åbn HTML-filen i browseren. Alt er bygget ind, så den virker uden net. På iPhone og iPad kan du også føje filen til hjemmeskærmen med Del-knappen.", "Öppna HTML-filen i webbläsaren. Allt är inbyggt, så den fungerar utan nät. På iPhone och iPad kan du också lägga filen på hemskärmen med Dela-knappen.", "Open the HTML file in the browser. Everything is built in, so it works without internet. On iPhone and iPad you can also put the file on your Home Screen with the Share button.", "Öffne die HTML-Datei im Browser. Alles ist eingebaut, sie funktioniert also ohne Internet. Auf iPhone und iPad kannst du auch die Datei über die Teilen-Taste auf den Home-Bildschirm legen."],
   "Åpne nettsiden": ["Åbn hjemmesiden", "Öppna webbplatsen", "Open the website", "Website öffnen"],
-  "Last ned PNG": ["Download PNG", "Ladda ned PNG", "Download PNG", "PNG herunterladen"],
-  "Lager PNG …": ["Laver PNG …", "Skapar PNG …", "Creating PNG …", "PNG wird erstellt …"],
   "Legg generatoren på Hjem-skjermen": ["Føj generatoren til hjemmeskærmen", "Lägg generatorn på hemskärmen", "Put the generator on your Home Screen", "Generator auf den Home-Bildschirm legen"],
   "Åpne nettsiden i Safari.": ["Åbn hjemmesiden i Safari.", "Öppna webbplatsen i Safari.", "Open the website in Safari.", "Öffne die Website in Safari."],
   "Trykk Del-knappen, firkanten med pil opp. Ser du den ikke, trykk på de tre prikkene først.": ["Tryk på Del-knappen, firkanten med pil op. Kan du ikke se den, så tryk først på de tre prikker.", "Tryck på Dela-knappen, fyrkanten med pil upp. Ser du den inte, tryck först på de tre prickarna.", "Tap the Share button, the square with an arrow pointing up. If you do not see it, tap the three dots first.", "Tippe auf die Teilen-Taste, das Quadrat mit dem Pfeil nach oben. Siehst du sie nicht, tippe zuerst auf die drei Punkte."],
@@ -377,10 +381,19 @@ const I18N = {
   "Pakk ut zip-filen og kjør installasjonsfilen for Windows, macOS eller Linux. LES-MEG.txt viser hvordan. Ikonet åpner generatoren i standardnettleseren din, også uten nett.": ["Pak zip-filen ud, og kør installationsfilen til Windows, macOS eller Linux. LES-MEG.txt viser hvordan. Ikonet åbner generatoren i din standardbrowser, også uden net.", "Packa upp zip-filen och kör installationsfilen för Windows, macOS eller Linux. LES-MEG.txt visar hur. Ikonen öppnar generatorn i din standardwebbläsare, även utan nät.", "Unzip the file and run the installer for Windows, macOS or Linux. LES-MEG.txt shows how. The icon opens the generator in your default browser, also offline.", "Entpacke die Zip-Datei und starte die Installationsdatei für Windows, macOS oder Linux. LES-MEG.txt zeigt, wie es geht. Das Symbol öffnet den Generator in deinem Standardbrowser, auch offline."],
   "Last ned zip-fil med ikon": ["Download zip-fil med ikon", "Ladda ned zip-fil med ikon", "Download zip file with icon", "Zip-Datei mit Symbol herunterladen"],
   "Bare filen": ["Kun filen", "Bara filen", "Just the file", "Nur die Datei"],
-  "Lagre filen": ["Gem filen", "Spara filen", "Save the file", "Datei sichern"],
   "Velg «Arkiver bilde» eller «Arkiver i Filer».": ["Vælg «Arkiver billede» eller «Arkiver i Filer».", "Välj ”Spara bild” eller ”Spara i Filer”.", "Choose \"Save Image\" or \"Save to Files\".", "Wähle „Bild sichern“ oder „In Dateien sichern“."],
   "Velg «Arkiver i Filer».": ["Vælg «Arkiver i Filer».", "Välj ”Spara i Filer”.", "Choose \"Save to Files\".", "Wähle „In Dateien sichern“."],
-  "Filen er klar. Trykk «Lagre filen».": ["Filen er klar. Tryk på «Gem filen».", "Filen är klar. Tryck på ”Spara filen”.", "The file is ready. Press \"Save the file\".", "Die Datei ist fertig. Tippe auf „Datei sichern“."],
+  "Last ned": ["Download", "Ladda ned", "Download", "Herunterladen"],
+  "SVG til plotteren, PNG og PDF med innstillinger, med samme navn.": ["SVG til plotteren, PNG og PDF med indstillinger, med samme navn.", "SVG till plottern, PNG och PDF med inställningar, med samma namn.", "SVG for the plotter, PNG and PDF with settings, all with the same name.", "SVG für den Plotter, PNG und PDF mit Einstellungen, alle mit demselben Namen."],
+  "Mer": ["Mere", "Mer", "More", "Mehr"],
+  "Bare SVG": ["Kun SVG", "Bara SVG", "SVG only", "Nur SVG"],
+  "Bare PNG": ["Kun PNG", "Bara PNG", "PNG only", "Nur PNG"],
+  "Bare PDF": ["Kun PDF", "Bara PDF", "PDF only", "Nur PDF"],
+  "Lager filene …": ["Laver filerne …", "Skapar filerna …", "Creating the files …", "Dateien werden erstellt …"],
+  "Laster ned {0} filer. Spør nettleseren om lov til flere filer, velg å tillate det.": ["Downloader {0} filer. Spørger browseren om lov til flere filer, så vælg at tillade det.", "Laddar ned {0} filer. Frågar webbläsaren om flera filer, välj att tillåta det.", "Downloading {0} files. If the browser asks about multiple files, choose to allow it.", "{0} Dateien werden heruntergeladen. Fragt der Browser nach mehreren Dateien, erlaube es."],
+  "Velg «Arkiver i Filer», så lagres alle filene.": ["Vælg «Arkiver i Filer», så gemmes alle filerne.", "Välj ”Spara i Filer”, så sparas alla filerna.", "Choose \"Save to Files\" to save all the files.", "Wähle „In Dateien sichern“, dann werden alle Dateien gesichert."],
+  "Lagre nå": ["Gem nu", "Spara nu", "Save now", "Jetzt sichern"],
+  "Klart. Trykk «Lagre nå».": ["Klar. Tryk på «Gem nu».", "Klart. Tryck på ”Spara nu”.", "Ready. Press \"Save now\".", "Fertig. Tippe auf „Jetzt sichern“."],
 };
 const LANGKEY='moire-generator-lang';
 let lang='nb';
@@ -713,24 +726,25 @@ ${groups}
 </svg>
 `;
 }
-const fname = () => `moire-${S.paper}-${new Date().toISOString().slice(0,19).replace(/[-:T]/g,'')}.svg`;
+// Alle filene fra samme trykk får samme navn, uten filtype
+const fname = () => `moire-${S.paper}-${new Date().toISOString().slice(0,19).replace(/[-:T]/g,'')}`;
 
 // iPhone og iPad åpner nedlastinger på en egen side i stedet for å lagre dem, særlig fra Hjem-skjermen.
 // Der åpnes delingsmenyen rett fra knappen, med «Arkiver bilde» og «Arkiver i Filer».
 // iPad oppgir seg som Mac, men har berøringsskjerm.
 const IOS=/iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints>1);
-async function shareFile(name, data, mime){ // false: bruk vanlig nedlasting
-  $('savebtn').hidden=true;
-  const files=[new File([data], name, {type:mime})];
-  if (!IOS || !navigator.canShare || !navigator.canShare({files})) return false;
+async function shareFiles(list){ // false: bruk vanlig nedlasting
+  if (!IOS || !navigator.canShare) return false;
+  const files=list.map(f=>new File([f.data], f.name, {type:f.mime}));
+  if (!navigator.canShare({files})) return false;
   const go=async()=>{ await navigator.share({files}); msg(''); };
-  msg(T(mime==='image/png' ? 'Velg «Arkiver bilde» eller «Arkiver i Filer».' : 'Velg «Arkiver i Filer».'));
+  msg(T(list.length>1 ? 'Velg «Arkiver i Filer», så lagres alle filene.' : list[0].mime==='image/png' ? 'Velg «Arkiver bilde» eller «Arkiver i Filer».' : 'Velg «Arkiver i Filer».'));
   try { await go(); return true; }
   catch(e){
     if (e.name==='AbortError'){ msg(''); return true; } // lukket uten å lagre
     if (e.name!=='NotAllowedError') return false;
-    // Tok filen for lang tid å lage, krever iOS et nytt trykk
-    msg(T('Filen er klar. Trykk «Lagre filen».'));
+    // Tok filene for lang tid å lage, krever iOS et nytt trykk
+    msg(T('Klart. Trykk «Lagre nå».'));
     $('savebtn').hidden=false;
     $('savebtn').onclick=async()=>{ $('savebtn').hidden=true; try { await go(); } catch(err){ msg(''); if (err.name!=='AbortError') $('savebtn').hidden=false; } };
     return true;
@@ -738,37 +752,49 @@ async function shareFile(name, data, mime){ // false: bruk vanlig nedlasting
 }
 let dlApi; // Claude-artifact har egen nedlasting; ellers vanlig blob-lenke
 if (window.claude && window.claude.use) window.claude.use('downloads').then(d=>{dlApi=d}).catch(()=>{});
-$('dl').addEventListener('click', async ()=>{
-  const svg=toSVG(), name=fname();
+async function save(list){ // list: [{name, data, mime}]
+  const names=list.map(f=>f.name).join(', ');
+  const help = /\.(svg|png)$/.test(list[0].name) ? 'Bruk «Kopier SVG».' : 'Bruk kopier-knappen.';
   if (dlApi){
-    try { await dlApi.save({filename:name, data:svg}); msg(T('Lagret {0}',name)); }
-    catch(e){ msg(e && e.code==='declined' ? T('Nedlasting avbrutt.') : T('Nedlasting gikk ikke her. Bruk «Kopier SVG».')); }
-    return;
-  }
-  if (await shareFile(name, svg, 'image/svg+xml')) return;
-  try {
-    const url=URL.createObjectURL(new Blob([svg],{type:IOS?'application/octet-stream':'image/svg+xml'}));
-    const a=document.createElement('a'); a.href=url; a.download=name; document.body.appendChild(a); a.click(); a.remove();
-    setTimeout(()=>URL.revokeObjectURL(url), 60000);
-    msg(T('Laster ned {0}. Skjer ingenting? Bruk «Kopier SVG».',name));
-  } catch(e){ msg(T('Nedlasting blokkert. Bruk «Kopier SVG».')); }
-});
-// ---------- Innstillinger som tekstfil ----------
-const settingsText = () => `${T('Urtica OpenMoireDesigner innstillinger')}\n${T('Lagret {0}', new Date().toLocaleString(LOCALES[lang]))}\n${T('Last inn denne filen igjen for å gjenskape designet.')}\n\n${JSON.stringify(S,null,2)}\n`;
-async function saveFile(name, data, mime, help='Bruk kopier-knappen.'){
-  if (dlApi){
-    try { await dlApi.save({filename:name, data}); msg(T('Lagret {0}',name)); }
+    try { for (const f of list) await dlApi.save({filename:f.name, data:f.data}); msg(T('Lagret {0}',names)); }
     catch(e){ msg(e && e.code==='declined' ? T('Nedlasting avbrutt.') : T('Nedlasting gikk ikke her. '+help)); }
     return;
   }
-  if (await shareFile(name, data, mime)) return;
+  if (await shareFiles(list)) return;
   try {
-    const url=URL.createObjectURL(new Blob([data],{type:IOS?'application/octet-stream':mime}));
-    const a=document.createElement('a'); a.href=url; a.download=name; document.body.appendChild(a); a.click(); a.remove();
-    setTimeout(()=>URL.revokeObjectURL(url), 60000);
-    msg(T('Laster ned {0}.',name));
+    for (const [i,f] of list.entries()){
+      if (i) await new Promise(r=>setTimeout(r,400)); // noen nettlesere mister filer som kommer helt samtidig
+      // med egen filtype åpner Safari på iOS filen i stedet for å lagre den
+      const url=URL.createObjectURL(new Blob([f.data],{type:IOS?'application/octet-stream':f.mime}));
+      const a=document.createElement('a'); a.href=url; a.download=f.name; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(()=>URL.revokeObjectURL(url), 60000);
+    }
+    msg(list.length>1 ? T('Laster ned {0} filer. Spør nettleseren om lov til flere filer, velg å tillate det.',list.length) : T('Laster ned {0}.',names));
   } catch(e){ msg(T('Nedlasting blokkert. '+help)); }
 }
+const svgFile = n => ({name:n+'.svg', mime:'image/svg+xml', data:toSVG()});
+const pngFile = n => ({name:n+'.png', mime:'image/png', data:pngData()});
+const pdfFile = (n,lib) => ({name:n+'.pdf', mime:'application/pdf', data:pdfData(lib)});
+const NOPDF='PDF-biblioteket kunne ikke lastes. Bruk .txt i stedet.';
+async function saveAs(kinds){
+  $('savebtn').hidden=true; msg(T('Lager filene …'));
+  let lib=null; if (kinds.includes('pdf')) try { lib=await loadJsPDF(); } catch(e){}
+  if (!lib && kinds==='pdf'){ msg(T(NOPDF)); return; }
+  try {
+    const n=fname(), list=[]; // lages i ett, så alle filene viser samme design
+    if (kinds.includes('svg')) list.push(svgFile(n));
+    if (kinds.includes('png')) list.push(pngFile(n));
+    if (lib) list.push(pdfFile(n,lib));
+    await save(list);
+    if (!lib && kinds.includes('pdf')) msg(T(NOPDF));
+  } catch(e){ msg(T('Nedlasting gikk ikke her. Bruk «Kopier SVG».')); }
+}
+$('all').addEventListener('click', ()=>saveAs('svg png pdf'));
+$('dl').addEventListener('click', ()=>saveAs('svg'));
+$('png').addEventListener('click', ()=>saveAs('png'));
+$('pset').addEventListener('click', ()=>saveAs('pdf'));
+// ---------- Innstillinger som tekstfil ----------
+const settingsText = () => `${T('Urtica OpenMoireDesigner innstillinger')}\n${T('Lagret {0}', new Date().toLocaleString(LOCALES[lang]))}\n${T('Last inn denne filen igjen for å gjenskape designet.')}\n\n${JSON.stringify(S,null,2)}\n`;
 function importText(txt){
   try{
     const l=parseLink(txt); if (l) txt=JSON.stringify(l);
@@ -798,13 +824,11 @@ function pngDpi(buf,dpi){
   const out=new Uint8Array(src.length+21); out.set(src.subarray(0,33)); out.set(c,33); out.set(src.subarray(33),54);
   return out.buffer;
 }
-$('png').addEventListener('click', async ()=>{
-  const help='Bruk «Kopier SVG».', name=fname().replace('.svg','.png'); msg(T('Lager PNG …'));
-  try {
-    const {cv,dpi}=pngCanvas(), blob=await new Promise(r=>cv.toBlob(r,'image/png')); if (!blob) throw 0;
-    await saveFile(name, pngDpi(await blob.arrayBuffer(),dpi), 'image/png', help);
-  } catch(e){ msg(T('Nedlasting gikk ikke her. '+help)); }
-});
+// toDataURL og ikke toBlob: da er filen klar i samme trykk, som iOS krever for å åpne delingsmenyen
+function pngData(){
+  const {cv,dpi}=pngCanvas(), bin=atob(cv.toDataURL('image/png').split(',')[1]);
+  return pngDpi(Uint8Array.from(bin,c=>c.charCodeAt(0)).buffer, dpi);
+}
 // ---------- Innstillinger som PDF (lesbar oversikt + forhåndsvisning) ----------
 const CLIPS={rect:'Rektangel',circle:'Sirkel',ellipse:'Ellipse',tri:'Trekant',diamond:'Rombe',hex:'Sekskant',poly:'Mangekant',star:'Stjerne'};
 const nf=v=>dec(String(Math.round(v*1000)/1000));
@@ -834,9 +858,8 @@ const loadJsPDF=()=> jsPDFp ||= new Promise((res,rej)=>{
   const sc=document.createElement('script'); sc.src='https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js';
   sc.onload=()=>res(window.jspdf); sc.onerror=()=>{ jsPDFp=null; rej(); }; document.head.appendChild(sc);
 });
-$('pset').addEventListener('click', async ()=>{
-  msg(T('Lager PDF …'));
-  let lib; try { lib=await loadJsPDF(); } catch(e){ msg(T('PDF-biblioteket kunne ikke lastes. Bruk .txt i stedet.')); return; }
+if (IOS) setTimeout(()=>loadJsPDF().catch(()=>{}), 1500); // klar på forhånd, så delingsmenyen kan åpnes i samme trykk
+function pdfData(lib){
   const doc=new lib.jsPDF({unit:'mm',format:'a4',compress:true,floatPrecision:3}), M=16;
   doc.setFont('helvetica','bold'); doc.setFontSize(18); doc.text(T('Urtica OpenMoireDesigner: innstillinger'), M, 22);
   doc.setFont('helvetica','normal'); doc.setFontSize(9); doc.setTextColor(90);
@@ -880,10 +903,9 @@ $('pset').addEventListener('click', async ()=>{
   doc.setFont('helvetica','bold'); doc.setFontSize(11); doc.text(T('Innstillinger som tekst'), M, y); y+=5;
   doc.setFont('courier','normal'); doc.setFontSize(7);
   for (const ln of lines){ if (y>287){ doc.addPage(); y=20; } doc.text(ln, M, y); y+=3; }
-  const name=fname().replace('moire-',T('moire-innstillinger-')).replace('.svg','.pdf');
-  await saveFile(name, doc.output('arraybuffer'), 'application/pdf');
-});
-$('sset').addEventListener('click', ()=>saveFile(fname().replace('moire-',T('moire-innstillinger-')).replace('.svg','.txt'), settingsText(), 'text/plain'));
+  return doc.output('arraybuffer');
+}
+$('sset').addEventListener('click', ()=>{ $('savebtn').hidden=true; save([{name:fname()+'.txt', mime:'text/plain', data:settingsText()}]); });
 $('lset').addEventListener('change', async e=>{ const f=e.target.files[0]; if (f) importText(await f.text()); e.target.value=''; });
 $('applyset').addEventListener('click', ()=>importText($('settxt').value));
 $('copyset').addEventListener('click', async ()=>{
