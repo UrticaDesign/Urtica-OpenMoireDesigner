@@ -15,6 +15,8 @@ The tool has no login and no tracking. The design and the settings stay in your 
 
 The page is hosted on GitHub Pages. It fetches p5.js and jsPDF from cdnjs and the typeface from Google Fonts, so these services see your IP address, as with other web pages.
 
+If you use **Share design**, the design is in the link itself. The offline version fetches nothing from others.
+
 ### The drawings you make
 
 The drawings are yours. You can use them freely, also in things you sell.

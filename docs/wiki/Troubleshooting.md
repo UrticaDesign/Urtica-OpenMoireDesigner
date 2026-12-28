@@ -4,7 +4,7 @@
 
 | Problem | Try this |
 |---|---|
-| The sheet does not appear | The tool needs internet when it opens, because it fetches the drawing library p5.js. Reload the page, and check whether something is blocking cdnjs.cloudflare.com. |
+| The sheet does not appear | The tool needs internet when it opens, because it fetches the drawing library p5.js. Reload the page, and check whether something is blocking cdnjs.cloudflare.com. You can also use the offline version, see [Install on your device](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Install-on-your-device). |
 | The sheet is empty | Check that at least one layer is on, and that the frame has not been moved off the sheet. |
 | I cannot see any moiré | Use roughly the same spacing in two layers, and an angle of 2 to 6 degrees. See [How moiré works](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/How-moir%C3%A9-works). |
 | Everything turns black | Increase the spacing, or use a thinner pen. |
@@ -18,6 +18,8 @@
 | The tool is slow | Use larger spacing or fewer nodes, and turn off **Optimise** while you experiment. |
 | The drawing has the wrong size in Inkscape | Check the paper format in both programs, and that the file was not scaled on import. |
 | The colours do not line up | Do not move the sheet between layers, and check that it is taped down well. |
+| The link does not open the design | The link is incomplete. Ask for it to be sent again. |
+| The design is missing in the app | The app may have its own storage. See [Install on your device](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Install-on-your-device). |
 
 Found a bug, or missing something? Open an issue under [Issues on GitHub](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/issues) and attach the settings file.
 

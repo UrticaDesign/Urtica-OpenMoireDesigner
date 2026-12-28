@@ -5,6 +5,7 @@
 **Auf dieser Seite**
 
 - [Die SVG-Datei](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Herunterladen-und-speichern#die-svg-datei)
+- [Entwurf per Link teilen](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Herunterladen-und-speichern#entwurf-per-link-teilen)
 - [Einstellungen als Text](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Herunterladen-und-speichern#einstellungen-als-text)
 - [Der Browser merkt sich den Entwurf](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Herunterladen-und-speichern#der-browser-merkt-sich-den-entwurf)
 - [Das Werkzeug in Google Sites einbinden](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Herunterladen-und-speichern#das-werkzeug-in-google-sites-einbinden)
@@ -12,6 +13,7 @@
 | Knopf | Was du bekommst |
 |---|---|
 | **SVG herunterladen** | Die Zeichnung für den Plotter. |
+| **PNG herunterladen** | Ein Bild des ganzen Blatts auf weißem Hintergrund mit 300 dpi (etwas weniger bei A3). Beim Drucken hat es die richtige Größe. |
 | **SVG kopieren** | Dasselbe als Text in der Zwischenablage. Füge ihn in eine leere Datei ein und speichere sie als `.svg`. |
 | **Einstellungen speichern (.txt)** | Eine Textdatei, mit der sich der Entwurf nachbilden lässt. |
 | **Einstellungen als PDF** | Eine Übersicht mit einem Bild des Entwurfs und allen Werten, gut zum Ausdrucken und Aufbewahren. |
@@ -23,6 +25,12 @@
 - Die Datei enthält nur Linien, keine Füllungen.
 - Jede Stiftfarbe hat ihre eigene Inkscape-Ebene. Der Name der Ebene beginnt mit einer Nummer.
 - **Optimieren** sortiert die Linien, damit der Stift kürzere Wege macht. Das geschieht nur, wenn eine Farbe weniger als 4000 Pfade hat.
+
+### Entwurf per Link teilen
+
+Klicke auf **Design teilen**, um einen Link zu kopieren, der bei der anderen Person genau denselben Entwurf öffnet. Der ganze Entwurf steckt im Link, und nichts wird im Internet gespeichert. Der Link lässt sich auch unter **Einstellungen als Text einfügen oder kopieren** einfügen.
+
+Öffnest du einen Link von jemand anderem, holst du mit **Rückgängig** deinen eigenen Entwurf zurück.
 
 ### Einstellungen als Text
 
@@ -42,4 +50,4 @@ Dein letzter Entwurf ist noch da, wenn du das Werkzeug im selben Browser wieder 
 
 ---
 
-[← Stifte und Farben](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Stifte-und-Farben) · [Mit iDraw und Inkscape plotten →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Mit-iDraw-und-Inkscape-plotten)
+[← Stifte und Farben](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Stifte-und-Farben) · [Auf deinem Gerät installieren →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Auf-deinem-Ger%C3%A4t-installieren)

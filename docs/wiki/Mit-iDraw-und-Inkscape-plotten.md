@@ -46,4 +46,4 @@ Moiré macht kleine Fehler deutlich sichtbar. Zittern die Linien, senke die Gesc
 
 ---
 
-[← Herunterladen und speichern](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Herunterladen-und-speichern) · [Fehlersuche →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Fehlersuche)
+[← Auf deinem Gerät installieren](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Auf-deinem-Ger%C3%A4t-installieren) · [Fehlersuche →](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Fehlersuche)

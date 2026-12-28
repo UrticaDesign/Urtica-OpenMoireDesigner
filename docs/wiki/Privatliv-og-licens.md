@@ -15,6 +15,8 @@ Værktøjet har intet login og ingen sporing. Designet og indstillingerne bliver
 
 Siden ligger på GitHub Pages. Den henter p5.js og jsPDF fra cdnjs og skrifttypen fra Google Fonts, så disse tjenester ser din IP-adresse ligesom ved andre websider.
 
+Bruger du **Del design**, ligger designet i selve linket. Versionen uden net henter intet fra andre.
+
 ### Tegningerne, du laver
 
 Tegningerne er dine. Du kan bruge dem frit, også i ting, du sælger.

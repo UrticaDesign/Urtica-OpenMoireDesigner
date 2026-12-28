@@ -15,6 +15,8 @@ Das Werkzeug hat keine Anmeldung und kein Tracking. Entwurf und Einstellungen bl
 
 Die Seite liegt auf GitHub Pages. Sie lädt p5.js und jsPDF von cdnjs und die Schrift von Google Fonts. Diese Dienste sehen also deine IP-Adresse, wie bei anderen Webseiten auch.
 
+Verwendest du **Design teilen**, steckt der Entwurf im Link selbst. Die Offline-Version lädt nichts von anderen.
+
 ### Die Zeichnungen, die du erstellst
 
 Die Zeichnungen gehören dir. Du kannst sie frei verwenden, auch in Dingen, die du verkaufst.

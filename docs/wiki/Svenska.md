@@ -17,6 +17,7 @@ Urtica OpenMoireDesigner är ett gratis verktyg i webbläsaren som gör moirém�
 | Välja ark och form | [Ark och ram](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Ark-och-ram) |
 | Använda flera pennor och färger | [Pennor och färger](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Pennor-och-f%C3%A4rger) |
 | Spara en design eller ladda ner filen | [Ladda ner och spara](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Ladda-ner-och-spara) |
+| Lägga generatorn på hemskärmen eller skrivbordet | [Installera på din enhet](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Installera-p%C3%A5-din-enhet) |
 | Plotta filen | [Plotta med iDraw och Inkscape](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plotta-med-iDraw-och-Inkscape) |
 | Lösa ett problem | [Felsökning](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Fels%C3%B6kning) |
 
