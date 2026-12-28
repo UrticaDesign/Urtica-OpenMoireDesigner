@@ -43,6 +43,7 @@ button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid 
 #home svg{vertical-align:-4px}
 #offline ul{padding-left:1.2em}
 #offline li{margin:6px 0}
+#savebtn{margin:6px 0 12px}
 button:disabled{opacity:.45;cursor:default}
 #link{width:100%;font:13px/1.4 ui-monospace,monospace;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:8px;min-height:40px;margin:6px 0 12px}
 [data-uten-nett] #offline{display:none}
@@ -107,6 +108,7 @@ summary{cursor:pointer;font-weight:500}
   </details>
   <div class="btns"><button id="share">Del design</button></div>
   <div id="msg" role="status"></div>
+  <button id="savebtn" hidden>Lagre filen</button>
   <input type="text" id="link" readonly hidden aria-label="Lenke til designet">
 
   <fieldset>
@@ -1359,6 +1361,10 @@ const I18N = {
   "Pakk ut zip-filen og kjør installasjonsfilen for Windows, macOS eller Linux. LES-MEG.txt viser hvordan. Ikonet åpner generatoren i standardnettleseren din, også uten nett.": ["Pak zip-filen ud, og kør installationsfilen til Windows, macOS eller Linux. LES-MEG.txt viser hvordan. Ikonet åbner generatoren i din standardbrowser, også uden net.", "Packa upp zip-filen och kör installationsfilen för Windows, macOS eller Linux. LES-MEG.txt visar hur. Ikonen öppnar generatorn i din standardwebbläsare, även utan nät.", "Unzip the file and run the installer for Windows, macOS or Linux. LES-MEG.txt shows how. The icon opens the generator in your default browser, also offline.", "Entpacke die Zip-Datei und starte die Installationsdatei für Windows, macOS oder Linux. LES-MEG.txt zeigt, wie es geht. Das Symbol öffnet den Generator in deinem Standardbrowser, auch offline."],
   "Last ned zip-fil med ikon": ["Download zip-fil med ikon", "Ladda ned zip-fil med ikon", "Download zip file with icon", "Zip-Datei mit Symbol herunterladen"],
   "Bare filen": ["Kun filen", "Bara filen", "Just the file", "Nur die Datei"],
+  "Lagre filen": ["Gem filen", "Spara filen", "Save the file", "Datei sichern"],
+  "Velg «Arkiver bilde» eller «Arkiver i Filer».": ["Vælg «Arkiver billede» eller «Arkiver i Filer».", "Välj ”Spara bild” eller ”Spara i Filer”.", "Choose \"Save Image\" or \"Save to Files\".", "Wähle „Bild sichern“ oder „In Dateien sichern“."],
+  "Velg «Arkiver i Filer».": ["Vælg «Arkiver i Filer».", "Välj ”Spara i Filer”.", "Choose \"Save to Files\".", "Wähle „In Dateien sichern“."],
+  "Filen er klar. Trykk «Lagre filen».": ["Filen er klar. Tryk på «Gem filen».", "Filen är klar. Tryck på ”Spara filen”.", "The file is ready. Press \"Save the file\".", "Die Datei ist fertig. Tippe auf „Datei sichern“."],
 };
 const LANGKEY='moire-generator-lang';
 let lang='nb';
@@ -1693,6 +1699,27 @@ ${groups}
 }
 const fname = () => `moire-${S.paper}-${new Date().toISOString().slice(0,19).replace(/[-:T]/g,'')}.svg`;
 
+// iPhone og iPad åpner nedlastinger på en egen side i stedet for å lagre dem, særlig fra Hjem-skjermen.
+// Der åpnes delingsmenyen rett fra knappen, med «Arkiver bilde» og «Arkiver i Filer».
+// iPad oppgir seg som Mac, men har berøringsskjerm.
+const IOS=/iPhone|iPad|iPod/.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints>1);
+async function shareFile(name, data, mime){ // false: bruk vanlig nedlasting
+  $('savebtn').hidden=true;
+  const files=[new File([data], name, {type:mime})];
+  if (!IOS || !navigator.canShare || !navigator.canShare({files})) return false;
+  const go=async()=>{ await navigator.share({files}); msg(''); };
+  msg(T(mime==='image/png' ? 'Velg «Arkiver bilde» eller «Arkiver i Filer».' : 'Velg «Arkiver i Filer».'));
+  try { await go(); return true; }
+  catch(e){
+    if (e.name==='AbortError'){ msg(''); return true; } // lukket uten å lagre
+    if (e.name!=='NotAllowedError') return false;
+    // Tok filen for lang tid å lage, krever iOS et nytt trykk
+    msg(T('Filen er klar. Trykk «Lagre filen».'));
+    $('savebtn').hidden=false;
+    $('savebtn').onclick=async()=>{ $('savebtn').hidden=true; try { await go(); } catch(err){ msg(''); if (err.name!=='AbortError') $('savebtn').hidden=false; } };
+    return true;
+  }
+}
 let dlApi; // Claude-artifact har egen nedlasting; ellers vanlig blob-lenke
 if (window.claude && window.claude.use) window.claude.use('downloads').then(d=>{dlApi=d}).catch(()=>{});
 $('dl').addEventListener('click', async ()=>{
@@ -1702,8 +1729,9 @@ $('dl').addEventListener('click', async ()=>{
     catch(e){ msg(e && e.code==='declined' ? T('Nedlasting avbrutt.') : T('Nedlasting gikk ikke her. Bruk «Kopier SVG».')); }
     return;
   }
+  if (await shareFile(name, svg, 'image/svg+xml')) return;
   try {
-    const url=URL.createObjectURL(new Blob([svg],{type:'image/svg+xml'}));
+    const url=URL.createObjectURL(new Blob([svg],{type:IOS?'application/octet-stream':'image/svg+xml'}));
     const a=document.createElement('a'); a.href=url; a.download=name; document.body.appendChild(a); a.click(); a.remove();
     setTimeout(()=>URL.revokeObjectURL(url), 60000);
     msg(T('Laster ned {0}. Skjer ingenting? Bruk «Kopier SVG».',name));
@@ -1717,8 +1745,9 @@ async function saveFile(name, data, mime, help='Bruk kopier-knappen.'){
     catch(e){ msg(e && e.code==='declined' ? T('Nedlasting avbrutt.') : T('Nedlasting gikk ikke her. '+help)); }
     return;
   }
+  if (await shareFile(name, data, mime)) return;
   try {
-    const url=URL.createObjectURL(new Blob([data],{type:mime}));
+    const url=URL.createObjectURL(new Blob([data],{type:IOS?'application/octet-stream':mime}));
     const a=document.createElement('a'); a.href=url; a.download=name; document.body.appendChild(a); a.click(); a.remove();
     setTimeout(()=>URL.revokeObjectURL(url), 60000);
     msg(T('Laster ned {0}.',name));
@@ -1940,15 +1969,13 @@ if (onSite && !document.documentElement.hasAttribute('data-uten-nett')){
 }
 
 // Steg for Hjem-skjermen på iPhone og iPad, til de skjules eller appen er åpnet derfra.
-// iPad oppgir seg som Mac, men har berøringsskjerm.
 {
-  const ua=navigator.userAgent, ios=/iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints>1);
   const HOMEKEY='moire-generator-hjem'; let hidden=false; try{ hidden=localStorage.getItem(HOMEKEY)==='skjult'; }catch(e){}
   const app=navigator.standalone || matchMedia('(display-mode: standalone)').matches;
   const fil=document.documentElement.hasAttribute('data-uten-nett'); // filen har alt innebygd
   $('homeonce').hidden = fil;
-  $('homesite').hidden = fil || onSite && !/CriOS|FxiOS|EdgiOS/.test(ua);
-  $('home').hidden = !ios || app || hidden;
+  $('homesite').hidden = fil || onSite && !/CriOS|FxiOS|EdgiOS/.test(navigator.userAgent);
+  $('home').hidden = !IOS || app || hidden;
   $('homehide').addEventListener('click', ()=>{ $('home').hidden=true; try{ localStorage.setItem(HOMEKEY,'skjult'); }catch(e){} });
 }
 
