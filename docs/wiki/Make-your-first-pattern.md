@@ -15,16 +15,17 @@
 4. Choose a starting point under **Preset**, for example **Offset circles**.
 5. Find **Layer 2** and slowly drag **Angle (°)** or **Offset X**. Notice how far the pattern moves, even when you only drag a little.
 6. Set **Pen width** to the width of your pen. The sheet then shows roughly how dense the plot will be.
-7. Press **Download**. You get three files with the same name: SVG for the plotter, PNG, and PDF with settings.
+7. Press **Download** at the top right and choose **SVG**. This is the file the plotter uses.
 8. Plot the file. The steps are in [Plot with iDraw and Inkscape](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plot-with-iDraw-and-Inkscape).
 
-> Press **More** › **Save settings (.txt)** when you have made something you like. The SVG file cannot be loaded again, but the settings file can.
+> Press **Download** › **Save settings (.txt)** when you have made something you like. The SVG file cannot be loaded again, but the settings file can.
 
 ### How the screen is divided
 
 | Part | What you do there |
 |---|---|
-| The buttons at the top | Download, copy, save and load. **Random** makes a new design, and **Undo** and **Redo** step back and forth through your changes. |
+| **Download** at the top right | The files for the plotter and for keeping the design. |
+| The buttons in the panel | **Random** makes a new design, and **Undo** and **Redo** step back and forth through your changes. This is also where you load settings and share the design. |
 | **Sheet** | Paper format, pen width and presets. |
 | **Frame** | The shape the pattern is clipped to. |
 | **Layer 1**, **Layer 2** and **Layer 3** | Each layer has its own pattern and its own pen colour. Turn the layer on and off with the checkbox. |

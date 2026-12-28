@@ -15,16 +15,17 @@
 4. Velg et utgangspunkt under **Forhåndsvalg**, for eksempel **Sirkler i forskyvning**.
 5. Finn **Lag 2** og dra sakte i **Vinkel (°)** eller **Forskyv X**. Se hvordan mønsteret flytter seg mye, selv om du bare drar litt.
 6. Sett **Pennbredde** til samme bredde som pennen din. Da viser arket omtrent hvor tett det blir.
-7. Trykk **Last ned**. Du får tre filer med samme navn: SVG til plotteren, PNG og PDF med innstillinger.
+7. Trykk **Last ned** øverst til høyre og velg **SVG**. Det er filen plotteren bruker.
 8. Plott filen. Fremgangsmåten står i [Plott med iDraw og Inkscape](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plott-med-iDraw-og-Inkscape).
 
-> Trykk **Mer** › **Lagre innstillinger (.txt)** når du har laget noe du liker. SVG-filen kan ikke lastes inn igjen, men innstillingsfilen kan.
+> Trykk **Last ned** › **Lagre innstillinger (.txt)** når du har laget noe du liker. SVG-filen kan ikke lastes inn igjen, men innstillingsfilen kan.
 
 ### Slik er skjermen delt opp
 
 | Del | Hva du gjør der |
 |---|---|
-| Knappene øverst | Last ned, kopier, lagre og last inn. **Tilfeldig** lager et nytt design, og **Angre** og **Gjør om** går fram og tilbake mellom endringene. |
+| **Last ned** øverst til høyre | Filene til plotteren og til å ta vare på designet. |
+| Knappene i panelet | **Tilfeldig** lager et nytt design, og **Angre** og **Gjør om** går fram og tilbake mellom endringene. Her laster du også inn innstillinger og deler designet. |
 | **Ark** | Papirformat, pennbredde og forhåndsvalg. |
 | **Ramme** | Formen mønsteret klippes til. |
 | **Lag 1**, **Lag 2** og **Lag 3** | Hvert lag har sitt eget mønster og sin egen pennfarge. Slå laget av og på med avkrysningsboksen. |

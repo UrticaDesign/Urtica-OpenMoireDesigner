@@ -93,7 +93,7 @@ Tryk på [Download version uden net](https://github.com/UrticaDesign/Urtica-Open
 
 ### Tag designet med
 
-Appen kan have sit eget lager, så det design, du lavede i browseren, kan mangle, når du åbner ikonet første gang. Tryk på **Del design** i browseren, åbn appen, indsæt linket under **Mere** › **Indsæt eller kopiér indstillinger som tekst**, og tryk på **Brug indstillingerne**.
+Appen kan have sit eget lager, så det design, du lavede i browseren, kan mangle, når du åbner ikonet første gang. Tryk på **Del design** i browseren, åbn appen, indsæt linket under **Indsæt eller kopiér indstillinger som tekst**, og tryk på **Brug indstillingerne**.
 
 ### Fjern den igen
 

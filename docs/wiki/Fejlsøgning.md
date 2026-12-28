@@ -12,9 +12,9 @@
 | Mønstret fylder ikke arket | Gør rammen større. Den vokser ikke af sig selv, når du vælger et større ark. |
 | Streger uden for papiret | Rammen er større end arket eller flyttet ud over kanten. Gør den mindre. |
 | Vinklen på lag 2 ændrer sig | Slå **Animér lag 2** fra. |
-| Filen bliver ikke downloadet | Brug **Mere** › **Kopiér SVG**, indsæt i en tom fil, og gem den som `.svg`. |
-| Jeg får kun én af de tre filer | Tillad flere downloads, når browseren spørger, eller hent filerne hver for sig med **Kun SVG**, **Kun PNG** og **Kun PDF** under **Mere**. |
-| PDF'en bliver ikke lavet | PDF-biblioteket hentes fra nettet. Tjek forbindelsen, eller brug **Mere** › **Gem indstillinger (.txt)**. |
+| Filen bliver ikke downloadet | Brug **Download** › **Kopiér SVG**, indsæt i en tom fil, og gem den som `.svg`. |
+| Jeg får kun én af de tre filer | Tillad flere downloads, når browseren spørger, eller hent filerne hver for sig med **SVG**, **PNG** og **PDF med indstillinger** i menuen **Download**. |
+| PDF'en bliver ikke lavet | PDF-biblioteket hentes fra nettet. Tjek forbindelsen, eller brug **Download** › **Gem indstillinger (.txt)**. |
 | Indstillingerne indlæses ikke | Brug hele teksten, fra første `{` til sidste `}`. |
 | Værktøjet er langsomt | Brug større afstand eller færre noder, og slå **Optimér** fra, mens du prøver dig frem. |
 | Tegningen har forkert størrelse i Inkscape | Tjek papirformatet i begge programmer, og at filen ikke er skaleret ved import. |
