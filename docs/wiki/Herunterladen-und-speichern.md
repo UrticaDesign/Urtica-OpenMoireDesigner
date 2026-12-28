@@ -4,20 +4,34 @@
 
 **Auf dieser Seite**
 
+- [So werden die Dateien gespeichert](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Herunterladen-und-speichern#so-werden-die-dateien-gespeichert)
 - [Die SVG-Datei](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Herunterladen-und-speichern#die-svg-datei)
 - [Entwurf per Link teilen](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Herunterladen-und-speichern#entwurf-per-link-teilen)
 - [Einstellungen als Text](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Herunterladen-und-speichern#einstellungen-als-text)
 - [Der Browser merkt sich den Entwurf](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Herunterladen-und-speichern#der-browser-merkt-sich-den-entwurf)
 - [Das Werkzeug in Google Sites einbinden](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Herunterladen-und-speichern#das-werkzeug-in-google-sites-einbinden)
 
+Klicke auf **Herunterladen**, um drei Dateien mit demselben Namen zu bekommen:
+
+| Datei | Wofür sie ist |
+|---|---|
+| SVG | Die Zeichnung für den Plotter. |
+| PNG | Ein Bild des ganzen Blatts auf weißem Hintergrund mit 300 dpi (etwas weniger bei A3). Beim Drucken hat es die richtige Größe. |
+| PDF | Eine Übersicht mit einem Bild des Entwurfs und allen Werten, gut zum Ausdrucken und Aufbewahren. |
+
+Der Rest liegt unter **Mehr**:
+
 | Knopf | Was du bekommst |
 |---|---|
-| **SVG herunterladen** | Die Zeichnung für den Plotter. |
-| **PNG herunterladen** | Ein Bild des ganzen Blatts auf weißem Hintergrund mit 300 dpi (etwas weniger bei A3). Beim Drucken hat es die richtige Größe. |
+| **Nur SVG**, **Nur PNG** und **Nur PDF** | Jeweils eine der Dateien. |
 | **SVG kopieren** | Dasselbe als Text in der Zwischenablage. Füge ihn in eine leere Datei ein und speichere sie als `.svg`. |
 | **Einstellungen speichern (.txt)** | Eine Textdatei, mit der sich der Entwurf nachbilden lässt. |
-| **Einstellungen als PDF** | Eine Übersicht mit einem Bild des Entwurfs und allen Werten, gut zum Ausdrucken und Aufbewahren. |
 | **Einstellungen laden** | Öffnet eine gespeicherte `.txt`-Datei. |
+
+### So werden die Dateien gespeichert
+
+- **Computer:** Die Dateien landen in deinen Downloads. Fragt der Browser, ob er mehrere Dateien herunterladen darf, erlaube es.
+- **iPhone und iPad:** Das Teilen-Menü öffnet sich. Wähle „In Dateien sichern“, dann werden alle Dateien gesichert. Erscheint der Knopf **Jetzt sichern**, tippe zuerst darauf. Bei **Nur PNG** kannst du auch „Bild sichern“ wählen.
 
 ### Die SVG-Datei
 
@@ -28,13 +42,13 @@
 
 ### Entwurf per Link teilen
 
-Klicke auf **Design teilen**, um einen Link zu kopieren, der bei der anderen Person genau denselben Entwurf öffnet. Der ganze Entwurf steckt im Link, und nichts wird im Internet gespeichert. Der Link lässt sich auch unter **Einstellungen als Text einfügen oder kopieren** einfügen.
+Klicke auf **Design teilen**, um einen Link zu kopieren, der bei der anderen Person genau denselben Entwurf öffnet. Der ganze Entwurf steckt im Link, und nichts wird im Internet gespeichert. Der Link lässt sich auch unter **Mehr** › **Einstellungen als Text einfügen oder kopieren** einfügen.
 
 Öffnest du einen Link von jemand anderem, holst du mit **Rückgängig** deinen eigenen Entwurf zurück.
 
 ### Einstellungen als Text
 
-Öffne **Einstellungen als Text einfügen oder kopieren**, um einen Entwurf ohne Datei zu teilen. **Aktuelle kopieren** legt die Einstellungen in die Zwischenablage. Die andere Person fügt den Text in das Feld ein und klickt auf **Einstellungen anwenden**.
+Öffne **Mehr** › **Einstellungen als Text einfügen oder kopieren**, um einen Entwurf ohne Datei zu teilen. **Aktuelle kopieren** legt die Einstellungen in die Zwischenablage. Die andere Person fügt den Text in das Feld ein und klickt auf **Einstellungen anwenden**.
 
 Hast du nur die PDF, kannst du den Text am Ende kopieren und genauso einfügen.
 
@@ -46,7 +60,7 @@ Dein letzter Entwurf ist noch da, wenn du das Werkzeug im selben Browser wieder 
 
 1. Öffne [index.html auf GitHub](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/blob/main/index.html) und kopiere den gesamten Inhalt.
 2. Wähle in Google Sites im Menü zum Einfügen das Einbetten von Code und füge den Inhalt ein.
-3. Werden Downloads dort blockiert, verwende **SVG kopieren** und kopiere die Einstellungen als Text.
+3. Werden Downloads dort blockiert, verwende **Mehr** › **SVG kopieren** und kopiere die Einstellungen als Text.
 
 ---
 

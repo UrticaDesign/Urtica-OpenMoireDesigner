@@ -19,7 +19,7 @@ Die Schritte passen auch für AxiDraw, NextDraw und andere Plotter, die über In
 ### Eine Zeichnung plotten
 
 1. Wähle im Werkzeug dasselbe Papierformat wie das Blatt, das du in den Plotter legst.
-2. Lade die SVG herunter und öffne die Datei in Inkscape. Prüfe, ob das Dokument die richtige Größe hat.
+2. Klicke auf **Herunterladen** und öffne die SVG-Datei in Inkscape. Prüfe, ob das Dokument die richtige Größe hat.
 3. Klebe das Blatt an allen Ecken fest. Bei A3 solltest du auch die Kanten festkleben.
 4. Bringe den Stift in die Ausgangsposition, normalerweise oben links.
 5. Stelle die Höhe ein. Oben soll der Stift frei über dem Blatt sein, unten soll er es gerade berühren.

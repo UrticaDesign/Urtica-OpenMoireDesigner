@@ -15,10 +15,10 @@
 4. Velg et utgangspunkt under **Forhåndsvalg**, for eksempel **Sirkler i forskyvning**.
 5. Finn **Lag 2** og dra sakte i **Vinkel (°)** eller **Forskyv X**. Se hvordan mønsteret flytter seg mye, selv om du bare drar litt.
 6. Sett **Pennbredde** til samme bredde som pennen din. Da viser arket omtrent hvor tett det blir.
-7. Trykk **Last ned SVG**. Filen legger seg blant nedlastingene dine.
+7. Trykk **Last ned**. Du får tre filer med samme navn: SVG til plotteren, PNG og PDF med innstillinger.
 8. Plott filen. Fremgangsmåten står i [Plott med iDraw og Inkscape](https://github.com/UrticaDesign/Urtica-OpenMoireDesigner/wiki/Plott-med-iDraw-og-Inkscape).
 
-> Trykk **Lagre innstillinger (.txt)** når du har laget noe du liker. SVG-filen kan ikke lastes inn igjen, men innstillingsfilen kan.
+> Trykk **Mer** › **Lagre innstillinger (.txt)** når du har laget noe du liker. SVG-filen kan ikke lastes inn igjen, men innstillingsfilen kan.
 
 ### Slik er skjermen delt opp
 

@@ -12,8 +12,9 @@
 | Mönstret fyller inte arket | Gör ramen större. Den växer inte av sig själv när du väljer ett större ark. |
 | Streck utanför papperet | Ramen är större än arket eller flyttad utanför kanten. Gör den mindre. |
 | Vinkeln på lager 2 ändras | Slå av **Animera lager 2**. |
-| Filen laddas inte ner | Använd **Kopiera SVG**, klistra in i en tom fil och spara den som `.svg`. |
-| PDF:en skapas inte | PDF-biblioteket hämtas från nätet. Kontrollera anslutningen eller använd **Spara inställningar (.txt)**. |
+| Filen laddas inte ner | Använd **Mer** › **Kopiera SVG**, klistra in i en tom fil och spara den som `.svg`. |
+| Jag får bara en av de tre filerna | Tillåt flera nedladdningar när webbläsaren frågar, eller hämta filerna var för sig med **Bara SVG**, **Bara PNG** och **Bara PDF** under **Mer**. |
+| PDF:en skapas inte | PDF-biblioteket hämtas från nätet. Kontrollera anslutningen eller använd **Mer** › **Spara inställningar (.txt)**. |
 | Inställningarna läses inte in | Använd hela texten, från första `{` till sista `}`. |
 | Verktyget är långsamt | Använd större avstånd eller färre noder, och slå av **Optimera** medan du provar dig fram. |
 | Teckningen har fel storlek i Inkscape | Kontrollera pappersformatet i båda programmen och att filen inte har skalats vid import. |

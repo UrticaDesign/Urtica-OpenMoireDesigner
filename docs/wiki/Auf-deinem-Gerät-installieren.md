@@ -93,7 +93,7 @@ Klicke auf [Offline-Version herunterladen](https://github.com/UrticaDesign/Urtic
 
 ### Deinen Entwurf mitnehmen
 
-Die App kann einen eigenen Speicher haben. Der Entwurf aus dem Browser kann also fehlen, wenn du das Symbol zum ersten Mal öffnest. Klicke im Browser auf **Design teilen**, öffne die App, füge den Link unter **Einstellungen als Text einfügen oder kopieren** ein und klicke auf **Einstellungen anwenden**.
+Die App kann einen eigenen Speicher haben. Der Entwurf aus dem Browser kann also fehlen, wenn du das Symbol zum ersten Mal öffnest. Klicke im Browser auf **Design teilen**, öffne die App, füge den Link unter **Mehr** › **Einstellungen als Text einfügen oder kopieren** ein und klicke auf **Einstellungen anwenden**.
 
 ### Wieder entfernen
 

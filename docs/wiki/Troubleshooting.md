@@ -12,8 +12,9 @@
 | The pattern does not fill the sheet | Make the frame larger. It does not grow by itself when you choose a larger sheet. |
 | Lines outside the paper | The frame is larger than the sheet or has been moved over the edge. Make it smaller. |
 | The angle of layer 2 keeps changing | Turn off **Animate layer 2**. |
-| The file does not download | Use **Copy SVG**, paste into an empty file and save it as `.svg`. |
-| The PDF is not created | The PDF library is fetched from the internet. Check your connection, or use **Save settings (.txt)**. |
+| The file does not download | Use **More** › **Copy SVG**, paste into an empty file and save it as `.svg`. |
+| I only get one of the three files | Allow multiple downloads when the browser asks, or get the files one by one with **SVG only**, **PNG only** and **PDF only** under **More**. |
+| The PDF is not created | The PDF library is fetched from the internet. Check your connection, or use **More** › **Save settings (.txt)**. |
 | The settings do not load | Use the whole text, from the first `{` to the last `}`. |
 | The tool is slow | Use larger spacing or fewer nodes, and turn off **Optimise** while you experiment. |
 | The drawing has the wrong size in Inkscape | Check the paper format in both programs, and that the file was not scaled on import. |

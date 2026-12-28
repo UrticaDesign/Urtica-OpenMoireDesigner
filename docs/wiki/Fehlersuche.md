@@ -12,8 +12,9 @@
 | Das Muster füllt das Blatt nicht | Mache den Rahmen größer. Er wächst nicht von selbst, wenn du ein größeres Blatt wählst. |
 | Linien außerhalb des Papiers | Der Rahmen ist größer als das Blatt oder über den Rand geschoben. Mache ihn kleiner. |
 | Der Winkel von Ebene 2 ändert sich ständig | Schalte **Ebene 2 animieren** aus. |
-| Die Datei wird nicht heruntergeladen | Verwende **SVG kopieren**, füge den Text in eine leere Datei ein und speichere sie als `.svg`. |
-| Die PDF wird nicht erstellt | Die PDF-Bibliothek wird aus dem Internet geladen. Prüfe die Verbindung oder verwende **Einstellungen speichern (.txt)**. |
+| Die Datei wird nicht heruntergeladen | Verwende **Mehr** › **SVG kopieren**, füge den Text in eine leere Datei ein und speichere sie als `.svg`. |
+| Ich bekomme nur eine der drei Dateien | Erlaube mehrere Downloads, wenn der Browser fragt, oder hole die Dateien einzeln mit **Nur SVG**, **Nur PNG** und **Nur PDF** unter **Mehr**. |
+| Die PDF wird nicht erstellt | Die PDF-Bibliothek wird aus dem Internet geladen. Prüfe die Verbindung oder verwende **Mehr** › **Einstellungen speichern (.txt)**. |
 | Die Einstellungen werden nicht geladen | Verwende den ganzen Text, vom ersten `{` bis zum letzten `}`. |
 | Das Werkzeug ist langsam | Verwende größere Abstände oder weniger Knoten und schalte **Optimieren** aus, solange du ausprobierst. |
 | Die Zeichnung hat in Inkscape die falsche Größe | Prüfe das Papierformat in beiden Programmen und ob die Datei beim Import skaliert wurde. |
