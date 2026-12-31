@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lager alle ikonene fra Urticas bilde, ikoner/kilde.png.
+"""Lager alle ikonene fra Urticas bilde, ikoner/kilde.png, med en svart U med seriffer oppå.
 
 Bruk: python3 verktoy/lag-ikoner.py      (trenger Pillow)
 Strekene er tynne og tette, så små ikoner bruker et tettere utsnitt rundt de to sentrene og litt tykkere strek.
@@ -34,6 +34,39 @@ def enkel(s):
             q = (i + 0.5) * avstand * k + strek * 8
             d.ellipse((x - q, y - q, x + q, y + q), outline=0, width=round(strek * 16))
     return lag.resize((s, s), Image.LANCZOS).convert('RGB')
+
+
+# U-en på et rutenett på 512 x 512: rette linjer mellom punktene, C = kubisk Bézier (to kontrollpunkter og sluttpunkt)
+U = ((92, 100), (240, 100), (240, 132), (212, 132), (212, 300), ('C', (212, 346), (232, 366), (268, 366)),
+     ('C', (306, 366), (326, 342), (326, 298)), (326, 132), (296, 132), (296, 100), (420, 100), (420, 132),
+     (390, 132), (390, 300), ('C', (390, 374), (342, 414), (258, 414)), ('C', (172, 414), (122, 376), (122, 302)),
+     (122, 132), (92, 132))
+KANT = {16: 38, 32: 28}  # bredere hvit kant i små ikoner, i samme rutenett; ellers 16
+
+
+def med_u(b):
+    """Legger U-en oppå ikonet. Resten av ikonet er uendret."""
+    n = 2048
+    k, punkter = n / 512, []
+    for p in U:
+        if p[0] == 'C':
+            a, (_, b1, b2, c) = punkter[-1], p
+            punkter += [tuple((1 - t) ** 3 * a[i] + 3 * (1 - t) ** 2 * t * b1[i] + 3 * (1 - t) * t * t * b2[i] + t ** 3 * c[i]
+                              for i in (0, 1)) for t in (j / 60 for j in range(1, 61))]
+        else:
+            punkter.append(p)
+    punkter = [(x * k, y * k) for x, y in punkter]
+    svart, hvit = Image.new('L', (n, n), 0), Image.new('L', (n, n), 0)
+    ImageDraw.Draw(svart).polygon(punkter, fill=255)
+    d, q = ImageDraw.Draw(hvit), KANT.get(b.width, 16) * k
+    d.polygon(punkter, fill=255)
+    d.line(punkter + punkter[:1], fill=255, width=round(2 * q))
+    for x, y in punkter:
+        d.ellipse((x - q, y - q, x + q, y + q), fill=255)
+    ut = b.convert('RGB')
+    for farge, maske in (('white', hvit), ('black', svart)):
+        ut.paste(farge, (0, 0), maske.resize(b.size, Image.BOX))
+    return ut
 
 
 def rund(b):
@@ -83,7 +116,7 @@ def icns(b):
 
 def main():
     kilde = Image.open(IK / 'kilde.png').convert('RGB')
-    b = {s: ikon(kilde, s) for s in (*ENKEL, *UTSNITT)}
+    b = {s: med_u(ikon(kilde, s)) for s in (*ENKEL, *UTSNITT)}
     for s in (32, 180, 192, 512):
         b[s].save(IK / f'ikon-{s}.png')
     rund(b[256]).save(IK / 'ikon-256.png')

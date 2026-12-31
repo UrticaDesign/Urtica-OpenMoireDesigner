@@ -71,7 +71,7 @@ HTML-filen for bruk uten nett henter ingenting.
 ## For utviklere
 
 `index.html` er hele programmet. Kjør `python3 verktoy/bygg-uten-nett.py` etter hver endring i den, så `uten-nett/` følger med.
-Når den nye filen er på `main`, lages en ny utgivelse automatisk. `verktoy/lag-ikoner.py` lager ikonene fra `ikoner/kilde.png`. `sw.js` viser samme fil når nettsiden åpnes uten nett.
+Når den nye filen er på `main`, lages en ny utgivelse automatisk. `verktoy/lag-ikoner.py` lager ikonene fra `ikoner/kilde.png` og legger den svarte U-en oppå. `sw.js` viser samme fil når nettsiden åpnes uten nett.
 
 ## Lisens
 
